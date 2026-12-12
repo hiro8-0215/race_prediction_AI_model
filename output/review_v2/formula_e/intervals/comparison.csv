@@ -1,0 +1,2 @@
+﻿series,method,calibrated_through,artifact_version,residual_validation_years,padding_per_sqrt_round,nominal_coverage,drivers,raw_final_coverage,adjusted_final_coverage,raw_final_mean_width,adjusted_final_mean_width,raw_all_rounds_coverage,adjusted_all_rounds_coverage,raw_all_rounds_mean_width,adjusted_all_rounds_mean_width
+formula_e,random_forest,2025,3,"[2020, 2021, 2022, 2023, 2024, 2025]",5.771634699670728,0.8,20,0.45,0.85,32.94092567944304,69.36801019503159,0.41363636363636364,0.8727272727272727,20.440748841279685,45.15830645964917

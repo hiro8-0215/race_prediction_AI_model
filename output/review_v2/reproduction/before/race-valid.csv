@@ -1,0 +1,23 @@
+﻿series,season,round,event,meeting,event_date,cutoff_date,driver_id,driver,predicted_top3,probability,predicted_points,podium_model,points_model
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,max-verstappen,Max Verstappen,True,1.0,24.666666666666668,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,lando-norris,Lando Norris,True,0.6666666666666666,18.166666666666668,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,oscar-piastri,Oscar Piastri,True,0.3333333333333333,12.333333333333334,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,charles-leclerc,Charles Leclerc,False,0.3333333333333333,11.5,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,kimi-antonelli,Kimi Antonelli,False,0.3333333333333333,10.333333333333334,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,george-russell,George Russell,False,0.16666666666666666,13.666666666666666,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,carlos-sainz-jr,Carlos Sainz Jr.,False,0.16666666666666666,5.333333333333333,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,lewis-hamilton,Lewis Hamilton,False,0.0,5.166666666666667,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,oliver-bearman,Oliver Bearman,False,0.0,3.8333333333333335,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,fernando-alonso,Fernando Alonso,False,0.0,3.3333333333333335,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,nico-hulkenberg,Nico Hülkenberg,False,0.0,2.3333333333333335,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,isack-hadjar,Isack Hadjar,False,0.0,2.0,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,arvid-lindblad,Arvid Lindblad,False,0.0,1.9375,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,esteban-ocon,Esteban Ocon,False,0.0,1.6666666666666667,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,liam-lawson,Liam Lawson,False,0.0,1.3333333333333333,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,sergio-perez,Sergio Pérez,False,0.0,1.3333333333333333,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,alexander-albon,Alexander Albon,False,0.0,0.5,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,pierre-gasly,Pierre Gasly,False,0.0,0.3333333333333333,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,gabriel-bortoleto,Gabriel Bortoleto,False,0.0,0.16666666666666666,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,lance-stroll,Lance Stroll,False,0.0,0.16666666666666666,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,franco-colapinto,Franco Colapinto,False,0.0,0.0,recent_form,recent_form
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,valtteri-bottas,Valtteri Bottas,False,0.0,0.0,recent_form,recent_form

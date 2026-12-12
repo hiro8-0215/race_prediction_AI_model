@@ -1,0 +1,15 @@
+nascar: training forward validation for 2020 (1382 prior entries)
+nascar: training forward validation for 2021 (2800 prior entries)
+nascar: training forward validation for 2022 (4188 prior entries)
+nascar: training forward validation for 2023 (5512 prior entries)
+nascar: training forward validation for 2024 (6834 prior entries)
+nascar: training forward validation for 2025 (8192 prior entries)
+nascar: fitting before 2026; podium=recent_form, points=random_forest, season=hybrid
+series        method  races  top3_hit_rate  points_mae  brier  random_top3_hit_rate  hit_delta_pp  points_improvement_pct
+nascar    form_blend     36         0.2130      9.5315 0.0668                0.0794       -3.7037                  4.7948
+nascar        hybrid     36         0.2963      9.5081 0.0655                0.0794        4.6296                  5.0288
+nascar      lightgbm     36         0.2778      9.5150 0.0653                0.0794        2.7778                  4.9601
+nascar           mlp     36         0.2315      9.5565 0.0876                0.0794       -1.8519                  4.5455
+nascar  nascar_joint     36         0.2500      9.7950 0.0679                0.0794        0.0000                  2.1629
+nascar random_forest     36         0.3148      9.5993 0.0654                0.0794        6.4815                  4.1174
+nascar   recent_form     36         0.2500     10.0116 0.0756                0.0794        0.0000                  0.0000

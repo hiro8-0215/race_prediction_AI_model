@@ -1,0 +1,553 @@
+{
+  "schema_version": "1.0",
+  "language": "ja",
+  "title": "レース予測モデルの構造・コードレビュー・精度改善案",
+  "scope": {
+    "repository": "race_prediction_AI_model",
+    "series": [
+      "f1",
+      "wrc",
+      "formula_e",
+      "nascar"
+    ],
+    "development_validation_seasons": [
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "replay_season": 2026,
+    "validation_trained_through": 2025,
+    "deployment_trained_through": 2026,
+    "validation_notes": [
+      "開発検証では年ごとに過去年を使って学習し、その年を評価する。",
+      "2026年は既に確認済みで、一部の採用判定にも使われているため、結果はリプレイとして扱う。",
+      "開催前検証の候補車は結果アーカイブ由来。全大会について事前公表時点のエントリー表との照合は未実施。",
+      "フォーミュラEのseasonはシーズン終了年。WRCは各年の最上位車両クラスが対象。"
+    ],
+    "source_refs": [
+      "readme",
+      "train_models",
+      "refit_deployment"
+    ]
+  },
+  "summary": [
+    "2026年の開催前リプレイで、選択方式の上位3台的中率が直近6出走の基準を上回ったのはNASCAR。差の95%信頼区間は0を含む。",
+    "F1とフォーミュラEでは、グリッド確定後に上位3台的中率と大会得点MAEの両方が改善した。",
+    "優先して修正するのは、大会内の予測締切の統一と、NASCARの確定済み選手権状態の引き継ぎ。"
+  ],
+  "architecture": [
+    {
+      "id": "prerace",
+      "entry_point": "predict.py race",
+      "inputs": [
+        "予測締切日",
+        "出走表",
+        "大会・コース・車両条件",
+        "締切日より前の結果"
+      ],
+      "features": [
+        "直近6・16出走の成績",
+        "チームの近況",
+        "同種コース・同一会場での成績",
+        "出走者内の相対指標"
+      ],
+      "targets": [
+        "表彰台入り確率",
+        "大会獲得点"
+      ],
+      "candidate_methods": [
+        "recent_form",
+        "random_forest",
+        "lightgbm",
+        "mlp",
+        "hybrid",
+        "form_blend",
+        "race_ranker"
+      ],
+      "details": "シリーズごとに表彰台入りの分類と大会得点の回帰を学習し、指標ごとに方式を選ぶ。LambdaRankはレース単位の順位を学習する。Elo・近況・過去グリッドによるレーティング方式はオプション。",
+      "source_refs": [
+        "feature_rows",
+        "fit_family",
+        "rank_refinement",
+        "rating_features",
+        "prerace_prediction"
+      ]
+    },
+    {
+      "id": "post_grid",
+      "entry_point": "predict.py race-grid",
+      "series": [
+        "f1",
+        "formula_e",
+        "nascar"
+      ],
+      "minimum_known_grid_fraction": 0.8,
+      "updated_targets": {
+        "f1": [
+          "表彰台入り確率",
+          "大会獲得点"
+        ],
+        "formula_e": [
+          "表彰台入り確率",
+          "大会獲得点"
+        ],
+        "nascar": [
+          "大会獲得点"
+        ]
+      },
+      "details": "公式スタート位置と開催前レーティングを組み合わせる。現行採用方式はgrid_logit。スタート位置順の比較方法はgrid_order。",
+      "source_refs": [
+        "grid_forecasts",
+        "grid_input_validation",
+        "grid_metrics"
+      ]
+    },
+    {
+      "id": "season",
+      "entry_point": "predict.py season",
+      "inputs": [
+        "予測起点までの結果",
+        "残りの大会日程"
+      ],
+      "targets": [
+        "大会獲得点",
+        "累積獲得点",
+        "選手権得点",
+        "順位",
+        "優勝確率",
+        "累積獲得点の80%予測区間"
+      ],
+      "details": "直近8戦の出走履歴から残りの参加率を推定する。モンテカルロ法で着順と得点を生成し、シリーズ別の集計規則を適用する。",
+      "source_refs": [
+        "season_prediction",
+        "event_plan",
+        "season_simulation",
+        "championship",
+        "interval_calibration"
+      ]
+    }
+  ],
+  "evaluation": {
+    "season": 2026,
+    "type": "replay",
+    "rate_unit": "fraction",
+    "metric_definitions": {
+      "top3_hit_rate": "選んだ3台のうち実際に表彰台に入った割合。",
+      "round_points_mae": "ドライバーと大会の行単位で算出した大会獲得点の平均絶対誤差。単位は点。",
+      "top3_delta_pp": "的中率の差。単位はパーセントポイント。"
+    },
+    "race_results": [
+      {
+        "series": "f1",
+        "races": 23,
+        "selected_podium_method": "recent_form",
+        "selected_points_method": "recent_form",
+        "prerace_top3_hit_rate": 0.4782608695652174,
+        "recent_form_top3_hit_rate": 0.4782608695652174,
+        "prerace_round_points_mae": 3.343132411067194,
+        "recent_form_round_points_mae": 3.343132411067194,
+        "deployed_grid_top3_hit_rate": 0.6521739130434783,
+        "deployed_grid_round_points_mae": 2.7258135584136944,
+        "grid_order_only_top3_hit_rate": 0.5942028985507246
+      },
+      {
+        "series": "wrc",
+        "races": 13,
+        "selected_podium_method": "race_ranker",
+        "selected_points_method": "form_blend",
+        "prerace_top3_hit_rate": 0.4358974358974359,
+        "recent_form_top3_hit_rate": 0.5128205128205128,
+        "prerace_round_points_mae": 6.360965113136198,
+        "recent_form_round_points_mae": 6.150547445255475,
+        "deployed_grid_top3_hit_rate": null,
+        "deployed_grid_round_points_mae": null,
+        "grid_order_only_top3_hit_rate": null
+      },
+      {
+        "series": "formula_e",
+        "races": 17,
+        "selected_podium_method": "recent_form",
+        "selected_points_method": "recent_form",
+        "prerace_top3_hit_rate": 0.3137254901960784,
+        "recent_form_top3_hit_rate": 0.3137254901960784,
+        "prerace_round_points_mae": 5.640955882352942,
+        "recent_form_round_points_mae": 5.640955882352942,
+        "deployed_grid_top3_hit_rate": 0.39215686274509803,
+        "deployed_grid_round_points_mae": 5.390817274308435,
+        "grid_order_only_top3_hit_rate": 0.35294117647058826
+      },
+      {
+        "series": "nascar",
+        "races": 36,
+        "selected_podium_method": "random_forest",
+        "selected_points_method": "random_forest",
+        "prerace_top3_hit_rate": 0.31481481481481477,
+        "recent_form_top3_hit_rate": 0.25,
+        "prerace_round_points_mae": 9.599344402573454,
+        "recent_form_round_points_mae": 10.0115615064808,
+        "deployed_grid_top3_hit_rate": 0.31481481481481477,
+        "deployed_grid_round_points_mae": 9.190923298115239,
+        "grid_order_only_top3_hit_rate": 0.2777777777777778
+      }
+    ],
+    "paired_comparisons": [
+      {
+        "series": "nascar",
+        "comparison": "開催前の選択方式と直近成績",
+        "top3_delta_pp": 6.481481481481477,
+        "confidence_level": 0.95,
+        "confidence_interval_pp": [
+          -4.62962962962963,
+          17.59259259259259
+        ],
+        "source_refs": [
+          "selected_metrics",
+          "paired_bootstrap"
+        ]
+      },
+      {
+        "series": "f1",
+        "comparison": "グリッド更新後とスタート位置順",
+        "top3_delta_pp": 5.79710144927537,
+        "source_refs": [
+          "grid_metrics"
+        ]
+      }
+    ],
+    "season_result_example": {
+      "series": "nascar",
+      "selected_method": "lightgbm",
+      "final_earned_points_mae": 47.28108704052544,
+      "published_final_championship_points_mae": 164.993,
+      "source_refs": [
+        "season_metrics"
+      ]
+    },
+    "source_refs": [
+      "selected_metrics",
+      "grid_metrics",
+      "season_metrics"
+    ]
+  },
+  "findings": [
+    {
+      "id": "mixed_race_cutoffs",
+      "priority": "P1",
+      "title": "同じレースに複数の予測締切を指定できる",
+      "mechanism": "締切日ごとに候補車を分けて推論し、ラウンド単位で結合する。レース内の相対特徴と表彰台確率が候補の部分集合ごとに計算される。",
+      "evidence": {
+        "type": "cli_reproduction",
+        "series": "f1",
+        "season": 2026,
+        "setup": "検証用の保存済みモデルと22台のグリッド例を使用。半数の締切だけ1日前に変更。",
+        "probability_sum_before": 3,
+        "probability_sum_after": 6,
+        "top3_picks_changed": 1
+      },
+      "proposal": "推論前に、シリーズ・年・ラウンドで特定した大会ごとに締切と大会属性が一意であることを検証する。",
+      "acceptance_checks": [
+        "異なる締切が混在する同一大会をCLIで拒否する。",
+        "通常のグリッド入力では大会ごとの表彰台確率の合計が数値誤差の範囲で3になる。"
+      ],
+      "source_refs": [
+        "prerace_prediction",
+        "grid_input_validation"
+      ]
+    },
+    {
+      "id": "nascar_confirmed_championship_state",
+      "priority": "P1",
+      "title": "確定済みのNASCAR選手権状態が予測に反映されない",
+      "mechanism": "実績再現には公式のChaseシードと処分による減点を渡すが、予測シミュレーションは大会獲得点から既知ラウンドの状態を再計算する。",
+      "evidence": {
+        "type": "local_reproduction",
+        "series": "nascar",
+        "season": 2026,
+        "round": 26,
+        "drivers_with_different_seed_points": 2,
+        "absolute_difference_per_driver": 5
+      },
+      "proposal": "予測起点までに公表された公式順位・得点・シードを初期状態として渡し、未開催ラウンドをシミュレートする。",
+      "acceptance_checks": [
+        "第26戦直後の予測初期値が公式シードと一致する。",
+        "公表済み処分は反映し、予測起点より後に公表された処分は取り込まない。"
+      ],
+      "source_refs": [
+        "replay_state",
+        "simulation_championship",
+        "season_actual_replay"
+      ]
+    },
+    {
+      "id": "incoherent_podium_probabilities",
+      "priority": "P2",
+      "title": "表彰台確率がレース全体で整合しない",
+      "mechanism": "通常の分類器と直近成績は各選手について独立の確率を出し、そのまま出力する経路がある。",
+      "evidence": {
+        "type": "saved_predictions_recalculation",
+        "series": "nascar",
+        "season": 2026,
+        "method": "random_forest",
+        "expected_probability_sum": 3,
+        "observed_race_probability_sum_range": [
+          2.90890340997152,
+          4.5588476502550455
+        ]
+      },
+      "proposal": "既存のレース内正規化を予測経路にそろえ、時系列の学習外予測でBrierスコアと確率校正を評価する。",
+      "acceptance_checks": [
+        "表彰台3枠を予測する各レースの確率合計が数値誤差の範囲で3になる。",
+        "的中率に加え、Brierスコアと確率校正を同じ検証大会で比較する。"
+      ],
+      "source_refs": [
+        "family_predict",
+        "ranking_probability",
+        "race_predictions"
+      ]
+    },
+    {
+      "id": "interval_calibration_mismatch",
+      "priority": "P2",
+      "title": "区間補正の再現で本番検証と異なる残差・重みを使う",
+      "mechanism": "区間補正側では学習行への予測でノイズを推定し、各検証年に最終成果物のブレンド重みを流用する。本番検証では過去年への時系列予測の残差を使う。",
+      "proposal": "検証年ごとに、その年より前に利用可能だった重みと学習外残差で予測区間を再生成する。",
+      "acceptance_checks": [
+        "補正用予測と本番予測で同じ残差推定手順を使う。",
+        "80%予測区間の実測被覆率と平均区間幅を併記する。"
+      ],
+      "source_refs": [
+        "interval_calibration",
+        "residual_scales",
+        "validation_fold"
+      ]
+    },
+    {
+      "id": "replay_used_for_promotion",
+      "priority": "P2",
+      "title": "再利用した2026年の結果が採用判定に入る",
+      "mechanism": "開催前レーティングとグリッド更新の採用条件が、2026年リプレイでの比較結果にも依存する。",
+      "proposal": "過去年の前進検証で採用条件を固定し、その後の未使用大会で評価する。各時点の公開エントリー表を保存して、開催前の比較条件をそろえる。",
+      "acceptance_checks": [
+        "未使用大会の結果を採用判定の入力として参照しない。",
+        "大会単位で対応づけた指標差と信頼区間を出す。"
+      ],
+      "source_refs": [
+        "rating_promotion",
+        "grid_promotion",
+        "readme",
+        "paired_bootstrap"
+      ]
+    }
+  ],
+  "improvement_plan": [
+    {
+      "id": "wrc_regularized_prerace",
+      "order": 1,
+      "series": [
+        "wrc"
+      ],
+      "proposal": "開催前の基準を直近6出走とし、出走が少ない選手の路面別成績をシリーズ平均やチーム平均に寄せる。ブレンド重みを過去年で決める。",
+      "rationale": "2026年の上位3台・得点の選択方式は、どちらも直近成績を下回った。評価は13戦。",
+      "evaluation_metrics": [
+        "top3_hit_rate",
+        "round_points_mae",
+        "brier_score",
+        "大会単位で対応づけた指標差"
+      ],
+      "source_refs": [
+        "feature_rows",
+        "selected_metrics"
+      ]
+    },
+    {
+      "id": "derive_points_from_race_components",
+      "order": 2,
+      "series": [
+        "nascar"
+      ],
+      "proposal": "決勝着順とステージ得点を分けて予測する。該当年の配点を適用し、単戦とシーズンで得点計算を共通化する。",
+      "rationale": "現行シミュレーションは着順と得点を別々に生成する。2026年の選択方式では累積獲得点MAEが47.3点、公式選手権得点MAEが165.0点だった。",
+      "evaluation_metrics": [
+        "round_points_mae",
+        "final_earned_points_mae",
+        "published_final_championship_points_mae",
+        "final_rank_mae"
+      ],
+      "source_refs": [
+        "season_simulation",
+        "season_metrics"
+      ]
+    },
+    {
+      "id": "add_asof_features_and_rosters",
+      "order": 3,
+      "series": [
+        "f1",
+        "formula_e",
+        "wrc",
+        "nascar"
+      ],
+      "proposal": "F1・フォーミュラEのグリッド版はスタート位置順の基準を併記する。フォーミュラEの開催前モデルには締切時点で公表済みのPit Boost適用有無を候補として加える。シーズン予測は公表済みのエントリーを出走見込みに反映する。",
+      "evidence": {
+        "type": "local_data_audit",
+        "formula_e_pit_boost_missing_fraction": 1,
+        "actual_later_entries_assigned_zero_attendance": [
+          {
+            "series": "f1",
+            "entries": 8,
+            "total_actual_entries": 264
+          },
+          {
+            "series": "nascar",
+            "entries": 21,
+            "total_actual_entries": 678
+          }
+        ]
+      },
+      "evaluation_metrics": [
+        "top3_hit_rate",
+        "round_points_mae",
+        "参加率の確率校正",
+        "実際に出走したが参加確率0だった件数"
+      ],
+      "source_refs": [
+        "formula_e_data",
+        "event_plan",
+        "grid_metrics",
+        "historical_data"
+      ]
+    }
+  ],
+  "verification": {
+    "performed": [
+      "ソースコードと保存済み指標の照合",
+      "保存済みモデルを使ったF1のCLI再現",
+      "NASCAR第26戦後のChaseシード差の再現",
+      "保存済み予測からの表彰台確率合計と出走履歴の再集計"
+    ],
+    "model_code_modified": false,
+    "full_retraining_performed": false
+  },
+  "sources": {
+    "readme": {
+      "path": "README.md",
+      "line": 5
+    },
+    "train_models": {
+      "path": "train_models.py",
+      "line": 36
+    },
+    "refit_deployment": {
+      "path": "refit_deployment.py",
+      "line": 25
+    },
+    "feature_rows": {
+      "path": "model_training.py",
+      "line": 32
+    },
+    "fit_family": {
+      "path": "model_training.py",
+      "line": 101
+    },
+    "family_predict": {
+      "path": "model_training.py",
+      "line": 125
+    },
+    "rank_refinement": {
+      "path": "rank_refinement.py",
+      "line": 18
+    },
+    "ranking_probability": {
+      "path": "rank_refinement.py",
+      "line": 38
+    },
+    "rating_features": {
+      "path": "rating_model.py",
+      "line": 108
+    },
+    "prerace_prediction": {
+      "path": "predict.py",
+      "line": 94
+    },
+    "grid_forecasts": {
+      "path": "grid_update.py",
+      "line": 43
+    },
+    "grid_input_validation": {
+      "path": "predict.py",
+      "line": 165
+    },
+    "season_prediction": {
+      "path": "predict.py",
+      "line": 58
+    },
+    "event_plan": {
+      "path": "season_projection.py",
+      "line": 102
+    },
+    "season_simulation": {
+      "path": "season_projection.py",
+      "line": 119
+    },
+    "championship": {
+      "path": "season_projection.py",
+      "line": 23
+    },
+    "interval_calibration": {
+      "path": "interval_calibration.py",
+      "line": 53
+    },
+    "selected_metrics": {
+      "path": "output/selected_validation.csv"
+    },
+    "grid_metrics": {
+      "path": "output/improved/grid/comparison.csv"
+    },
+    "season_metrics": {
+      "path": "output/season_metrics.csv"
+    },
+    "paired_bootstrap": {
+      "path": "quality_report.py",
+      "line": 12
+    },
+    "replay_state": {
+      "path": "season_projection.py",
+      "line": 86
+    },
+    "simulation_championship": {
+      "path": "season_projection.py",
+      "line": 152
+    },
+    "season_actual_replay": {
+      "path": "season_projection.py",
+      "line": 185
+    },
+    "race_predictions": {
+      "path": "output/race_predictions.csv"
+    },
+    "residual_scales": {
+      "path": "train_models.py",
+      "line": 21
+    },
+    "validation_fold": {
+      "path": "train_models.py",
+      "line": 46
+    },
+    "rating_promotion": {
+      "path": "improve_model.py",
+      "line": 19
+    },
+    "grid_promotion": {
+      "path": "grid_update.py",
+      "line": 104
+    },
+    "formula_e_data": {
+      "path": "prepare_data.py",
+      "line": 170
+    },
+    "historical_data": {
+      "path": "data/races.csv"
+    }
+  }
+}

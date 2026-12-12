@@ -1,0 +1,26 @@
+[
+  {
+    "series": "f1",
+    "latest_training_season": 2025,
+    "test_season": 2026,
+    "training_races": 152,
+    "podium_method": "recent_form",
+    "points_method": "recent_form",
+    "season_method": "recent_form",
+    "season_methods": {
+      "earned_points": "recent_form",
+      "championship_points": "recent_form",
+      "rank": "recent_form"
+    },
+    "hybrid_lightgbm_podium_weight": 0.75,
+    "hybrid_lightgbm_points_weight": 0.75,
+    "form_blend_podium": [
+      "random_forest",
+      0.6
+    ],
+    "form_blend_points": [
+      "lightgbm",
+      0.15
+    ]
+  }
+]

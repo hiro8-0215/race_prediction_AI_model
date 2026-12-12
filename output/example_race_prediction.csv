@@ -1,0 +1,23 @@
+﻿series,season,round,event,meeting,event_date,cutoff_date,driver_id,driver,predicted_top3,probability,predicted_points,podium_model,points_model
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,oscar-piastri,Oscar Piastri,True,0.6254882642856913,11.57719840456203,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,max-verstappen,Max Verstappen,True,0.5027285051249946,18.64404977346542,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,lando-norris,Lando Norris,True,0.4987050367732251,13.005040840782979,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,george-russell,George Russell,False,0.43551341873505944,11.496190936243204,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,charles-leclerc,Charles Leclerc,False,0.4133621092011057,7.621731433863499,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,lewis-hamilton,Lewis Hamilton,False,0.1723669784966183,3.3114782829290474,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,kimi-antonelli,Kimi Antonelli,False,0.08127235646158178,6.025425406556513,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,sergio-perez,Sergio Pérez,False,0.058038973640261206,3.0821487405957657,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,isack-hadjar,Isack Hadjar,False,0.037994942346661675,3.7668824486243837,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,nico-hulkenberg,Nico Hülkenberg,False,0.028078026258397355,2.2115671949889775,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,carlos-sainz-jr,Carlos Sainz Jr.,False,0.02279898586993795,2.5360204940259066,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,arvid-lindblad,Arvid Lindblad,False,0.022093527392192808,2.704595132403083,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,liam-lawson,Liam Lawson,False,0.018609375773294128,2.2818762603090272,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,gabriel-bortoleto,Gabriel Bortoleto,False,0.017426565843996076,2.5805723590419243,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,esteban-ocon,Esteban Ocon,False,0.014505706458598536,1.9963048475471903,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,fernando-alonso,Fernando Alonso,False,0.013551613407532373,1.4321014555131575,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,lance-stroll,Lance Stroll,False,0.011604618608805357,1.43568944135532,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,valtteri-bottas,Valtteri Bottas,False,0.010674856246306434,2.413639658135615,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,alexander-albon,Alexander Albon,False,0.009602276871875006,2.0204249195839052,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,oliver-bearman,Oliver Bearman,False,0.007449492370843395,1.8518273183202207,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,pierre-gasly,Pierre Gasly,False,0.002156101890888414,0.8645729047863033,hybrid,hybrid
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-06,franco-colapinto,Franco Colapinto,False,0.0021234627864028313,0.8073518987967175,hybrid,hybrid

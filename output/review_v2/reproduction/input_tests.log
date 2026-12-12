@@ -1,0 +1,8 @@
+test_both_cli_modes_reject_the_mixed_f1_field_and_conflicting_metadata (test_prediction_contract.PredictionContractTest.test_both_cli_modes_reject_the_mixed_f1_field_and_conflicting_metadata) ... ok
+test_both_cli_modes_serve_the_valid_f1_field (test_prediction_contract.PredictionContractTest.test_both_cli_modes_serve_the_valid_f1_field) ... ok
+test_reconcile_preserves_order_and_returns_one_for_three_entrants (test_prediction_contract.PredictionContractTest.test_reconcile_preserves_order_and_returns_one_for_three_entrants) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 18.489s
+
+OK

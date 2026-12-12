@@ -1,0 +1,29 @@
+{
+  "series": "formula_e",
+  "season": 2027,
+  "round": 1,
+  "event": "2027 Bridgestone Mexico City E-Prix",
+  "race_start": "2027-01-16T15:05:00-06:00",
+  "forecast_at": "2026-12-11T07:02:12.633153+00:00",
+  "last_information_cutoff": "2027-01-15T16:15:00-06:00",
+  "model_version": 3,
+  "model_trained_before": 2027,
+  "candidates": [
+    "selected",
+    "recent_form",
+    "lightgbm",
+    "lightgbm_pit_boost"
+  ],
+  "policy_validated_before": 2026,
+  "model_file": "output\\review_v2\\deployment\\formula_e.joblib",
+  "model_sha256": "ddedb6b5b76d6bae251aee4b6c981e5d7861f63184817544729bd16f14c4979a",
+  "training_history_sha256": "c894c52a6bffd8c4459c32273281897995ce2c960274102571e0fe0f493b0f42",
+  "documented_entrants": 22,
+  "expected_entrants": 24,
+  "roster_complete": false,
+  "sha256": {
+    "entries.csv": "ac13ccb86e2a7b1cd3dbf5d4a5a75c002904e1dc91ba39c58062a5313a9c2a0a",
+    "predictions.csv": "9cff2494c1fc08a635d32f47ba3af8ca98a4d75584d7a47e7154eb6c9c3ca08a",
+    "sources.json": "ce41b0629c0cf21c18222ace9ea14978125d117f0378342722dadbb230698d2b"
+  }
+}

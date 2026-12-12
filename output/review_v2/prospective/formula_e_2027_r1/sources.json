@@ -1,0 +1,242 @@
+[
+  {
+    "id": "fe-2027-mexico-pit",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2027,
+    "round": 1,
+    "published": "2026-06-23",
+    "utc_offset": "+01:00",
+    "source": "https://www.fiaformulae.com/en/news/races/formula-e-and-fia-unveil-record-breaking-21-race-2026-27-calendar-for-gen4-era",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "fe-2027-mexico",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2027,
+    "round": 1,
+    "published": "2026-11-12",
+    "utc_offset": "+00:00",
+    "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+    "fields": {
+      "circuit": "ciudad-de-mexico",
+      "course_type": "permanent",
+      "surface": "tarmac",
+      "scoring_format": "standard",
+      "has_sprint": 0
+    }
+  },
+  {
+    "id": "fe-2027-mexico-season-roster-as-of-20261211",
+    "kind": "roster",
+    "series": "formula_e",
+    "season": 2027,
+    "round": 1,
+    "source": "https://www.fiaformulae.com/en/news/drivers/whos-on-the-grid-formula-es-2026-27-driver-lineup-so-far",
+    "related_sources": [
+      "https://www.fiaformulae.com/en/news/drivers/dtm-champion-ayhancan-gueven-signs-with-fusion-formula-e-for-2027-season",
+      "https://d112sbqg9gqc2x.cloudfront.net/formula-e/files/results/12_Season%202027%20-%202026-27/00_R00%20Madrid%20Testing/Event%20Information/S2027_JAR_Official%20Entry%20List.pdf"
+    ],
+    "complete": false,
+    "expected_field_size": 24,
+    "rows": [
+      {
+        "team": "andretti-formula-e",
+        "vehicle_make": "Nissan",
+        "vehicle_model": "Nissan e-4ORCE 06",
+        "driver_id": "jake-dennis",
+        "driver": "Jake Dennis",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "andretti-formula-e",
+        "vehicle_make": "Nissan",
+        "vehicle_model": "Nissan e-4ORCE 06",
+        "driver_id": "felipe-drugovich",
+        "driver": "Felipe Drugovich",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "citroen-racing",
+        "vehicle_make": "Stellantis",
+        "vehicle_model": "Citroën Racing ë-CX",
+        "driver_id": "jean-eric-vergne",
+        "driver": "Jean-Éric Vergne",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "citroen-racing",
+        "vehicle_make": "Stellantis",
+        "vehicle_model": "Citroën Racing ë-CX",
+        "driver_id": "nick-cassidy",
+        "driver": "Nick Cassidy",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "cupra-kiro",
+        "vehicle_make": "Porsche",
+        "vehicle_model": "Porsche 975 RSE",
+        "driver_id": "josep-maria-marti",
+        "driver": "Josep Maria Martí",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "cupra-kiro",
+        "vehicle_make": "Porsche",
+        "vehicle_model": "Porsche 975 RSE",
+        "driver_id": "jake-hughes",
+        "driver": "Jake Hughes",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "fortescue-zero-racing",
+        "vehicle_make": "Jaguar",
+        "vehicle_model": "Jaguar I-Type 08",
+        "driver_id": "dan-ticktum",
+        "driver": "Dan Ticktum",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "jaguar-tcs-racing",
+        "vehicle_make": "Jaguar",
+        "vehicle_model": "Jaguar I-Type 08",
+        "driver_id": "antonio-felix-da-costa",
+        "driver": "António Félix da Costa",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "jaguar-tcs-racing",
+        "vehicle_make": "Jaguar",
+        "vehicle_model": "Jaguar I-Type 08",
+        "driver_id": "stoffel-vandoorne",
+        "driver": "Stoffel Vandoorne",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "lola-formula-e-team",
+        "vehicle_make": "Lola",
+        "vehicle_model": "Lola T004",
+        "driver_id": "robert-shwartzman",
+        "driver": "Robert Shwartzman",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "lola-formula-e-team",
+        "vehicle_make": "Lola",
+        "vehicle_model": "Lola T004",
+        "driver_id": "enzo-fittipaldi",
+        "driver": "Enzo Fittipaldi",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "mahindra-racing",
+        "vehicle_make": "Mahindra",
+        "vehicle_model": "M13Electro",
+        "driver_id": "nyck-de-vries",
+        "driver": "Nyck de Vries",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "mahindra-racing",
+        "vehicle_make": "Mahindra",
+        "vehicle_model": "M13Electro",
+        "driver_id": "edoardo-mortara",
+        "driver": "Edoardo Mortara",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "nissan-formula-e-team",
+        "vehicle_make": "Nissan",
+        "vehicle_model": "Nissan e-4ORCE 06",
+        "driver_id": "oliver-rowland",
+        "driver": "Oliver Rowland",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "nissan-formula-e-team",
+        "vehicle_make": "Nissan",
+        "vehicle_model": "Nissan e-4ORCE 06",
+        "driver_id": "zane-maloney",
+        "driver": "Zane Maloney",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "opel-gse-formula-e-team",
+        "vehicle_make": "Stellantis",
+        "vehicle_model": "Opel GSE 27FE",
+        "driver_id": "mitch-evans",
+        "driver": "Mitch Evans",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "opel-gse-formula-e-team",
+        "vehicle_make": "Stellantis",
+        "vehicle_model": "Opel GSE 27FE",
+        "driver_id": "theo-pourchaire",
+        "driver": "Théo Pourchaire",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "envision-racing",
+        "vehicle_make": "Jaguar",
+        "vehicle_model": "Jaguar I-Type 08",
+        "driver_id": "maximilian-gunther",
+        "driver": "Maximilian Günther",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "envision-racing",
+        "vehicle_make": "Jaguar",
+        "vehicle_model": "Jaguar I-Type 08",
+        "driver_id": "zak-osullivan",
+        "driver": "Zak O’Sullivan",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "porsche-formula-e-team",
+        "vehicle_make": "Porsche",
+        "vehicle_model": "Porsche 975 RSE",
+        "driver_id": "pascal-wehrlein",
+        "driver": "Pascal Wehrlein",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "porsche-formula-e-team",
+        "vehicle_make": "Porsche",
+        "vehicle_model": "Porsche 975 RSE",
+        "driver_id": "nico-muller",
+        "driver": "Nico Müller",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "fusion-formula-e-team",
+        "vehicle_make": "Porsche",
+        "vehicle_model": "Porsche 975 RSE",
+        "driver_id": "ayhancan-guven",
+        "driver": "Ayhancan Güven",
+        "vehicle_generation": "gen4",
+        "entry_source": "https://www.fiaformulae.com/en/news/drivers/dtm-champion-ayhancan-gueven-signs-with-fusion-formula-e-for-2027-season",
+        "entry_published": "2026-12-04"
+      }
+    ],
+    "published": "2026-12-11T07:01:08.938507+00:00",
+    "date_evidence": "first_observed_in_project"
+  },
+  {
+    "id": "fe-2027-mexico-timetable-observed",
+    "kind": "calendar",
+    "series": "formula_e",
+    "season": 2027,
+    "round": 1,
+    "source": "https://www.fiaformulae.com/en/mexicocity",
+    "event": "2027 Bridgestone Mexico City E-Prix",
+    "meeting": "formula-e-2027-mexico-city",
+    "start": "2027-01-16T15:05:00-06:00",
+    "information_cutoff": "2027-01-15T16:15:00-06:00",
+    "published": "2026-12-11T07:01:08.938507+00:00",
+    "date_evidence": "first_observed_in_project"
+  }
+]

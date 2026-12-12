@@ -1,0 +1,8 @@
+﻿series,season,round,event,meeting,event_date,cutoff_date,circuit,course_type,surface,distance_km,course_length_km,turns_per_km,longest_straight_km,elevation_gain_m_per_km,scoring_format,has_sprint,pit_boost,playoff_phase
+wrc,2026,7,Rally Japan,wrc-2026-7,2026-05-31,2026-05-28,rally-japan,special_stages,tarmac,302.82,,,,,overall_sun_power,,,
+wrc,2026,8,Acropolis Rally Greece,wrc-2026-8,2026-06-28,2026-06-25,acropolis-rally-greece,special_stages,gravel,323.31,,,,,overall_sun_power,,,
+wrc,2026,9,Rally Estonia,wrc-2026-9,2026-07-19,2026-07-16,rally-estonia,special_stages,gravel,301.8,,,,,overall_sun_power,,,
+wrc,2026,10,Rally Finland,wrc-2026-10,2026-08-02,2026-07-30,rally-finland,special_stages,gravel,316.6,,,,,overall_sun_power,,,
+wrc,2026,11,Rally del Paraguay,wrc-2026-11,2026-08-30,2026-08-27,rally-del-paraguay,special_stages,gravel,358.88,,,,,overall_sun_power,,,
+wrc,2026,12,Rally Chile,wrc-2026-12,2026-09-13,2026-09-10,rally-chile,special_stages,gravel,311.7,,,,,overall_sun_power,,,
+wrc,2026,13,Rally Italia Sardegna,wrc-2026-13,2026-10-04,2026-10-01,rally-italia-sardegna,special_stages,gravel,306.92,,,,,overall_sun_power,,,

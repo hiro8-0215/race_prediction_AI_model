@@ -1,0 +1,21 @@
+series,season,round,event,meeting,event_date,cutoff_date,circuit,course_type,surface,distance_km,course_length_km,turns_per_km,longest_straight_km,elevation_gain_m_per_km,scoring_format,has_sprint,pit_boost,playoff_phase,driver_id,driver,team,vehicle_make,vehicle_model,vehicle_generation,grid_position
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,antonio-felix-da-costa,António Félix Da Costa,jaguar-tcs-racing,,,gen3_evo,6.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,dan-ticktum,Dan Ticktum,cupra-kiro,,,gen3_evo,2.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,edoardo-mortara,Edoardo Mortara,mahindra-racing,,,gen3_evo,3.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,felipe-drugovich,Felipe Drugovich,andretti-formula-e,,,gen3_evo,17.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,jake-dennis,Jake Dennis,andretti-formula-e,,,gen3_evo,1.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,jean-eric-vergne,Jean-Éric Vergne,citroen-racing,,,gen3_evo,8.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,joel-eriksson,Joel Eriksson,envision-racing,,,gen3_evo,18.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,josep-maria-marti,Josep Maria Martí,cupra-kiro,,,gen3_evo,14.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,lucas-di-grassi,Lucas Di Grassi,lola-yamaha-abt-formula-e-team,,,gen3_evo,20.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,maximilian-gunther,Maximilian Günther,ds-penske,,,gen3_evo,16.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,mitch-evans,Mitch Evans,jaguar-tcs-racing,,,gen3_evo,9.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,nick-cassidy,Nick Cassidy,citroen-racing,,,gen3_evo,15.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,nico-muller,Nico Müller,porsche-formula-e-team,,,gen3_evo,11.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,norman-nato,Norman Nato,nissan-formula-e-team,,,gen3_evo,7.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,nyck-de-vries,Nyck De Vries,mahindra-racing,,,gen3_evo,5.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,oliver-rowland,Oliver Rowland,nissan-formula-e-team,,,gen3_evo,13.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,pascal-wehrlein,Pascal Wehrlein,porsche-formula-e-team,,,gen3_evo,4.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,sebastien-buemi,Sébastien Buemi,envision-racing,,,gen3_evo,10.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,taylor-barnard,Taylor Barnard,ds-penske,,,gen3_evo,12.0
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sao-paulo,street,tarmac,,,,,,standard,,,,zane-maloney,Zane Maloney,lola-yamaha-abt-formula-e-team,,,gen3_evo,19.0

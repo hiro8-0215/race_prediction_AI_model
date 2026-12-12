@@ -1,0 +1,6862 @@
+[
+  {
+    "id": "nascar-2026-chase-rules",
+    "kind": "rules",
+    "series": "nascar",
+    "season": 2026,
+    "published": "2026-01-12",
+    "utc_offset": "-05:00",
+    "source": "https://www.nascar.com/news-media/2026/01/12/nascar-returns-to-chase-championship-format-for-2026/",
+    "fields": {
+      "scoring_format": "chase_55"
+    }
+  },
+  {
+    "id": "nascar-2026-r26-seeds",
+    "kind": "chase_seeds",
+    "series": "nascar",
+    "season": 2026,
+    "round": 26,
+    "published": "2026-08-30",
+    "utc_offset": "-04:00",
+    "source": "https://www.nascar.com/news-media/2026/08/30/2026-nascar-cup-series-chase-field-set-after-daytona/",
+    "drivers": [
+      "1361",
+      "4023",
+      "4065",
+      "4368",
+      "4228",
+      "4153",
+      "4030",
+      "4062",
+      "3859",
+      "3989",
+      "4113",
+      "4326",
+      "4184",
+      "4025",
+      "4180",
+      "4070"
+    ],
+    "points": [
+      2100,
+      2075,
+      2065,
+      2060,
+      2055,
+      2050,
+      2045,
+      2040,
+      2035,
+      2030,
+      2025,
+      2020,
+      2015,
+      2010,
+      2005,
+      2000
+    ]
+  },
+  {
+    "id": "nascar-2026-r35-hocevar",
+    "kind": "penalty",
+    "series": "nascar",
+    "season": 2026,
+    "round": 35,
+    "published": "2026-11-03T16:51:00-05:00",
+    "source": "https://www.nascar.com/news-media/2026/11/03/2026-cup-series-martinsville-penalties-carson-hocevar-josh-berry-rfk-racing/",
+    "driver_id": "4326",
+    "points": -25,
+    "official_published_date": "2026-11-03",
+    "date_evidence": "publicly_reported_by",
+    "time_source": "https://racer.com/2026/11/03/nascar-fines-docks-points-from-hocevar-and-berry-for-martinsville-incidents"
+  },
+  {
+    "id": "nascar-2026-r35-berry",
+    "kind": "penalty",
+    "series": "nascar",
+    "season": 2026,
+    "round": 35,
+    "published": "2026-11-03T16:51:00-05:00",
+    "source": "https://www.nascar.com/news-media/2026/11/03/2026-cup-series-martinsville-penalties-carson-hocevar-josh-berry-rfk-racing/",
+    "driver_id": "4123",
+    "points": -25,
+    "official_published_date": "2026-11-03",
+    "date_evidence": "publicly_reported_by",
+    "time_source": "https://racer.com/2026/11/03/nascar-fines-docks-points-from-hocevar-and-berry-for-martinsville-incidents"
+  },
+  {
+    "round": 35,
+    "published": "2026-11-01T17:50:00-05:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2026/11/1/12635_UNOFFDRIVPTS.pdf",
+    "rows": [
+      [
+        "4030",
+        1,
+        2469
+      ],
+      [
+        "4153",
+        2,
+        2402
+      ],
+      [
+        "1361",
+        3,
+        2399
+      ],
+      [
+        "4228",
+        4,
+        2385
+      ],
+      [
+        "3859",
+        5,
+        2366
+      ],
+      [
+        "4065",
+        6,
+        2344
+      ],
+      [
+        "4023",
+        7,
+        2336
+      ],
+      [
+        "4368",
+        8,
+        2309
+      ],
+      [
+        "4184",
+        9,
+        2303
+      ],
+      [
+        "4062",
+        10,
+        2268
+      ],
+      [
+        "4180",
+        11,
+        2263
+      ],
+      [
+        "4326",
+        12,
+        2259
+      ],
+      [
+        "4025",
+        13,
+        2257
+      ],
+      [
+        "4070",
+        14,
+        2214
+      ],
+      [
+        "4113",
+        15,
+        2210
+      ],
+      [
+        "3989",
+        16,
+        2199
+      ],
+      [
+        "4469",
+        17,
+        771
+      ],
+      [
+        "4001",
+        18,
+        742
+      ],
+      [
+        "1816",
+        19,
+        714
+      ],
+      [
+        "3832",
+        20,
+        664
+      ],
+      [
+        "4123",
+        21,
+        652
+      ],
+      [
+        "4231",
+        22,
+        637
+      ],
+      [
+        "4059",
+        23,
+        626
+      ],
+      [
+        "3873",
+        24,
+        596
+      ],
+      [
+        "3774",
+        25,
+        592
+      ],
+      [
+        "4045",
+        26,
+        569
+      ],
+      [
+        "4272",
+        27,
+        559
+      ],
+      [
+        "3888",
+        28,
+        522
+      ],
+      [
+        "4092",
+        29,
+        510
+      ],
+      [
+        "4269",
+        30,
+        491
+      ],
+      [
+        "4224",
+        31,
+        458
+      ],
+      [
+        "4104",
+        32,
+        442
+      ],
+      [
+        "4481",
+        33,
+        392
+      ],
+      [
+        "4013",
+        34,
+        389
+      ],
+      [
+        "4125",
+        35,
+        262
+      ],
+      [
+        "2215",
+        36,
+        14
+      ],
+      [
+        "4541",
+        37,
+        11
+      ],
+      [
+        "1717",
+        38,
+        9
+      ],
+      [
+        "4284",
+        39,
+        8
+      ],
+      [
+        "3973",
+        40,
+        8
+      ],
+      [
+        "4387",
+        41,
+        0
+      ],
+      [
+        "4217",
+        42,
+        0
+      ],
+      [
+        "4133",
+        43,
+        0
+      ],
+      [
+        "3669",
+        44,
+        0
+      ],
+      [
+        "4004",
+        45,
+        0
+      ],
+      [
+        "34",
+        46,
+        0
+      ],
+      [
+        "4103",
+        47,
+        0
+      ],
+      [
+        "4451",
+        48,
+        0
+      ],
+      [
+        "4463",
+        49,
+        0
+      ],
+      [
+        "4232",
+        50,
+        0
+      ],
+      [
+        "4301",
+        51,
+        0
+      ],
+      [
+        "4213",
+        52,
+        0
+      ],
+      [
+        "3984",
+        53,
+        0
+      ],
+      [
+        "4096",
+        54,
+        0
+      ],
+      [
+        "4312",
+        55,
+        0
+      ]
+    ],
+    "id": "nascar-2026-r35-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2026,
+    "status": "provisional_at_publication",
+    "represented_penalties": []
+  },
+  {
+    "round": 26,
+    "published": "2026-08-29T23:31:00-04:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2026/8/29/12626_REUNOFFDRIVPTS.pdf",
+    "rows": [
+      [
+        "1361",
+        1,
+        2100
+      ],
+      [
+        "4023",
+        2,
+        2075
+      ],
+      [
+        "4065",
+        3,
+        2065
+      ],
+      [
+        "4368",
+        4,
+        2060
+      ],
+      [
+        "4228",
+        5,
+        2055
+      ],
+      [
+        "4153",
+        6,
+        2050
+      ],
+      [
+        "4030",
+        7,
+        2045
+      ],
+      [
+        "4062",
+        8,
+        2040
+      ],
+      [
+        "3859",
+        9,
+        2035
+      ],
+      [
+        "3989",
+        10,
+        2030
+      ],
+      [
+        "4113",
+        11,
+        2025
+      ],
+      [
+        "4326",
+        12,
+        2020
+      ],
+      [
+        "4184",
+        13,
+        2015
+      ],
+      [
+        "4025",
+        14,
+        2010
+      ],
+      [
+        "4180",
+        15,
+        2005
+      ],
+      [
+        "4070",
+        16,
+        2000
+      ],
+      [
+        "4469",
+        17,
+        605
+      ],
+      [
+        "1816",
+        18,
+        543
+      ],
+      [
+        "4001",
+        19,
+        518
+      ],
+      [
+        "3832",
+        20,
+        517
+      ],
+      [
+        "4059",
+        21,
+        498
+      ],
+      [
+        "4231",
+        22,
+        468
+      ],
+      [
+        "3774",
+        23,
+        463
+      ],
+      [
+        "4272",
+        24,
+        455
+      ],
+      [
+        "3873",
+        25,
+        435
+      ],
+      [
+        "3888",
+        26,
+        430
+      ],
+      [
+        "4092",
+        27,
+        418
+      ],
+      [
+        "4123",
+        28,
+        414
+      ],
+      [
+        "4269",
+        29,
+        402
+      ],
+      [
+        "4045",
+        30,
+        391
+      ],
+      [
+        "4224",
+        31,
+        346
+      ],
+      [
+        "4104",
+        32,
+        329
+      ],
+      [
+        "4013",
+        33,
+        310
+      ],
+      [
+        "4481",
+        34,
+        271
+      ],
+      [
+        "4125",
+        35,
+        201
+      ],
+      [
+        "2215",
+        36,
+        13
+      ],
+      [
+        "4541",
+        37,
+        11
+      ],
+      [
+        "1717",
+        38,
+        9
+      ],
+      [
+        "4284",
+        39,
+        8
+      ],
+      [
+        "3973",
+        40,
+        4
+      ],
+      [
+        "4387",
+        41,
+        0
+      ],
+      [
+        "4217",
+        42,
+        0
+      ],
+      [
+        "4133",
+        43,
+        0
+      ],
+      [
+        "3669",
+        44,
+        0
+      ],
+      [
+        "34",
+        45,
+        0
+      ],
+      [
+        "4451",
+        46,
+        0
+      ],
+      [
+        "4463",
+        47,
+        0
+      ],
+      [
+        "4232",
+        48,
+        0
+      ],
+      [
+        "4004",
+        49,
+        0
+      ],
+      [
+        "4301",
+        50,
+        0
+      ],
+      [
+        "4213",
+        51,
+        0
+      ],
+      [
+        "3984",
+        52,
+        0
+      ],
+      [
+        "4103",
+        53,
+        0
+      ],
+      [
+        "4096",
+        54,
+        0
+      ],
+      [
+        "4312",
+        55,
+        0
+      ]
+    ],
+    "id": "nascar-2026-r26-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2026,
+    "status": "provisional_at_publication",
+    "represented_penalties": []
+  },
+  {
+    "round": 18,
+    "published": "2026-06-28T19:09:00-04:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2026/6/28/12618_UNOFFDRIVPTS.pdf",
+    "rows": [
+      [
+        "1361",
+        1,
+        719
+      ],
+      [
+        "4065",
+        2,
+        718
+      ],
+      [
+        "4023",
+        3,
+        615
+      ],
+      [
+        "4368",
+        4,
+        589
+      ],
+      [
+        "4030",
+        5,
+        571
+      ],
+      [
+        "4062",
+        6,
+        554
+      ],
+      [
+        "3989",
+        7,
+        518
+      ],
+      [
+        "4326",
+        8,
+        509
+      ],
+      [
+        "4113",
+        9,
+        484
+      ],
+      [
+        "4153",
+        10,
+        472
+      ],
+      [
+        "4228",
+        11,
+        468
+      ],
+      [
+        "4184",
+        12,
+        446
+      ],
+      [
+        "4025",
+        13,
+        444
+      ],
+      [
+        "4469",
+        14,
+        425
+      ],
+      [
+        "4070",
+        15,
+        402
+      ],
+      [
+        "4180",
+        16,
+        401
+      ],
+      [
+        "4059",
+        17,
+        389
+      ],
+      [
+        "1816",
+        18,
+        376
+      ],
+      [
+        "3774",
+        19,
+        375
+      ],
+      [
+        "3859",
+        20,
+        370
+      ],
+      [
+        "3832",
+        21,
+        369
+      ],
+      [
+        "4001",
+        22,
+        356
+      ],
+      [
+        "4272",
+        23,
+        340
+      ],
+      [
+        "3888",
+        24,
+        319
+      ],
+      [
+        "4269",
+        25,
+        317
+      ],
+      [
+        "4231",
+        26,
+        314
+      ],
+      [
+        "4092",
+        27,
+        310
+      ],
+      [
+        "3873",
+        28,
+        280
+      ],
+      [
+        "4045",
+        29,
+        231
+      ],
+      [
+        "4224",
+        30,
+        221
+      ],
+      [
+        "4123",
+        31,
+        217
+      ],
+      [
+        "4104",
+        32,
+        211
+      ],
+      [
+        "4013",
+        33,
+        204
+      ],
+      [
+        "4481",
+        34,
+        198
+      ],
+      [
+        "4125",
+        35,
+        156
+      ],
+      [
+        "4541",
+        36,
+        11
+      ],
+      [
+        "2215",
+        37,
+        10
+      ],
+      [
+        "1717",
+        38,
+        9
+      ],
+      [
+        "4284",
+        39,
+        8
+      ],
+      [
+        "3973",
+        40,
+        3
+      ],
+      [
+        "4387",
+        41,
+        0
+      ],
+      [
+        "4133",
+        42,
+        0
+      ],
+      [
+        "3669",
+        43,
+        0
+      ],
+      [
+        "34",
+        44,
+        0
+      ],
+      [
+        "4451",
+        45,
+        0
+      ],
+      [
+        "4463",
+        46,
+        0
+      ],
+      [
+        "4232",
+        47,
+        0
+      ],
+      [
+        "4004",
+        48,
+        0
+      ],
+      [
+        "4301",
+        49,
+        0
+      ],
+      [
+        "4213",
+        50,
+        0
+      ],
+      [
+        "3984",
+        51,
+        0
+      ],
+      [
+        "4096",
+        52,
+        0
+      ],
+      [
+        "4312",
+        53,
+        0
+      ]
+    ],
+    "id": "nascar-2026-r18-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2026,
+    "status": "provisional_at_publication",
+    "represented_penalties": []
+  },
+  {
+    "id": "f1-2026-r1-entry-list-v2",
+    "kind": "roster",
+    "series": "f1",
+    "season": 2026,
+    "round": 1,
+    "published": "2026-03-06T01:10:00+01:00",
+    "complete": true,
+    "source": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_entry_list_v2.pdf",
+    "rows": [
+      {
+        "driver_id": "alexander-albon",
+        "driver": "Alexander Albon",
+        "team": "williams",
+        "vehicle_make": "mercedes",
+        "vehicle_model": "williams-fw48",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "arvid-lindblad",
+        "driver": "Arvid Lindblad",
+        "team": "racing-bulls",
+        "vehicle_make": "red-bull-ford",
+        "vehicle_model": "racing-bulls-vcarb-03",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "carlos-sainz-jr",
+        "driver": "Carlos Sainz Jr.",
+        "team": "williams",
+        "vehicle_make": "mercedes",
+        "vehicle_model": "williams-fw48",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "charles-leclerc",
+        "driver": "Charles Leclerc",
+        "team": "ferrari",
+        "vehicle_make": "ferrari",
+        "vehicle_model": "ferrari-sf-26",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "esteban-ocon",
+        "driver": "Esteban Ocon",
+        "team": "haas",
+        "vehicle_make": "ferrari",
+        "vehicle_model": "haas-vf-26",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "fernando-alonso",
+        "driver": "Fernando Alonso",
+        "team": "aston-martin",
+        "vehicle_make": "honda",
+        "vehicle_model": "aston-martin-amr26",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "franco-colapinto",
+        "driver": "Franco Colapinto",
+        "team": "alpine",
+        "vehicle_make": "mercedes",
+        "vehicle_model": "alpine-a526",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "gabriel-bortoleto",
+        "driver": "Gabriel Bortoleto",
+        "team": "audi",
+        "vehicle_make": "audi",
+        "vehicle_model": "audi-r26",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "george-russell",
+        "driver": "George Russell",
+        "team": "mercedes",
+        "vehicle_make": "mercedes",
+        "vehicle_model": "mercedes-f1-w17",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "isack-hadjar",
+        "driver": "Isack Hadjar",
+        "team": "red-bull",
+        "vehicle_make": "red-bull-ford",
+        "vehicle_model": "red-bull-rb22",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "kimi-antonelli",
+        "driver": "Kimi Antonelli",
+        "team": "mercedes",
+        "vehicle_make": "mercedes",
+        "vehicle_model": "mercedes-f1-w17",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "lance-stroll",
+        "driver": "Lance Stroll",
+        "team": "aston-martin",
+        "vehicle_make": "honda",
+        "vehicle_model": "aston-martin-amr26",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "lando-norris",
+        "driver": "Lando Norris",
+        "team": "mclaren",
+        "vehicle_make": "mercedes",
+        "vehicle_model": "mclaren-mcl40",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "lewis-hamilton",
+        "driver": "Lewis Hamilton",
+        "team": "ferrari",
+        "vehicle_make": "ferrari",
+        "vehicle_model": "ferrari-sf-26",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "liam-lawson",
+        "driver": "Liam Lawson",
+        "team": "racing-bulls",
+        "vehicle_make": "red-bull-ford",
+        "vehicle_model": "racing-bulls-vcarb-03",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "max-verstappen",
+        "driver": "Max Verstappen",
+        "team": "red-bull",
+        "vehicle_make": "red-bull-ford",
+        "vehicle_model": "red-bull-rb22",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "nico-hulkenberg",
+        "driver": "Nico Hülkenberg",
+        "team": "audi",
+        "vehicle_make": "audi",
+        "vehicle_model": "audi-r26",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "oliver-bearman",
+        "driver": "Oliver Bearman",
+        "team": "haas",
+        "vehicle_make": "ferrari",
+        "vehicle_model": "haas-vf-26",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "oscar-piastri",
+        "driver": "Oscar Piastri",
+        "team": "mclaren",
+        "vehicle_make": "mercedes",
+        "vehicle_model": "mclaren-mcl40",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "pierre-gasly",
+        "driver": "Pierre Gasly",
+        "team": "alpine",
+        "vehicle_make": "mercedes",
+        "vehicle_model": "alpine-a526",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "sergio-perez",
+        "driver": "Sergio Pérez",
+        "team": "cadillac",
+        "vehicle_make": "ferrari",
+        "vehicle_model": "cadillac-ca01",
+        "vehicle_generation": "active_aero"
+      },
+      {
+        "driver_id": "valtteri-bottas",
+        "driver": "Valtteri Bottas",
+        "team": "cadillac",
+        "vehicle_make": "ferrari",
+        "vehicle_model": "cadillac-ca01",
+        "vehicle_generation": "active_aero"
+      }
+    ]
+  },
+  {
+    "id": "fe-2026-season-announced-roster",
+    "kind": "roster",
+    "series": "formula_e",
+    "season": 2026,
+    "published": "2025-12-01",
+    "utc_offset": "+00:00",
+    "complete": true,
+    "source": "https://www.fiaformulae.com/en/news/races/preview-formula-e-is-back-with-a-sizzling-sao-paulo-season-opener",
+    "rows": [
+      {
+        "driver_id": "antonio-felix-da-costa",
+        "driver": "António Félix Da Costa",
+        "team": "jaguar-tcs-racing",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "dan-ticktum",
+        "driver": "Dan Ticktum",
+        "team": "cupra-kiro",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "edoardo-mortara",
+        "driver": "Edoardo Mortara",
+        "team": "mahindra-racing",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "felipe-drugovich",
+        "driver": "Felipe Drugovich",
+        "team": "andretti-formula-e",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "jake-dennis",
+        "driver": "Jake Dennis",
+        "team": "andretti-formula-e",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "jean-eric-vergne",
+        "driver": "Jean-Éric Vergne",
+        "team": "citroen-racing",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "joel-eriksson",
+        "driver": "Joel Eriksson",
+        "team": "envision-racing",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "josep-maria-marti",
+        "driver": "Josep Maria Martí",
+        "team": "cupra-kiro",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "lucas-di-grassi",
+        "driver": "Lucas Di Grassi",
+        "team": "lola-yamaha-abt-formula-e-team",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "maximilian-gunther",
+        "driver": "Maximilian Günther",
+        "team": "ds-penske",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "mitch-evans",
+        "driver": "Mitch Evans",
+        "team": "jaguar-tcs-racing",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "nick-cassidy",
+        "driver": "Nick Cassidy",
+        "team": "citroen-racing",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "nico-muller",
+        "driver": "Nico Müller",
+        "team": "porsche-formula-e-team",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "norman-nato",
+        "driver": "Norman Nato",
+        "team": "nissan-formula-e-team",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "nyck-de-vries",
+        "driver": "Nyck De Vries",
+        "team": "mahindra-racing",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "oliver-rowland",
+        "driver": "Oliver Rowland",
+        "team": "nissan-formula-e-team",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "pascal-wehrlein",
+        "driver": "Pascal Wehrlein",
+        "team": "porsche-formula-e-team",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "sebastien-buemi",
+        "driver": "Sébastien Buemi",
+        "team": "envision-racing",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "taylor-barnard",
+        "driver": "Taylor Barnard",
+        "team": "ds-penske",
+        "vehicle_generation": "gen3_evo"
+      },
+      {
+        "driver_id": "zane-maloney",
+        "driver": "Zane Maloney",
+        "team": "lola-yamaha-abt-formula-e-team",
+        "vehicle_generation": "gen3_evo"
+      }
+    ]
+  },
+  {
+    "id": "fe-2025-r3-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2025,
+    "round": 3,
+    "published": "2025-02-12",
+    "utc_offset": "+03:00",
+    "source": "https://www.mouser.com/pdfDocs/dspenske-jeddah-2025.pdf",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "fe-2025-r4-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2025,
+    "round": 4,
+    "published": "2025-02-12",
+    "utc_offset": "+03:00",
+    "source": "https://www.mouser.com/pdfDocs/dspenske-jeddah-2025.pdf",
+    "fields": {
+      "pit_boost": 0
+    }
+  },
+  {
+    "id": "fe-2025-r6-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2025,
+    "round": 6,
+    "published": "2025-04-30",
+    "utc_offset": "+02:00",
+    "source": "https://newsroom.porsche.com/en/2025/motorsports/porsche-99x-electric-abb-fia-formula-e-world-championship-monaco-preview-39370.html",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "fe-2025-r7-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2025,
+    "round": 7,
+    "published": "2025-04-30",
+    "utc_offset": "+02:00",
+    "source": "https://newsroom.porsche.com/en/2025/motorsports/porsche-99x-electric-abb-fia-formula-e-world-championship-monaco-preview-39370.html",
+    "fields": {
+      "pit_boost": 0
+    }
+  },
+  {
+    "id": "fe-2025-r8-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2025,
+    "round": 8,
+    "published": "2025-05-13",
+    "utc_offset": "+02:00",
+    "source": "https://newsroom.porsche.com/en/2025/motorsports/porsche-99x-electric-abb-fia-formula-e-world-championship-tokyo-preview-39473.html",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "fe-2025-r9-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2025,
+    "round": 9,
+    "published": "2025-05-13",
+    "utc_offset": "+02:00",
+    "source": "https://newsroom.porsche.com/en/2025/motorsports/porsche-99x-electric-abb-fia-formula-e-world-championship-tokyo-preview-39473.html",
+    "fields": {
+      "pit_boost": 0
+    }
+  },
+  {
+    "id": "fe-2025-r10-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2025,
+    "round": 10,
+    "published": "2025-05-29",
+    "utc_offset": "+08:00",
+    "source": "https://fe-noticeboard.s3.amazonaws.com/10_2024-25/10_R10%20Shanghai/002_Doc%202%20-%20VISA.pdf",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "fe-2025-r11-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2025,
+    "round": 11,
+    "published": "2025-05-29",
+    "utc_offset": "+08:00",
+    "source": "https://fe-noticeboard.s3.amazonaws.com/10_2024-25/10_R10%20Shanghai/002_Doc%202%20-%20VISA.pdf",
+    "fields": {
+      "pit_boost": 0
+    }
+  },
+  {
+    "id": "fe-2025-r13-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2025,
+    "round": 13,
+    "published": "2025-07-10",
+    "utc_offset": "+02:00",
+    "source": "https://thegirlswho-motorsport.com/2025/07/10/fe-berlin-e-prix-2025-preview-the-penultimate-weekend/",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "fe-2025-r14-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2025,
+    "round": 14,
+    "published": "2025-07-10",
+    "utc_offset": "+02:00",
+    "source": "https://thegirlswho-motorsport.com/2025/07/10/fe-berlin-e-prix-2025-preview-the-penultimate-weekend/",
+    "fields": {
+      "pit_boost": 0
+    }
+  },
+  {
+    "id": "fe-2025-r15-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2025,
+    "round": 15,
+    "published": "2025-07-23",
+    "utc_offset": "-04:00",
+    "source": "https://andrettiglobal.com/news/2025/07/2025-london-e-prix-race-preview/",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "fe-2025-r16-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2025,
+    "round": 16,
+    "published": "2025-07-23",
+    "utc_offset": "-04:00",
+    "source": "https://andrettiglobal.com/news/2025/07/2025-london-e-prix-race-preview/",
+    "fields": {
+      "pit_boost": 0
+    }
+  },
+  {
+    "id": "fe-2026-r4-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 4,
+    "published": "2026-02-09",
+    "utc_offset": "+00:00",
+    "source": "https://www.fiaformulae.com/en/news/races/formula-e-and-fortescue-zero-extend-pit-boost-partnership-into-season-12",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "fe-2026-r5-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 5,
+    "published": "2026-02-09",
+    "utc_offset": "+00:00",
+    "source": "https://www.fiaformulae.com/en/news/races/formula-e-and-fortescue-zero-extend-pit-boost-partnership-into-season-12",
+    "fields": {
+      "pit_boost": 0
+    }
+  },
+  {
+    "id": "fe-2026-r6-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 6,
+    "published": "2026-03-05",
+    "utc_offset": "+00:00",
+    "source": "https://www.fiaformulae.com/en/news/races/pit-boost-returns-for-the-cupra-raval-madrid-e-prix",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "fe-2026-r7-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 7,
+    "published": "2026-04-28",
+    "utc_offset": "+01:00",
+    "source": "https://www.fiaformulae.com/en/news/races/track-map-what-does-the-berlin-e-prix-circuit-look-like",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "fe-2026-r8-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 8,
+    "published": "2026-04-28",
+    "utc_offset": "+01:00",
+    "source": "https://www.fiaformulae.com/en/news/races/track-map-what-does-the-berlin-e-prix-circuit-look-like",
+    "fields": {
+      "pit_boost": 0
+    }
+  },
+  {
+    "id": "fe-2026-r9-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 9,
+    "published": "2026-05-13",
+    "utc_offset": "-04:00",
+    "source": "https://andrettiglobal.com/news/2026/05/s12-monaco-preview/",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "fe-2026-r10-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 10,
+    "published": "2026-05-13",
+    "utc_offset": "-04:00",
+    "source": "https://andrettiglobal.com/news/2026/05/s12-monaco-preview/",
+    "fields": {
+      "pit_boost": 0
+    }
+  },
+  {
+    "id": "fe-2026-r12-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 12,
+    "published": "2026-06-29",
+    "utc_offset": "+01:00",
+    "source": "https://www.fiaformulae.com/en/news/races/preview-shanghai-s12",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "fe-2026-r13-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 13,
+    "published": "2026-06-29",
+    "utc_offset": "+01:00",
+    "source": "https://www.fiaformulae.com/en/news/races/preview-shanghai-s12",
+    "fields": {
+      "pit_boost": 0
+    }
+  },
+  {
+    "id": "fe-2026-r14-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 14,
+    "published": "2026-07-22T15:36:00+01:00",
+    "source": "https://coffeecornermotorsport.com/tokyo-e-prix-2026/",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "fe-2026-r15-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 15,
+    "published": "2026-07-22T15:36:00+01:00",
+    "source": "https://coffeecornermotorsport.com/tokyo-e-prix-2026/",
+    "fields": {
+      "pit_boost": 0
+    }
+  },
+  {
+    "id": "fe-2026-r16-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 16,
+    "published": "2026-08-13",
+    "utc_offset": "+01:00",
+    "source": "https://coffeecornermotorsport.com/2026-london-e-prix-preview/",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "fe-2026-r17-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 17,
+    "published": "2026-08-13",
+    "utc_offset": "+01:00",
+    "source": "https://coffeecornermotorsport.com/2026-london-e-prix-preview/",
+    "fields": {
+      "pit_boost": 0
+    }
+  },
+  {
+    "id": "fe-2026-r11-pit-boost",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 11,
+    "published": "2026-02-09",
+    "utc_offset": "+00:00",
+    "source": "https://www.fiaformulae.com/en/news/races/formula-e-and-fortescue-zero-extend-pit-boost-partnership-into-season-12",
+    "fields": {
+      "pit_boost": 0
+    },
+    "status": "announced_schedule"
+  },
+  {
+    "id": "fe-2027-mexico",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2027,
+    "round": 1,
+    "published": "2026-11-12",
+    "utc_offset": "+00:00",
+    "source": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627",
+    "fields": {
+      "circuit": "ciudad-de-mexico",
+      "course_type": "permanent",
+      "surface": "tarmac",
+      "scoring_format": "standard",
+      "has_sprint": 0
+    }
+  },
+  {
+    "id": "fe-2027-mexico-pit",
+    "kind": "rules",
+    "series": "formula_e",
+    "season": 2027,
+    "round": 1,
+    "published": "2026-06-23",
+    "utc_offset": "+01:00",
+    "source": "https://www.fiaformulae.com/en/news/races/formula-e-and-fia-unveil-record-breaking-21-race-2026-27-calendar-for-gen4-era",
+    "fields": {
+      "pit_boost": 1
+    }
+  },
+  {
+    "id": "f1-2026-r1-final-grid",
+    "kind": "grid",
+    "series": "f1",
+    "season": 2026,
+    "round": 1,
+    "published": "2026-03-08T04:00:00+01:00",
+    "source": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_final_starting_grid.pdf",
+    "positions": {
+      "george-russell": 1,
+      "kimi-antonelli": 2,
+      "isack-hadjar": 3,
+      "charles-leclerc": 4,
+      "oscar-piastri": 5,
+      "lando-norris": 6,
+      "lewis-hamilton": 7,
+      "liam-lawson": 8,
+      "arvid-lindblad": 9,
+      "gabriel-bortoleto": 10,
+      "nico-hulkenberg": 11,
+      "oliver-bearman": 12,
+      "esteban-ocon": 13,
+      "pierre-gasly": 14,
+      "alexander-albon": 15,
+      "franco-colapinto": 16,
+      "fernando-alonso": 17,
+      "sergio-perez": 18,
+      "valtteri-bottas": 19,
+      "max-verstappen": 20,
+      "carlos-sainz-jr": 21,
+      "lance-stroll": 22
+    }
+  },
+  {
+    "id": "fe-2024-berlin-changes",
+    "kind": "roster",
+    "series": "formula_e",
+    "season": 2024,
+    "rounds": [
+      9,
+      10
+    ],
+    "published": "2024-05-07",
+    "utc_offset": "+01:00",
+    "source": "https://www.fiaformulae.com/en/news/drivers/five-things-to-look-forward-to-in-berlin",
+    "complete": false,
+    "withdrawn": [
+      "sam-bird",
+      "sebastien-buemi",
+      "robin-frijns",
+      "nyck-de-vries",
+      "nico-muller"
+    ],
+    "rows": [
+      {
+        "driver_id": "taylor-barnard",
+        "driver": "Taylor Barnard",
+        "team": "neom-mclaren-formula-e-team"
+      },
+      {
+        "driver_id": "joel-eriksson",
+        "driver": "Joel Eriksson",
+        "team": "envision-racing"
+      },
+      {
+        "driver_id": "paul-aron",
+        "driver": "Paul Aron",
+        "team": "envision-racing"
+      },
+      {
+        "driver_id": "jordan-king",
+        "driver": "Jordan King",
+        "team": "mahindra-racing"
+      },
+      {
+        "driver_id": "kelvin-van-der-linde",
+        "driver": "Kelvin van der Linde",
+        "team": "abt-cupra-formula-e-team"
+      }
+    ]
+  },
+  {
+    "id": "fe-2025-berlin-drugovich",
+    "kind": "roster",
+    "series": "formula_e",
+    "season": 2025,
+    "rounds": [
+      13,
+      14
+    ],
+    "published": "2025-07-02",
+    "utc_offset": "+01:00",
+    "source": "https://www.fiaformulae.com/en/news/teams/drugovich-t",
+    "complete": false,
+    "withdrawn": [
+      "nyck-de-vries"
+    ],
+    "rows": [
+      {
+        "driver_id": "felipe-drugovich",
+        "driver": "Felipe Drugovich",
+        "team": "mahindra-racing",
+        "vehicle_generation": "gen3_evo"
+      }
+    ]
+  },
+  {
+    "id": "fe-2027-mexico-season-roster-as-of-20261211",
+    "kind": "roster",
+    "series": "formula_e",
+    "season": 2027,
+    "round": 1,
+    "source": "https://www.fiaformulae.com/en/news/drivers/whos-on-the-grid-formula-es-2026-27-driver-lineup-so-far",
+    "related_sources": [
+      "https://www.fiaformulae.com/en/news/drivers/dtm-champion-ayhancan-gueven-signs-with-fusion-formula-e-for-2027-season",
+      "https://d112sbqg9gqc2x.cloudfront.net/formula-e/files/results/12_Season%202027%20-%202026-27/00_R00%20Madrid%20Testing/Event%20Information/S2027_JAR_Official%20Entry%20List.pdf"
+    ],
+    "complete": false,
+    "expected_field_size": 24,
+    "rows": [
+      {
+        "team": "andretti-formula-e",
+        "vehicle_make": "Nissan",
+        "vehicle_model": "Nissan e-4ORCE 06",
+        "driver_id": "jake-dennis",
+        "driver": "Jake Dennis",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "andretti-formula-e",
+        "vehicle_make": "Nissan",
+        "vehicle_model": "Nissan e-4ORCE 06",
+        "driver_id": "felipe-drugovich",
+        "driver": "Felipe Drugovich",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "citroen-racing",
+        "vehicle_make": "Stellantis",
+        "vehicle_model": "Citroën Racing ë-CX",
+        "driver_id": "jean-eric-vergne",
+        "driver": "Jean-Éric Vergne",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "citroen-racing",
+        "vehicle_make": "Stellantis",
+        "vehicle_model": "Citroën Racing ë-CX",
+        "driver_id": "nick-cassidy",
+        "driver": "Nick Cassidy",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "cupra-kiro",
+        "vehicle_make": "Porsche",
+        "vehicle_model": "Porsche 975 RSE",
+        "driver_id": "josep-maria-marti",
+        "driver": "Josep Maria Martí",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "cupra-kiro",
+        "vehicle_make": "Porsche",
+        "vehicle_model": "Porsche 975 RSE",
+        "driver_id": "jake-hughes",
+        "driver": "Jake Hughes",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "fortescue-zero-racing",
+        "vehicle_make": "Jaguar",
+        "vehicle_model": "Jaguar I-Type 08",
+        "driver_id": "dan-ticktum",
+        "driver": "Dan Ticktum",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "jaguar-tcs-racing",
+        "vehicle_make": "Jaguar",
+        "vehicle_model": "Jaguar I-Type 08",
+        "driver_id": "antonio-felix-da-costa",
+        "driver": "António Félix da Costa",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "jaguar-tcs-racing",
+        "vehicle_make": "Jaguar",
+        "vehicle_model": "Jaguar I-Type 08",
+        "driver_id": "stoffel-vandoorne",
+        "driver": "Stoffel Vandoorne",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "lola-formula-e-team",
+        "vehicle_make": "Lola",
+        "vehicle_model": "Lola T004",
+        "driver_id": "robert-shwartzman",
+        "driver": "Robert Shwartzman",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "lola-formula-e-team",
+        "vehicle_make": "Lola",
+        "vehicle_model": "Lola T004",
+        "driver_id": "enzo-fittipaldi",
+        "driver": "Enzo Fittipaldi",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "mahindra-racing",
+        "vehicle_make": "Mahindra",
+        "vehicle_model": "M13Electro",
+        "driver_id": "nyck-de-vries",
+        "driver": "Nyck de Vries",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "mahindra-racing",
+        "vehicle_make": "Mahindra",
+        "vehicle_model": "M13Electro",
+        "driver_id": "edoardo-mortara",
+        "driver": "Edoardo Mortara",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "nissan-formula-e-team",
+        "vehicle_make": "Nissan",
+        "vehicle_model": "Nissan e-4ORCE 06",
+        "driver_id": "oliver-rowland",
+        "driver": "Oliver Rowland",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "nissan-formula-e-team",
+        "vehicle_make": "Nissan",
+        "vehicle_model": "Nissan e-4ORCE 06",
+        "driver_id": "zane-maloney",
+        "driver": "Zane Maloney",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "opel-gse-formula-e-team",
+        "vehicle_make": "Stellantis",
+        "vehicle_model": "Opel GSE 27FE",
+        "driver_id": "mitch-evans",
+        "driver": "Mitch Evans",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "opel-gse-formula-e-team",
+        "vehicle_make": "Stellantis",
+        "vehicle_model": "Opel GSE 27FE",
+        "driver_id": "theo-pourchaire",
+        "driver": "Théo Pourchaire",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "envision-racing",
+        "vehicle_make": "Jaguar",
+        "vehicle_model": "Jaguar I-Type 08",
+        "driver_id": "maximilian-gunther",
+        "driver": "Maximilian Günther",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "envision-racing",
+        "vehicle_make": "Jaguar",
+        "vehicle_model": "Jaguar I-Type 08",
+        "driver_id": "zak-osullivan",
+        "driver": "Zak O’Sullivan",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "porsche-formula-e-team",
+        "vehicle_make": "Porsche",
+        "vehicle_model": "Porsche 975 RSE",
+        "driver_id": "pascal-wehrlein",
+        "driver": "Pascal Wehrlein",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "porsche-formula-e-team",
+        "vehicle_make": "Porsche",
+        "vehicle_model": "Porsche 975 RSE",
+        "driver_id": "nico-muller",
+        "driver": "Nico Müller",
+        "vehicle_generation": "gen4"
+      },
+      {
+        "team": "fusion-formula-e-team",
+        "vehicle_make": "Porsche",
+        "vehicle_model": "Porsche 975 RSE",
+        "driver_id": "ayhancan-guven",
+        "driver": "Ayhancan Güven",
+        "vehicle_generation": "gen4",
+        "entry_source": "https://www.fiaformulae.com/en/news/drivers/dtm-champion-ayhancan-gueven-signs-with-fusion-formula-e-for-2027-season",
+        "entry_published": "2026-12-04"
+      }
+    ],
+    "published": "2026-12-11T07:01:08.938507+00:00",
+    "date_evidence": "first_observed_in_project"
+  },
+  {
+    "id": "fe-2027-mexico-timetable-observed",
+    "kind": "calendar",
+    "series": "formula_e",
+    "season": 2027,
+    "round": 1,
+    "source": "https://www.fiaformulae.com/en/mexicocity",
+    "event": "2027 Bridgestone Mexico City E-Prix",
+    "meeting": "formula-e-2027-mexico-city",
+    "start": "2027-01-16T15:05:00-06:00",
+    "information_cutoff": "2027-01-15T16:15:00-06:00",
+    "published": "2026-12-11T07:01:08.938507+00:00",
+    "date_evidence": "first_observed_in_project"
+  },
+  {
+    "id": "nascar-2019-r18-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2019,
+    "round": 18,
+    "published": "2019-07-07T19:02:00-04:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2019/07/2019-18cup-points.pdf",
+    "status": "provisional_at_publication",
+    "represented_penalties": [],
+    "rows": [
+      [
+        "3859",
+        1,
+        700
+      ],
+      [
+        "454",
+        2,
+        682
+      ],
+      [
+        "1416",
+        3,
+        625
+      ],
+      [
+        "1816",
+        4,
+        613
+      ],
+      [
+        "3368",
+        5,
+        597
+      ],
+      [
+        "1361",
+        6,
+        588
+      ],
+      [
+        "4062",
+        7,
+        585
+      ],
+      [
+        "453",
+        8,
+        564
+      ],
+      [
+        "4045",
+        9,
+        534
+      ],
+      [
+        "40",
+        10,
+        512
+      ],
+      [
+        "4023",
+        11,
+        508
+      ],
+      [
+        "4184",
+        12,
+        498
+      ],
+      [
+        "1717",
+        13,
+        474
+      ],
+      [
+        "4030",
+        14,
+        473
+      ],
+      [
+        "339",
+        15,
+        444
+      ],
+      [
+        "2394",
+        16,
+        443
+      ],
+      [
+        "4113",
+        17,
+        440
+      ],
+      [
+        "4059",
+        18,
+        430
+      ],
+      [
+        "3888",
+        19,
+        398
+      ],
+      [
+        "2225",
+        20,
+        390
+      ],
+      [
+        "3989",
+        21,
+        369
+      ],
+      [
+        "3873",
+        22,
+        366
+      ],
+      [
+        "4013",
+        23,
+        310
+      ],
+      [
+        "4093",
+        24,
+        293
+      ],
+      [
+        "3916",
+        25,
+        276
+      ],
+      [
+        "4070",
+        26,
+        235
+      ],
+      [
+        "3832",
+        27,
+        222
+      ],
+      [
+        "4025",
+        28,
+        218
+      ],
+      [
+        "4096",
+        29,
+        213
+      ],
+      [
+        "2674",
+        30,
+        208
+      ],
+      [
+        "4131",
+        31,
+        181
+      ],
+      [
+        "3120",
+        32,
+        51
+      ],
+      [
+        "4229",
+        33,
+        43
+      ],
+      [
+        "3669",
+        34,
+        29
+      ],
+      [
+        "2208",
+        35,
+        19
+      ],
+      [
+        "157",
+        36,
+        2
+      ],
+      [
+        "2215",
+        37,
+        1
+      ],
+      [
+        "4172",
+        38,
+        0
+      ],
+      [
+        "1165",
+        39,
+        0
+      ],
+      [
+        "4065",
+        40,
+        0
+      ],
+      [
+        "4001",
+        41,
+        0
+      ],
+      [
+        "3808",
+        42,
+        0
+      ],
+      [
+        "3914",
+        43,
+        0
+      ],
+      [
+        "3973",
+        44,
+        0
+      ],
+      [
+        "3894",
+        45,
+        0
+      ],
+      [
+        "4257",
+        46,
+        0
+      ],
+      [
+        "4004",
+        47,
+        0
+      ],
+      [
+        "4125",
+        48,
+        0
+      ],
+      [
+        "4142",
+        49,
+        0
+      ],
+      [
+        "4018",
+        50,
+        0
+      ],
+      [
+        "3709",
+        51,
+        0
+      ],
+      [
+        "4213",
+        52,
+        0
+      ],
+      [
+        "3984",
+        53,
+        0
+      ],
+      [
+        "4103",
+        54,
+        0
+      ],
+      [
+        "4187",
+        55,
+        0
+      ],
+      [
+        "3952",
+        56,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "nascar-2020-r18-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2020,
+    "round": 18,
+    "published": "2020-07-19T18:56:00-05:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2020/7/19/2020-18cup-points.pdf",
+    "status": "provisional_at_publication",
+    "represented_penalties": [],
+    "rows": [
+      [
+        "1416",
+        1,
+        721
+      ],
+      [
+        "4023",
+        2,
+        630
+      ],
+      [
+        "1816",
+        3,
+        615
+      ],
+      [
+        "3859",
+        4,
+        607
+      ],
+      [
+        "4062",
+        5,
+        604
+      ],
+      [
+        "1361",
+        6,
+        578
+      ],
+      [
+        "3368",
+        7,
+        557
+      ],
+      [
+        "40",
+        8,
+        534
+      ],
+      [
+        "453",
+        9,
+        533
+      ],
+      [
+        "454",
+        10,
+        520
+      ],
+      [
+        "4045",
+        11,
+        508
+      ],
+      [
+        "3916",
+        12,
+        476
+      ],
+      [
+        "339",
+        13,
+        461
+      ],
+      [
+        "3873",
+        14,
+        428
+      ],
+      [
+        "1717",
+        15,
+        427
+      ],
+      [
+        "4184",
+        16,
+        425
+      ],
+      [
+        "4065",
+        17,
+        413
+      ],
+      [
+        "4059",
+        18,
+        403
+      ],
+      [
+        "4025",
+        19,
+        351
+      ],
+      [
+        "3989",
+        20,
+        341
+      ],
+      [
+        "4153",
+        21,
+        325
+      ],
+      [
+        "4104",
+        22,
+        322
+      ],
+      [
+        "3888",
+        23,
+        321
+      ],
+      [
+        "3832",
+        24,
+        320
+      ],
+      [
+        "4092",
+        25,
+        307
+      ],
+      [
+        "2394",
+        26,
+        300
+      ],
+      [
+        "4013",
+        27,
+        255
+      ],
+      [
+        "1810",
+        28,
+        253
+      ],
+      [
+        "4096",
+        29,
+        243
+      ],
+      [
+        "4070",
+        30,
+        190
+      ],
+      [
+        "4113",
+        31,
+        184
+      ],
+      [
+        "4144",
+        32,
+        129
+      ],
+      [
+        "4030",
+        33,
+        121
+      ],
+      [
+        "4229",
+        34,
+        88
+      ],
+      [
+        "1165",
+        35,
+        46
+      ],
+      [
+        "3120",
+        36,
+        36
+      ],
+      [
+        "2674",
+        37,
+        33
+      ],
+      [
+        "4211",
+        38,
+        10
+      ],
+      [
+        "4172",
+        39,
+        0
+      ],
+      [
+        "4001",
+        40,
+        0
+      ],
+      [
+        "3984",
+        41,
+        0
+      ],
+      [
+        "3669",
+        42,
+        0
+      ],
+      [
+        "3973",
+        43,
+        0
+      ],
+      [
+        "4004",
+        44,
+        0
+      ],
+      [
+        "4142",
+        45,
+        0
+      ],
+      [
+        "4103",
+        46,
+        0
+      ],
+      [
+        "4213",
+        47,
+        0
+      ],
+      [
+        "3170",
+        48,
+        0
+      ],
+      [
+        "34",
+        49,
+        0
+      ],
+      [
+        "4257",
+        50,
+        0
+      ],
+      [
+        "4232",
+        51,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "nascar-2021-r18-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2021,
+    "round": 18,
+    "published": "2021-06-26T18:35:00-04:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2021/6/26/2021-18cup-points.pdf",
+    "status": "provisional_at_publication",
+    "represented_penalties": [],
+    "rows": [
+      [
+        "1361",
+        1,
+        729
+      ],
+      [
+        "4030",
+        2,
+        721
+      ],
+      [
+        "4184",
+        3,
+        655
+      ],
+      [
+        "3859",
+        4,
+        623
+      ],
+      [
+        "4062",
+        5,
+        617
+      ],
+      [
+        "454",
+        6,
+        606
+      ],
+      [
+        "3368",
+        7,
+        565
+      ],
+      [
+        "1416",
+        8,
+        552
+      ],
+      [
+        "4023",
+        9,
+        548
+      ],
+      [
+        "1816",
+        10,
+        519
+      ],
+      [
+        "4045",
+        11,
+        513
+      ],
+      [
+        "3873",
+        12,
+        494
+      ],
+      [
+        "4065",
+        13,
+        444
+      ],
+      [
+        "453",
+        14,
+        413
+      ],
+      [
+        "4153",
+        15,
+        412
+      ],
+      [
+        "3989",
+        16,
+        409
+      ],
+      [
+        "3832",
+        17,
+        394
+      ],
+      [
+        "3888",
+        18,
+        371
+      ],
+      [
+        "4113",
+        19,
+        358
+      ],
+      [
+        "3916",
+        20,
+        351
+      ],
+      [
+        "4001",
+        21,
+        346
+      ],
+      [
+        "4025",
+        22,
+        338
+      ],
+      [
+        "2394",
+        23,
+        312
+      ],
+      [
+        "4059",
+        24,
+        305
+      ],
+      [
+        "4070",
+        25,
+        300
+      ],
+      [
+        "4228",
+        26,
+        298
+      ],
+      [
+        "40",
+        27,
+        262
+      ],
+      [
+        "4104",
+        28,
+        261
+      ],
+      [
+        "4096",
+        29,
+        210
+      ],
+      [
+        "4301",
+        30,
+        202
+      ],
+      [
+        "4211",
+        31,
+        86
+      ],
+      [
+        "4213",
+        32,
+        85
+      ],
+      [
+        "4229",
+        33,
+        85
+      ],
+      [
+        "2208",
+        34,
+        30
+      ],
+      [
+        "4200",
+        35,
+        20
+      ],
+      [
+        "4329",
+        36,
+        6
+      ],
+      [
+        "4389",
+        37,
+        6
+      ],
+      [
+        "4238",
+        38,
+        4
+      ],
+      [
+        "2674",
+        39,
+        4
+      ],
+      [
+        "4380",
+        40,
+        1
+      ],
+      [
+        "666",
+        41,
+        1
+      ],
+      [
+        "3774",
+        42,
+        0
+      ],
+      [
+        "4191",
+        43,
+        0
+      ],
+      [
+        "4180",
+        44,
+        0
+      ],
+      [
+        "4013",
+        45,
+        0
+      ],
+      [
+        "4004",
+        46,
+        0
+      ],
+      [
+        "4217",
+        47,
+        0
+      ],
+      [
+        "4125",
+        48,
+        0
+      ],
+      [
+        "3973",
+        49,
+        0
+      ],
+      [
+        "4205",
+        50,
+        0
+      ],
+      [
+        "4172",
+        51,
+        0
+      ],
+      [
+        "3669",
+        52,
+        0
+      ],
+      [
+        "4142",
+        53,
+        0
+      ],
+      [
+        "3984",
+        54,
+        0
+      ],
+      [
+        "4123",
+        55,
+        0
+      ],
+      [
+        "4107",
+        56,
+        0
+      ],
+      [
+        "4232",
+        57,
+        0
+      ],
+      [
+        "3170",
+        58,
+        0
+      ],
+      [
+        "4209",
+        59,
+        0
+      ],
+      [
+        "4224",
+        60,
+        0
+      ],
+      [
+        "4398",
+        62,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "nascar-2022-r18-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2022,
+    "round": 18,
+    "published": "2022-07-03T18:31:00-04:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2022/7/3/12218_UNOFFDRIVPTS.pdf",
+    "status": "provisional_at_publication",
+    "represented_penalties": [],
+    "rows": [
+      [
+        "4062",
+        1,
+        624
+      ],
+      [
+        "4023",
+        2,
+        591
+      ],
+      [
+        "4001",
+        3,
+        589
+      ],
+      [
+        "4030",
+        4,
+        553
+      ],
+      [
+        "3859",
+        5,
+        551
+      ],
+      [
+        "454",
+        6,
+        547
+      ],
+      [
+        "3368",
+        7,
+        540
+      ],
+      [
+        "4153",
+        8,
+        499
+      ],
+      [
+        "4045",
+        9,
+        494
+      ],
+      [
+        "4184",
+        10,
+        489
+      ],
+      [
+        "1416",
+        11,
+        479
+      ],
+      [
+        "40",
+        12,
+        452
+      ],
+      [
+        "4065",
+        13,
+        441
+      ],
+      [
+        "4180",
+        14,
+        431
+      ],
+      [
+        "453",
+        15,
+        424
+      ],
+      [
+        "4228",
+        16,
+        422
+      ],
+      [
+        "4113",
+        17,
+        420
+      ],
+      [
+        "4059",
+        18,
+        414
+      ],
+      [
+        "3873",
+        19,
+        405
+      ],
+      [
+        "1361",
+        20,
+        394
+      ],
+      [
+        "3832",
+        21,
+        384
+      ],
+      [
+        "3989",
+        22,
+        356
+      ],
+      [
+        "4172",
+        23,
+        344
+      ],
+      [
+        "3888",
+        24,
+        327
+      ],
+      [
+        "4025",
+        25,
+        322
+      ],
+      [
+        "4013",
+        26,
+        301
+      ],
+      [
+        "4104",
+        27,
+        295
+      ],
+      [
+        "4217",
+        28,
+        277
+      ],
+      [
+        "4231",
+        29,
+        264
+      ],
+      [
+        "1816",
+        30,
+        239
+      ],
+      [
+        "4096",
+        31,
+        205
+      ],
+      [
+        "4125",
+        32,
+        134
+      ],
+      [
+        "2674",
+        33,
+        61
+      ],
+      [
+        "4413",
+        34,
+        44
+      ],
+      [
+        "243",
+        35,
+        24
+      ],
+      [
+        "3823",
+        36,
+        15
+      ],
+      [
+        "2883",
+        37,
+        11
+      ],
+      [
+        "4389",
+        38,
+        7
+      ],
+      [
+        "3774",
+        39,
+        0
+      ],
+      [
+        "4093",
+        40,
+        0
+      ],
+      [
+        "3808",
+        41,
+        0
+      ],
+      [
+        "4213",
+        42,
+        0
+      ],
+      [
+        "4272",
+        43,
+        0
+      ],
+      [
+        "4224",
+        44,
+        0
+      ],
+      [
+        "3973",
+        45,
+        0
+      ],
+      [
+        "4142",
+        46,
+        0
+      ],
+      [
+        "4191",
+        47,
+        0
+      ],
+      [
+        "3669",
+        48,
+        0
+      ],
+      [
+        "4070",
+        49,
+        0
+      ],
+      [
+        "4106",
+        50,
+        0
+      ],
+      [
+        "3914",
+        51,
+        0
+      ],
+      [
+        "4200",
+        52,
+        0
+      ],
+      [
+        "4339",
+        53,
+        0
+      ],
+      [
+        "34",
+        54,
+        0
+      ],
+      [
+        "3816",
+        55,
+        0
+      ],
+      [
+        "3984",
+        56,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "nascar-2023-r18-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2023,
+    "round": 18,
+    "published": "2023-07-02T22:05:00-04:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2023/7/2/12318_UNOFFDRIVPTS.pdf",
+    "status": "provisional_at_publication",
+    "represented_penalties": [],
+    "rows": [
+      [
+        "3368",
+        1,
+        591
+      ],
+      [
+        "4184",
+        2,
+        582
+      ],
+      [
+        "4001",
+        3,
+        573
+      ],
+      [
+        "4153",
+        4,
+        570
+      ],
+      [
+        "454",
+        5,
+        560
+      ],
+      [
+        "1361",
+        6,
+        538
+      ],
+      [
+        "1416",
+        7,
+        523
+      ],
+      [
+        "4030",
+        8,
+        521
+      ],
+      [
+        "4023",
+        9,
+        506
+      ],
+      [
+        "3859",
+        10,
+        491
+      ],
+      [
+        "3989",
+        11,
+        476
+      ],
+      [
+        "4065",
+        12,
+        463
+      ],
+      [
+        "1816",
+        13,
+        463
+      ],
+      [
+        "3888",
+        14,
+        418
+      ],
+      [
+        "4025",
+        15,
+        387
+      ],
+      [
+        "4368",
+        16,
+        378
+      ],
+      [
+        "4113",
+        17,
+        372
+      ],
+      [
+        "3832",
+        18,
+        368
+      ],
+      [
+        "3774",
+        19,
+        354
+      ],
+      [
+        "4045",
+        20,
+        352
+      ],
+      [
+        "4172",
+        21,
+        333
+      ],
+      [
+        "4180",
+        22,
+        333
+      ],
+      [
+        "4096",
+        23,
+        331
+      ],
+      [
+        "4062",
+        24,
+        323
+      ],
+      [
+        "4070",
+        25,
+        312
+      ],
+      [
+        "4231",
+        26,
+        299
+      ],
+      [
+        "40",
+        27,
+        297
+      ],
+      [
+        "3873",
+        28,
+        248
+      ],
+      [
+        "4217",
+        29,
+        242
+      ],
+      [
+        "4059",
+        30,
+        241
+      ],
+      [
+        "4228",
+        31,
+        207
+      ],
+      [
+        "4224",
+        32,
+        166
+      ],
+      [
+        "4013",
+        33,
+        153
+      ],
+      [
+        "3973",
+        34,
+        88
+      ],
+      [
+        "4125",
+        35,
+        65
+      ],
+      [
+        "4469",
+        36,
+        55
+      ],
+      [
+        "4453",
+        37,
+        36
+      ],
+      [
+        "4024",
+        38,
+        26
+      ],
+      [
+        "4456",
+        39,
+        16
+      ],
+      [
+        "3816",
+        40,
+        13
+      ],
+      [
+        "1717",
+        41,
+        12
+      ],
+      [
+        "2394",
+        42,
+        9
+      ],
+      [
+        "4288",
+        43,
+        9
+      ],
+      [
+        "3990",
+        44,
+        8
+      ],
+      [
+        "4061",
+        45,
+        1
+      ],
+      [
+        "4123",
+        46,
+        0
+      ],
+      [
+        "4272",
+        47,
+        0
+      ],
+      [
+        "4269",
+        48,
+        0
+      ],
+      [
+        "3669",
+        49,
+        0
+      ],
+      [
+        "4312",
+        50,
+        0
+      ],
+      [
+        "4213",
+        51,
+        0
+      ],
+      [
+        "4133",
+        52,
+        0
+      ],
+      [
+        "3978",
+        53,
+        0
+      ],
+      [
+        "4144",
+        54,
+        0
+      ],
+      [
+        "4103",
+        55,
+        0
+      ],
+      [
+        "4301",
+        56,
+        0
+      ],
+      [
+        "694",
+        57,
+        0
+      ],
+      [
+        "4326",
+        58,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "nascar-2024-r18-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2024,
+    "round": 18,
+    "published": "2024-06-23T20:58:00-04:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2024/6/23/12418_UNOFFDRIVPTS.pdf",
+    "status": "provisional_at_publication",
+    "represented_penalties": [],
+    "rows": [
+      [
+        "4030",
+        1,
+        620
+      ],
+      [
+        "4062",
+        2,
+        620
+      ],
+      [
+        "1361",
+        3,
+        580
+      ],
+      [
+        "3368",
+        4,
+        572
+      ],
+      [
+        "4065",
+        5,
+        560
+      ],
+      [
+        "4153",
+        6,
+        555
+      ],
+      [
+        "4184",
+        7,
+        548
+      ],
+      [
+        "4023",
+        8,
+        526
+      ],
+      [
+        "4001",
+        9,
+        510
+      ],
+      [
+        "1816",
+        10,
+        507
+      ],
+      [
+        "4368",
+        11,
+        499
+      ],
+      [
+        "4045",
+        12,
+        476
+      ],
+      [
+        "3989",
+        13,
+        467
+      ],
+      [
+        "3859",
+        14,
+        430
+      ],
+      [
+        "4025",
+        15,
+        417
+      ],
+      [
+        "4228",
+        16,
+        405
+      ],
+      [
+        "454",
+        17,
+        385
+      ],
+      [
+        "4113",
+        18,
+        368
+      ],
+      [
+        "4123",
+        19,
+        357
+      ],
+      [
+        "4231",
+        20,
+        347
+      ],
+      [
+        "4180",
+        21,
+        345
+      ],
+      [
+        "3832",
+        22,
+        331
+      ],
+      [
+        "4326",
+        23,
+        322
+      ],
+      [
+        "3888",
+        24,
+        298
+      ],
+      [
+        "4224",
+        25,
+        297
+      ],
+      [
+        "4059",
+        26,
+        279
+      ],
+      [
+        "4092",
+        27,
+        276
+      ],
+      [
+        "4070",
+        28,
+        275
+      ],
+      [
+        "4096",
+        29,
+        256
+      ],
+      [
+        "4172",
+        30,
+        242
+      ],
+      [
+        "4093",
+        31,
+        240
+      ],
+      [
+        "3873",
+        32,
+        233
+      ],
+      [
+        "4217",
+        33,
+        208
+      ],
+      [
+        "4272",
+        34,
+        165
+      ],
+      [
+        "4191",
+        35,
+        155
+      ],
+      [
+        "1717",
+        36,
+        35
+      ],
+      [
+        "4297",
+        37,
+        32
+      ],
+      [
+        "2674",
+        38,
+        17
+      ],
+      [
+        "4125",
+        39,
+        17
+      ],
+      [
+        "4473",
+        40,
+        8
+      ],
+      [
+        "4492",
+        41,
+        6
+      ],
+      [
+        "4485",
+        42,
+        2
+      ],
+      [
+        "3774",
+        43,
+        0
+      ],
+      [
+        "4301",
+        44,
+        0
+      ],
+      [
+        "34",
+        45,
+        0
+      ],
+      [
+        "4013",
+        46,
+        0
+      ],
+      [
+        "4469",
+        47,
+        0
+      ],
+      [
+        "4387",
+        48,
+        0
+      ],
+      [
+        "3973",
+        49,
+        0
+      ],
+      [
+        "4269",
+        50,
+        0
+      ],
+      [
+        "4106",
+        51,
+        0
+      ],
+      [
+        "4133",
+        52,
+        0
+      ],
+      [
+        "3669",
+        53,
+        0
+      ],
+      [
+        "3984",
+        54,
+        0
+      ],
+      [
+        "3170",
+        55,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "nascar-2025-r18-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2025,
+    "round": 18,
+    "published": "2025-06-29T01:07:00-04:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2025/6/29/12518_UNOFFDRIVPTS.pdf",
+    "status": "provisional_at_publication",
+    "represented_penalties": [],
+    "rows": [
+      [
+        "4184",
+        1,
+        631
+      ],
+      [
+        "4062",
+        2,
+        594
+      ],
+      [
+        "4030",
+        3,
+        589
+      ],
+      [
+        "1361",
+        4,
+        551
+      ],
+      [
+        "4153",
+        5,
+        551
+      ],
+      [
+        "4065",
+        6,
+        533
+      ],
+      [
+        "4023",
+        7,
+        504
+      ],
+      [
+        "4001",
+        8,
+        458
+      ],
+      [
+        "3989",
+        9,
+        457
+      ],
+      [
+        "4228",
+        10,
+        452
+      ],
+      [
+        "3859",
+        11,
+        445
+      ],
+      [
+        "4045",
+        12,
+        444
+      ],
+      [
+        "4025",
+        13,
+        428
+      ],
+      [
+        "4070",
+        14,
+        405
+      ],
+      [
+        "4180",
+        15,
+        379
+      ],
+      [
+        "4059",
+        16,
+        379
+      ],
+      [
+        "3774",
+        17,
+        369
+      ],
+      [
+        "4326",
+        18,
+        366
+      ],
+      [
+        "4123",
+        19,
+        363
+      ],
+      [
+        "454",
+        20,
+        356
+      ],
+      [
+        "3888",
+        21,
+        355
+      ],
+      [
+        "3832",
+        22,
+        351
+      ],
+      [
+        "4092",
+        23,
+        346
+      ],
+      [
+        "4368",
+        24,
+        342
+      ],
+      [
+        "4272",
+        25,
+        337
+      ],
+      [
+        "3873",
+        26,
+        314
+      ],
+      [
+        "1816",
+        27,
+        306
+      ],
+      [
+        "4231",
+        28,
+        305
+      ],
+      [
+        "4113",
+        29,
+        299
+      ],
+      [
+        "4172",
+        30,
+        279
+      ],
+      [
+        "4013",
+        31,
+        274
+      ],
+      [
+        "4469",
+        32,
+        268
+      ],
+      [
+        "4224",
+        33,
+        257
+      ],
+      [
+        "4104",
+        34,
+        237
+      ],
+      [
+        "4269",
+        35,
+        206
+      ],
+      [
+        "4125",
+        36,
+        133
+      ],
+      [
+        "1717",
+        37,
+        35
+      ],
+      [
+        "4284",
+        38,
+        12
+      ],
+      [
+        "4297",
+        39,
+        5
+      ],
+      [
+        "4232",
+        40,
+        3
+      ],
+      [
+        "2215",
+        41,
+        2
+      ],
+      [
+        "3918",
+        42,
+        1
+      ],
+      [
+        "3368",
+        43,
+        1
+      ],
+      [
+        "34",
+        44,
+        0
+      ],
+      [
+        "4481",
+        45,
+        0
+      ],
+      [
+        "4387",
+        46,
+        0
+      ],
+      [
+        "3973",
+        47,
+        0
+      ],
+      [
+        "4096",
+        48,
+        0
+      ],
+      [
+        "3952",
+        49,
+        0
+      ],
+      [
+        "4463",
+        50,
+        0
+      ],
+      [
+        "3170",
+        51,
+        0
+      ],
+      [
+        "4301",
+        52,
+        0
+      ],
+      [
+        "4133",
+        53,
+        0
+      ],
+      [
+        "3669",
+        54,
+        0
+      ],
+      [
+        "4144",
+        55,
+        0
+      ],
+      [
+        "4213",
+        56,
+        0
+      ],
+      [
+        "4312",
+        57,
+        0
+      ],
+      [
+        "4505",
+        58,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "nascar-2019-r36-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2019,
+    "round": 36,
+    "published": "2019-11-17T17:47:00-05:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2019/11/2019-36cup-points.pdf",
+    "status": "provisional_at_publication",
+    "represented_penalties": [],
+    "rows": [
+      [
+        "454",
+        1,
+        5040
+      ],
+      [
+        "3368",
+        2,
+        5035
+      ],
+      [
+        "1416",
+        3,
+        5033
+      ],
+      [
+        "1361",
+        4,
+        5027
+      ],
+      [
+        "3859",
+        5,
+        2380
+      ],
+      [
+        "4030",
+        6,
+        2339
+      ],
+      [
+        "4023",
+        7,
+        2339
+      ],
+      [
+        "1816",
+        8,
+        2318
+      ],
+      [
+        "339",
+        9,
+        2290
+      ],
+      [
+        "4062",
+        10,
+        2275
+      ],
+      [
+        "4184",
+        11,
+        2274
+      ],
+      [
+        "4045",
+        12,
+        2257
+      ],
+      [
+        "453",
+        13,
+        2237
+      ],
+      [
+        "40",
+        14,
+        2234
+      ],
+      [
+        "2394",
+        15,
+        2219
+      ],
+      [
+        "4059",
+        16,
+        2194
+      ],
+      [
+        "4113",
+        17,
+        846
+      ],
+      [
+        "1717",
+        18,
+        835
+      ],
+      [
+        "2225",
+        19,
+        777
+      ],
+      [
+        "3989",
+        20,
+        729
+      ],
+      [
+        "3873",
+        21,
+        700
+      ],
+      [
+        "3916",
+        22,
+        699
+      ],
+      [
+        "3888",
+        23,
+        679
+      ],
+      [
+        "4013",
+        24,
+        613
+      ],
+      [
+        "4093",
+        25,
+        530
+      ],
+      [
+        "4070",
+        26,
+        507
+      ],
+      [
+        "3832",
+        27,
+        485
+      ],
+      [
+        "4025",
+        28,
+        437
+      ],
+      [
+        "4096",
+        29,
+        401
+      ],
+      [
+        "2674",
+        30,
+        388
+      ],
+      [
+        "4131",
+        31,
+        352
+      ],
+      [
+        "3120",
+        32,
+        118
+      ],
+      [
+        "4229",
+        33,
+        77
+      ],
+      [
+        "2208",
+        34,
+        19
+      ],
+      [
+        "4114",
+        35,
+        17
+      ],
+      [
+        "4064",
+        36,
+        9
+      ],
+      [
+        "3957",
+        37,
+        8
+      ],
+      [
+        "4215",
+        38,
+        6
+      ],
+      [
+        "157",
+        39,
+        2
+      ],
+      [
+        "2215",
+        40,
+        1
+      ],
+      [
+        "4172",
+        41,
+        0
+      ],
+      [
+        "1165",
+        42,
+        0
+      ],
+      [
+        "4065",
+        43,
+        0
+      ],
+      [
+        "4001",
+        44,
+        0
+      ],
+      [
+        "3808",
+        45,
+        0
+      ],
+      [
+        "3669",
+        46,
+        0
+      ],
+      [
+        "3914",
+        47,
+        0
+      ],
+      [
+        "3973",
+        48,
+        0
+      ],
+      [
+        "4092",
+        49,
+        0
+      ],
+      [
+        "3894",
+        50,
+        0
+      ],
+      [
+        "3884",
+        51,
+        0
+      ],
+      [
+        "4257",
+        52,
+        0
+      ],
+      [
+        "694",
+        53,
+        0
+      ],
+      [
+        "4004",
+        54,
+        0
+      ],
+      [
+        "4142",
+        55,
+        0
+      ],
+      [
+        "4125",
+        56,
+        0
+      ],
+      [
+        "2384",
+        57,
+        0
+      ],
+      [
+        "4213",
+        58,
+        0
+      ],
+      [
+        "3984",
+        59,
+        0
+      ],
+      [
+        "4018",
+        60,
+        0
+      ],
+      [
+        "4187",
+        61,
+        0
+      ],
+      [
+        "3709",
+        62,
+        0
+      ],
+      [
+        "4192",
+        63,
+        0
+      ],
+      [
+        "4103",
+        64,
+        0
+      ],
+      [
+        "3952",
+        65,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "nascar-2020-r36-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2020,
+    "round": 36,
+    "published": "2020-11-08T19:00:00-05:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2020/11/8/2020-36cup-points.pdf",
+    "status": "provisional_at_publication",
+    "represented_penalties": [],
+    "rows": [
+      [
+        "4062",
+        1,
+        5040
+      ],
+      [
+        "1816",
+        2,
+        5035
+      ],
+      [
+        "3859",
+        3,
+        5034
+      ],
+      [
+        "1361",
+        4,
+        5033
+      ],
+      [
+        "1416",
+        5,
+        2410
+      ],
+      [
+        "4045",
+        6,
+        2371
+      ],
+      [
+        "3368",
+        7,
+        2341
+      ],
+      [
+        "454",
+        8,
+        2341
+      ],
+      [
+        "4023",
+        9,
+        2336
+      ],
+      [
+        "453",
+        10,
+        2287
+      ],
+      [
+        "3873",
+        11,
+        2277
+      ],
+      [
+        "339",
+        12,
+        2254
+      ],
+      [
+        "3916",
+        13,
+        2249
+      ],
+      [
+        "4184",
+        14,
+        2247
+      ],
+      [
+        "40",
+        15,
+        2235
+      ],
+      [
+        "4104",
+        16,
+        2202
+      ],
+      [
+        "4059",
+        17,
+        873
+      ],
+      [
+        "1717",
+        18,
+        836
+      ],
+      [
+        "4065",
+        19,
+        780
+      ],
+      [
+        "4153",
+        20,
+        678
+      ],
+      [
+        "3989",
+        21,
+        645
+      ],
+      [
+        "4025",
+        22,
+        597
+      ],
+      [
+        "3832",
+        23,
+        588
+      ],
+      [
+        "3888",
+        24,
+        584
+      ],
+      [
+        "2394",
+        25,
+        566
+      ],
+      [
+        "4013",
+        26,
+        556
+      ],
+      [
+        "4092",
+        27,
+        534
+      ],
+      [
+        "1810",
+        28,
+        521
+      ],
+      [
+        "4070",
+        29,
+        477
+      ],
+      [
+        "4096",
+        30,
+        408
+      ],
+      [
+        "4113",
+        31,
+        365
+      ],
+      [
+        "4144",
+        32,
+        269
+      ],
+      [
+        "4229",
+        33,
+        214
+      ],
+      [
+        "4030",
+        34,
+        121
+      ],
+      [
+        "1165",
+        35,
+        78
+      ],
+      [
+        "3120",
+        36,
+        68
+      ],
+      [
+        "4211",
+        37,
+        56
+      ],
+      [
+        "157",
+        38,
+        1
+      ],
+      [
+        "2674",
+        39,
+        0
+      ],
+      [
+        "4191",
+        40,
+        0
+      ],
+      [
+        "4172",
+        41,
+        0
+      ],
+      [
+        "3984",
+        42,
+        0
+      ],
+      [
+        "4001",
+        43,
+        0
+      ],
+      [
+        "4004",
+        44,
+        0
+      ],
+      [
+        "4125",
+        45,
+        0
+      ],
+      [
+        "3669",
+        46,
+        0
+      ],
+      [
+        "3973",
+        47,
+        0
+      ],
+      [
+        "4142",
+        48,
+        0
+      ],
+      [
+        "4213",
+        49,
+        0
+      ],
+      [
+        "4103",
+        50,
+        0
+      ],
+      [
+        "3170",
+        51,
+        0
+      ],
+      [
+        "4232",
+        52,
+        0
+      ],
+      [
+        "34",
+        53,
+        0
+      ],
+      [
+        "4257",
+        54,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "nascar-2021-r36-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2021,
+    "round": 36,
+    "published": "2021-11-07T19:17:00-05:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2021/11/7/2021-36cup-points.pdf",
+    "status": "provisional_at_publication",
+    "represented_penalties": [],
+    "rows": [
+      [
+        "4030",
+        1,
+        5040
+      ],
+      [
+        "3368",
+        2,
+        5035
+      ],
+      [
+        "1361",
+        3,
+        5034
+      ],
+      [
+        "4062",
+        4,
+        5032
+      ],
+      [
+        "1416",
+        5,
+        2361
+      ],
+      [
+        "1816",
+        6,
+        2354
+      ],
+      [
+        "4023",
+        7,
+        2350
+      ],
+      [
+        "3859",
+        8,
+        2336
+      ],
+      [
+        "454",
+        9,
+        2318
+      ],
+      [
+        "4184",
+        10,
+        2306
+      ],
+      [
+        "453",
+        11,
+        2297
+      ],
+      [
+        "4153",
+        12,
+        2279
+      ],
+      [
+        "4065",
+        13,
+        2250
+      ],
+      [
+        "4045",
+        14,
+        2240
+      ],
+      [
+        "40",
+        15,
+        2215
+      ],
+      [
+        "3832",
+        16,
+        2152
+      ],
+      [
+        "3873",
+        17,
+        935
+      ],
+      [
+        "3916",
+        18,
+        775
+      ],
+      [
+        "3989",
+        19,
+        771
+      ],
+      [
+        "4001",
+        20,
+        729
+      ],
+      [
+        "4025",
+        21,
+        699
+      ],
+      [
+        "3888",
+        22,
+        666
+      ],
+      [
+        "4228",
+        23,
+        655
+      ],
+      [
+        "4059",
+        24,
+        641
+      ],
+      [
+        "4113",
+        25,
+        634
+      ],
+      [
+        "4104",
+        26,
+        575
+      ],
+      [
+        "4070",
+        27,
+        557
+      ],
+      [
+        "2394",
+        28,
+        546
+      ],
+      [
+        "4096",
+        29,
+        448
+      ],
+      [
+        "4301",
+        30,
+        352
+      ],
+      [
+        "4229",
+        31,
+        176
+      ],
+      [
+        "4211",
+        32,
+        117
+      ],
+      [
+        "2208",
+        33,
+        30
+      ],
+      [
+        "4200",
+        34,
+        26
+      ],
+      [
+        "4413",
+        35,
+        10
+      ],
+      [
+        "4329",
+        36,
+        6
+      ],
+      [
+        "4238",
+        37,
+        4
+      ],
+      [
+        "2674",
+        38,
+        4
+      ],
+      [
+        "4360",
+        39,
+        3
+      ],
+      [
+        "4380",
+        40,
+        1
+      ],
+      [
+        "4398",
+        41,
+        1
+      ],
+      [
+        "666",
+        42,
+        1
+      ],
+      [
+        "3774",
+        43,
+        0
+      ],
+      [
+        "4172",
+        44,
+        0
+      ],
+      [
+        "4191",
+        45,
+        0
+      ],
+      [
+        "4180",
+        46,
+        0
+      ],
+      [
+        "3973",
+        47,
+        0
+      ],
+      [
+        "4213",
+        48,
+        0
+      ],
+      [
+        "4013",
+        49,
+        0
+      ],
+      [
+        "4004",
+        50,
+        0
+      ],
+      [
+        "4217",
+        51,
+        0
+      ],
+      [
+        "3914",
+        52,
+        0
+      ],
+      [
+        "4125",
+        53,
+        0
+      ],
+      [
+        "3170",
+        54,
+        0
+      ],
+      [
+        "4205",
+        55,
+        0
+      ],
+      [
+        "4142",
+        56,
+        0
+      ],
+      [
+        "3808",
+        57,
+        0
+      ],
+      [
+        "3669",
+        58,
+        0
+      ],
+      [
+        "34",
+        59,
+        0
+      ],
+      [
+        "4123",
+        60,
+        0
+      ],
+      [
+        "3984",
+        61,
+        0
+      ],
+      [
+        "4389",
+        62,
+        0
+      ],
+      [
+        "4107",
+        63,
+        0
+      ],
+      [
+        "4257",
+        64,
+        0
+      ],
+      [
+        "4232",
+        65,
+        0
+      ],
+      [
+        "4029",
+        66,
+        0
+      ],
+      [
+        "4209",
+        67,
+        0
+      ],
+      [
+        "3816",
+        68,
+        0
+      ],
+      [
+        "4224",
+        69,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "nascar-2022-r36-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2022,
+    "round": 36,
+    "published": "2022-11-06T19:34:00-05:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2022/11/6/12236_UNOFFDRIVPTS.pdf",
+    "status": "provisional_at_publication",
+    "represented_penalties": [],
+    "rows": [
+      [
+        "3859",
+        1,
+        5040
+      ],
+      [
+        "4001",
+        2,
+        5034
+      ],
+      [
+        "4153",
+        3,
+        5027
+      ],
+      [
+        "4062",
+        4,
+        5009
+      ],
+      [
+        "1361",
+        5,
+        2379
+      ],
+      [
+        "4184",
+        6,
+        2378
+      ],
+      [
+        "4030",
+        7,
+        2354
+      ],
+      [
+        "4023",
+        8,
+        2354
+      ],
+      [
+        "4228",
+        9,
+        2292
+      ],
+      [
+        "4113",
+        10,
+        2272
+      ],
+      [
+        "3873",
+        11,
+        2228
+      ],
+      [
+        "4180",
+        12,
+        2226
+      ],
+      [
+        "454",
+        13,
+        2224
+      ],
+      [
+        "4065",
+        14,
+        2215
+      ],
+      [
+        "1416",
+        15,
+        2126
+      ],
+      [
+        "4045",
+        16,
+        2107
+      ],
+      [
+        "3368",
+        17,
+        1037
+      ],
+      [
+        "4059",
+        18,
+        831
+      ],
+      [
+        "4025",
+        19,
+        764
+      ],
+      [
+        "40",
+        20,
+        760
+      ],
+      [
+        "3989",
+        21,
+        727
+      ],
+      [
+        "4172",
+        22,
+        699
+      ],
+      [
+        "3832",
+        23,
+        663
+      ],
+      [
+        "1816",
+        24,
+        629
+      ],
+      [
+        "4104",
+        25,
+        589
+      ],
+      [
+        "3888",
+        26,
+        580
+      ],
+      [
+        "4217",
+        27,
+        573
+      ],
+      [
+        "4231",
+        28,
+        531
+      ],
+      [
+        "4013",
+        29,
+        518
+      ],
+      [
+        "453",
+        30,
+        485
+      ],
+      [
+        "4096",
+        31,
+        466
+      ],
+      [
+        "4125",
+        32,
+        305
+      ],
+      [
+        "2674",
+        33,
+        89
+      ],
+      [
+        "4413",
+        34,
+        64
+      ],
+      [
+        "243",
+        35,
+        24
+      ],
+      [
+        "3823",
+        36,
+        15
+      ],
+      [
+        "4448",
+        37,
+        15
+      ],
+      [
+        "2883",
+        38,
+        11
+      ],
+      [
+        "4389",
+        39,
+        8
+      ],
+      [
+        "4288",
+        40,
+        3
+      ],
+      [
+        "3990",
+        41,
+        1
+      ],
+      [
+        "3774",
+        42,
+        0
+      ],
+      [
+        "3808",
+        43,
+        0
+      ],
+      [
+        "4224",
+        44,
+        0
+      ],
+      [
+        "3973",
+        45,
+        0
+      ],
+      [
+        "4093",
+        46,
+        0
+      ],
+      [
+        "4368",
+        47,
+        0
+      ],
+      [
+        "4213",
+        48,
+        0
+      ],
+      [
+        "4272",
+        49,
+        0
+      ],
+      [
+        "4133",
+        50,
+        0
+      ],
+      [
+        "4142",
+        51,
+        0
+      ],
+      [
+        "3669",
+        52,
+        0
+      ],
+      [
+        "4191",
+        53,
+        0
+      ],
+      [
+        "4106",
+        54,
+        0
+      ],
+      [
+        "4070",
+        55,
+        0
+      ],
+      [
+        "4092",
+        56,
+        0
+      ],
+      [
+        "34",
+        57,
+        0
+      ],
+      [
+        "3914",
+        58,
+        0
+      ],
+      [
+        "4339",
+        59,
+        0
+      ],
+      [
+        "4200",
+        60,
+        0
+      ],
+      [
+        "4447",
+        61,
+        0
+      ],
+      [
+        "3816",
+        62,
+        0
+      ],
+      [
+        "3984",
+        63,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "nascar-2023-r36-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2023,
+    "round": 36,
+    "published": "2023-11-05T18:56:00-05:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2023/11/5/12336_UNOFFDRIVPTS.pdf",
+    "status": "provisional_at_publication",
+    "represented_penalties": [],
+    "rows": [
+      [
+        "4023",
+        1,
+        5035
+      ],
+      [
+        "4030",
+        2,
+        5034
+      ],
+      [
+        "4184",
+        3,
+        5033
+      ],
+      [
+        "4153",
+        4,
+        5001
+      ],
+      [
+        "1361",
+        5,
+        2383
+      ],
+      [
+        "4065",
+        6,
+        2344
+      ],
+      [
+        "3989",
+        7,
+        2310
+      ],
+      [
+        "1816",
+        8,
+        2302
+      ],
+      [
+        "4001",
+        9,
+        2299
+      ],
+      [
+        "4025",
+        10,
+        2279
+      ],
+      [
+        "3368",
+        11,
+        2269
+      ],
+      [
+        "3859",
+        12,
+        2258
+      ],
+      [
+        "1416",
+        13,
+        2241
+      ],
+      [
+        "454",
+        14,
+        2232
+      ],
+      [
+        "3832",
+        15,
+        2185
+      ],
+      [
+        "3888",
+        16,
+        2168
+      ],
+      [
+        "4062",
+        17,
+        820
+      ],
+      [
+        "4368",
+        18,
+        771
+      ],
+      [
+        "4113",
+        19,
+        756
+      ],
+      [
+        "4045",
+        20,
+        701
+      ],
+      [
+        "3774",
+        21,
+        692
+      ],
+      [
+        "40",
+        22,
+        675
+      ],
+      [
+        "4070",
+        23,
+        637
+      ],
+      [
+        "4180",
+        24,
+        626
+      ],
+      [
+        "4096",
+        25,
+        603
+      ],
+      [
+        "4172",
+        26,
+        593
+      ],
+      [
+        "4059",
+        27,
+        578
+      ],
+      [
+        "4231",
+        28,
+        554
+      ],
+      [
+        "3873",
+        29,
+        545
+      ],
+      [
+        "4228",
+        30,
+        534
+      ],
+      [
+        "4217",
+        31,
+        452
+      ],
+      [
+        "4013",
+        32,
+        364
+      ],
+      [
+        "4224",
+        33,
+        199
+      ],
+      [
+        "4125",
+        34,
+        65
+      ],
+      [
+        "4453",
+        35,
+        45
+      ],
+      [
+        "4448",
+        36,
+        39
+      ],
+      [
+        "4024",
+        37,
+        26
+      ],
+      [
+        "4474",
+        38,
+        15
+      ],
+      [
+        "1717",
+        39,
+        12
+      ],
+      [
+        "3990",
+        40,
+        8
+      ],
+      [
+        "4061",
+        41,
+        1
+      ],
+      [
+        "4469",
+        42,
+        0
+      ],
+      [
+        "4123",
+        43,
+        0
+      ],
+      [
+        "3669",
+        44,
+        0
+      ],
+      [
+        "4269",
+        45,
+        0
+      ],
+      [
+        "4272",
+        46,
+        0
+      ],
+      [
+        "4312",
+        47,
+        0
+      ],
+      [
+        "4326",
+        48,
+        0
+      ],
+      [
+        "4133",
+        49,
+        0
+      ],
+      [
+        "3973",
+        50,
+        0
+      ],
+      [
+        "4213",
+        51,
+        0
+      ],
+      [
+        "4104",
+        52,
+        0
+      ],
+      [
+        "4456",
+        53,
+        0
+      ],
+      [
+        "3816",
+        54,
+        0
+      ],
+      [
+        "2394",
+        55,
+        0
+      ],
+      [
+        "3978",
+        56,
+        0
+      ],
+      [
+        "4144",
+        57,
+        0
+      ],
+      [
+        "4288",
+        58,
+        0
+      ],
+      [
+        "4103",
+        59,
+        0
+      ],
+      [
+        "4204",
+        60,
+        0
+      ],
+      [
+        "4092",
+        61,
+        0
+      ],
+      [
+        "4301",
+        62,
+        0
+      ],
+      [
+        "4473",
+        63,
+        0
+      ],
+      [
+        "694",
+        64,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "nascar-2024-r36-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2024,
+    "round": 36,
+    "published": "2024-11-10T19:23:00-05:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2024/11/10/12436_UNOFFDRIVPTS.pdf",
+    "status": "provisional_at_publication",
+    "represented_penalties": [],
+    "rows": [
+      [
+        "3859",
+        1,
+        5040
+      ],
+      [
+        "4023",
+        2,
+        5035
+      ],
+      [
+        "4184",
+        3,
+        5034
+      ],
+      [
+        "4065",
+        4,
+        5031
+      ],
+      [
+        "4153",
+        5,
+        2412
+      ],
+      [
+        "4030",
+        6,
+        2378
+      ],
+      [
+        "4062",
+        7,
+        2342
+      ],
+      [
+        "1361",
+        8,
+        2328
+      ],
+      [
+        "4045",
+        9,
+        2318
+      ],
+      [
+        "3368",
+        10,
+        2257
+      ],
+      [
+        "4180",
+        11,
+        2247
+      ],
+      [
+        "4113",
+        12,
+        2226
+      ],
+      [
+        "1816",
+        13,
+        2208
+      ],
+      [
+        "4228",
+        14,
+        2184
+      ],
+      [
+        "4368",
+        15,
+        2169
+      ],
+      [
+        "4217",
+        16,
+        2122
+      ],
+      [
+        "3989",
+        17,
+        930
+      ],
+      [
+        "4025",
+        18,
+        878
+      ],
+      [
+        "4001",
+        19,
+        852
+      ],
+      [
+        "454",
+        20,
+        766
+      ],
+      [
+        "4326",
+        21,
+        686
+      ],
+      [
+        "4231",
+        22,
+        630
+      ],
+      [
+        "3832",
+        23,
+        624
+      ],
+      [
+        "4224",
+        24,
+        612
+      ],
+      [
+        "3888",
+        25,
+        590
+      ],
+      [
+        "4070",
+        26,
+        584
+      ],
+      [
+        "4123",
+        27,
+        579
+      ],
+      [
+        "4059",
+        28,
+        516
+      ],
+      [
+        "4093",
+        29,
+        515
+      ],
+      [
+        "4272",
+        30,
+        505
+      ],
+      [
+        "4172",
+        31,
+        503
+      ],
+      [
+        "3873",
+        32,
+        493
+      ],
+      [
+        "4096",
+        33,
+        489
+      ],
+      [
+        "4092",
+        34,
+        447
+      ],
+      [
+        "4191",
+        35,
+        206
+      ],
+      [
+        "4125",
+        36,
+        146
+      ],
+      [
+        "1717",
+        37,
+        60
+      ],
+      [
+        "4297",
+        38,
+        44
+      ],
+      [
+        "4413",
+        39,
+        43
+      ],
+      [
+        "2674",
+        40,
+        17
+      ],
+      [
+        "4473",
+        41,
+        8
+      ],
+      [
+        "4492",
+        42,
+        6
+      ],
+      [
+        "3773",
+        43,
+        5
+      ],
+      [
+        "4485",
+        44,
+        2
+      ],
+      [
+        "4469",
+        45,
+        0
+      ],
+      [
+        "3774",
+        46,
+        0
+      ],
+      [
+        "4301",
+        47,
+        0
+      ],
+      [
+        "4419",
+        48,
+        0
+      ],
+      [
+        "34",
+        49,
+        0
+      ],
+      [
+        "4013",
+        50,
+        0
+      ],
+      [
+        "3973",
+        51,
+        0
+      ],
+      [
+        "4004",
+        52,
+        0
+      ],
+      [
+        "4387",
+        53,
+        0
+      ],
+      [
+        "3669",
+        54,
+        0
+      ],
+      [
+        "4269",
+        55,
+        0
+      ],
+      [
+        "4133",
+        56,
+        0
+      ],
+      [
+        "4106",
+        57,
+        0
+      ],
+      [
+        "4213",
+        58,
+        0
+      ],
+      [
+        "3984",
+        59,
+        0
+      ],
+      [
+        "4232",
+        60,
+        0
+      ],
+      [
+        "3170",
+        61,
+        0
+      ],
+      [
+        "4018",
+        62,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "nascar-2025-r36-points-report",
+    "kind": "standings",
+    "series": "nascar",
+    "season": 2025,
+    "round": 36,
+    "published": "2025-11-02T19:42:00-05:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2025/11/2/12536_UNOFFDRIVPTS.pdf",
+    "status": "provisional_at_publication",
+    "represented_penalties": [],
+    "rows": [
+      [
+        "4030",
+        1,
+        5034
+      ],
+      [
+        "1361",
+        2,
+        5031
+      ],
+      [
+        "4228",
+        3,
+        5019
+      ],
+      [
+        "4184",
+        4,
+        5004
+      ],
+      [
+        "4153",
+        5,
+        2403
+      ],
+      [
+        "4023",
+        6,
+        2373
+      ],
+      [
+        "3859",
+        7,
+        2330
+      ],
+      [
+        "4062",
+        8,
+        2310
+      ],
+      [
+        "4065",
+        9,
+        2309
+      ],
+      [
+        "4001",
+        10,
+        2272
+      ],
+      [
+        "4025",
+        11,
+        2256
+      ],
+      [
+        "4469",
+        12,
+        2211
+      ],
+      [
+        "4045",
+        13,
+        2192
+      ],
+      [
+        "4180",
+        14,
+        2156
+      ],
+      [
+        "3873",
+        15,
+        2152
+      ],
+      [
+        "4123",
+        16,
+        2150
+      ],
+      [
+        "3989",
+        17,
+        889
+      ],
+      [
+        "4070",
+        18,
+        861
+      ],
+      [
+        "4368",
+        19,
+        783
+      ],
+      [
+        "1816",
+        20,
+        762
+      ],
+      [
+        "454",
+        21,
+        737
+      ],
+      [
+        "3832",
+        22,
+        734
+      ],
+      [
+        "4326",
+        23,
+        702
+      ],
+      [
+        "4059",
+        24,
+        665
+      ],
+      [
+        "4092",
+        25,
+        664
+      ],
+      [
+        "3774",
+        26,
+        649
+      ],
+      [
+        "4231",
+        27,
+        616
+      ],
+      [
+        "4272",
+        28,
+        615
+      ],
+      [
+        "4113",
+        29,
+        611
+      ],
+      [
+        "3888",
+        30,
+        562
+      ],
+      [
+        "4172",
+        31,
+        559
+      ],
+      [
+        "4104",
+        32,
+        486
+      ],
+      [
+        "4013",
+        33,
+        477
+      ],
+      [
+        "4224",
+        34,
+        440
+      ],
+      [
+        "4269",
+        35,
+        399
+      ],
+      [
+        "4125",
+        36,
+        233
+      ],
+      [
+        "4284",
+        37,
+        63
+      ],
+      [
+        "1717",
+        38,
+        35
+      ],
+      [
+        "4297",
+        39,
+        6
+      ],
+      [
+        "4232",
+        40,
+        5
+      ],
+      [
+        "3918",
+        41,
+        1
+      ],
+      [
+        "3368",
+        42,
+        1
+      ],
+      [
+        "4492",
+        43,
+        1
+      ],
+      [
+        "4387",
+        44,
+        0
+      ],
+      [
+        "34",
+        45,
+        0
+      ],
+      [
+        "4133",
+        46,
+        0
+      ],
+      [
+        "4481",
+        47,
+        0
+      ],
+      [
+        "3973",
+        48,
+        0
+      ],
+      [
+        "2215",
+        49,
+        0
+      ],
+      [
+        "4213",
+        50,
+        0
+      ],
+      [
+        "4301",
+        51,
+        0
+      ],
+      [
+        "4096",
+        52,
+        0
+      ],
+      [
+        "3952",
+        53,
+        0
+      ],
+      [
+        "4463",
+        54,
+        0
+      ],
+      [
+        "4004",
+        55,
+        0
+      ],
+      [
+        "3170",
+        56,
+        0
+      ],
+      [
+        "3669",
+        57,
+        0
+      ],
+      [
+        "4144",
+        58,
+        0
+      ],
+      [
+        "3984",
+        59,
+        0
+      ],
+      [
+        "4312",
+        60,
+        0
+      ],
+      [
+        "4505",
+        61,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "fe-2026-r7-final-grid",
+    "kind": "grid",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 7,
+    "published": "2026-05-02T13:28:00+02:00",
+    "source": "https://www.adac-sport.com/FIA_Formula_E_Berlin_e_Prix_2026_5566/docs/30_42__Final_Starting_Grid.pdf",
+    "positions": {
+      "edoardo-mortara": 1,
+      "pascal-wehrlein": 2,
+      "oliver-rowland": 3,
+      "dan-ticktum": 4,
+      "nick-cassidy": 5,
+      "nico-muller": 6,
+      "zane-maloney": 7,
+      "felipe-drugovich": 8,
+      "antonio-felix-da-costa": 9,
+      "taylor-barnard": 10,
+      "maximilian-gunther": 11,
+      "joel-eriksson": 12,
+      "jake-dennis": 13,
+      "mitch-evans": 14,
+      "josep-maria-marti": 15,
+      "jean-eric-vergne": 16,
+      "nyck-de-vries": 17,
+      "sebastien-buemi": 18,
+      "lucas-di-grassi": 19,
+      "norman-nato": 20
+    }
+  },
+  {
+    "id": "fe-2026-r8-final-grid",
+    "kind": "grid",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 8,
+    "published": "2026-05-03T13:34:00+02:00",
+    "source": "https://zonaeinsider.com/wp-content/uploads/season12/noticeboard/berlin/Doc_63__Final_Starting_Grid.pdf",
+    "positions": {
+      "pascal-wehrlein": 1,
+      "taylor-barnard": 2,
+      "nick-cassidy": 3,
+      "joel-eriksson": 4,
+      "jean-eric-vergne": 5,
+      "zane-maloney": 6,
+      "felipe-drugovich": 7,
+      "antonio-felix-da-costa": 8,
+      "nyck-de-vries": 9,
+      "edoardo-mortara": 10,
+      "nico-muller": 11,
+      "jake-dennis": 12,
+      "sebastien-buemi": 13,
+      "maximilian-gunther": 14,
+      "lucas-di-grassi": 15,
+      "norman-nato": 16,
+      "mitch-evans": 17,
+      "oliver-rowland": 18,
+      "josep-maria-marti": 19,
+      "dan-ticktum": 20
+    }
+  },
+  {
+    "id": "fe-2026-r10-final-grid",
+    "kind": "grid",
+    "series": "formula_e",
+    "season": 2026,
+    "round": 10,
+    "published": "2026-05-17T12:54:00+02:00",
+    "source": "https://zonaeinsider.com/wp-content/uploads/season12/noticeboard/monaco/R10_Monaco_Doc_90_Final_Starting_Grid.pdf",
+    "positions": {
+      "dan-ticktum": 1,
+      "antonio-felix-da-costa": 2,
+      "edoardo-mortara": 3,
+      "jean-eric-vergne": 4,
+      "felipe-drugovich": 5,
+      "taylor-barnard": 6,
+      "mitch-evans": 7,
+      "oliver-rowland": 8,
+      "norman-nato": 9,
+      "josep-maria-marti": 10,
+      "nico-muller": 11,
+      "maximilian-gunther": 12,
+      "jake-dennis": 13,
+      "pascal-wehrlein": 14,
+      "nyck-de-vries": 15,
+      "joel-eriksson": 16,
+      "sebastien-buemi": 17,
+      "nick-cassidy": 18,
+      "lucas-di-grassi": 19,
+      "zane-maloney": 20
+    }
+  },
+  {
+    "series": "nascar",
+    "season": 2026,
+    "round": 18,
+    "complete": true,
+    "kind": "roster",
+    "rows": [
+      {
+        "driver_id": "4368",
+        "driver": "Ty Gibbs",
+        "team": "3175",
+        "vehicle_make": "Toyota",
+        "vehicle_model": "Camry",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4326",
+        "driver": "Carson Hocevar",
+        "team": "3000",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4030",
+        "driver": "Kyle Larson",
+        "team": "1717",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "3832",
+        "driver": "Michael McDowell",
+        "team": "3213",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4001",
+        "driver": "Ross Chastain",
+        "team": "3126",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4469",
+        "driver": "Shane Van Gisbergen",
+        "team": "3284",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4228",
+        "driver": "Chase Briscoe",
+        "team": "2810",
+        "vehicle_make": "Toyota",
+        "vehicle_model": "Camry",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "3774",
+        "driver": "AJ Allmendinger",
+        "team": "3049",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "1361",
+        "driver": "Denny Hamlin",
+        "team": "1447",
+        "vehicle_make": "Toyota",
+        "vehicle_model": "Camry",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "3859",
+        "driver": "Joey Logano",
+        "team": "2593",
+        "vehicle_make": "Ford",
+        "vehicle_model": "Mustang",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4065",
+        "driver": "Tyler Reddick",
+        "team": "3131",
+        "vehicle_make": "Toyota",
+        "vehicle_model": "Camry",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4133",
+        "driver": "Austin Hill",
+        "team": "3203",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": false
+      },
+      {
+        "driver_id": "4184",
+        "driver": "William Byron",
+        "team": "1581",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4153",
+        "driver": "Christopher Bell",
+        "team": "1550",
+        "vehicle_make": "Toyota",
+        "vehicle_model": "Camry",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "3989",
+        "driver": "Chris Buescher",
+        "team": "1513",
+        "vehicle_make": "Ford",
+        "vehicle_model": "Mustang",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4023",
+        "driver": "Ryan Blaney",
+        "team": "1460",
+        "vehicle_make": "Ford",
+        "vehicle_model": "Mustang",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4481",
+        "driver": "Connor Zilisch",
+        "team": "3255",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4062",
+        "driver": "Chase Elliott",
+        "team": "2952",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4070",
+        "driver": "Ryan Preece",
+        "team": "3212",
+        "vehicle_make": "Ford",
+        "vehicle_model": "Mustang",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4092",
+        "driver": "John H. Nemechek",
+        "team": "3130",
+        "vehicle_make": "Toyota",
+        "vehicle_model": "Camry",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4113",
+        "driver": "Daniel Suárez",
+        "team": "3077",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4045",
+        "driver": "Alex Bowman",
+        "team": "1707",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4180",
+        "driver": "Austin Cindric",
+        "team": "1547",
+        "vehicle_make": "Ford",
+        "vehicle_model": "Mustang",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4272",
+        "driver": "Zane Smith",
+        "team": "2485",
+        "vehicle_make": "Ford",
+        "vehicle_model": "Mustang",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4269",
+        "driver": "Riley Herbst",
+        "team": "3250",
+        "vehicle_make": "Toyota",
+        "vehicle_model": "Camry",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4025",
+        "driver": "Bubba Wallace",
+        "team": "3078",
+        "vehicle_make": "Toyota",
+        "vehicle_model": "Camry",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4104",
+        "driver": "Cole Custer",
+        "team": "2767",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4123",
+        "driver": "Josh Berry",
+        "team": "1560",
+        "vehicle_make": "Ford",
+        "vehicle_model": "Mustang",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4231",
+        "driver": "Todd Gilliland",
+        "team": "1648",
+        "vehicle_make": "Ford",
+        "vehicle_model": "Mustang",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "3873",
+        "driver": "Austin Dillon",
+        "team": "2765",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4013",
+        "driver": "Ty Dillon",
+        "team": "3249",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4059",
+        "driver": "Erik Jones",
+        "team": "1690",
+        "vehicle_make": "Toyota",
+        "vehicle_model": "Camry",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "3888",
+        "driver": "Ricky Stenhouse Jr",
+        "team": "3252",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4224",
+        "driver": "Noah Gragson",
+        "team": "3247",
+        "vehicle_make": "Ford",
+        "vehicle_model": "Mustang",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "1816",
+        "driver": "Brad Keselowski",
+        "team": "2803",
+        "vehicle_make": "Ford",
+        "vehicle_model": "Mustang",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      },
+      {
+        "driver_id": "4125",
+        "driver": "Cody Ware",
+        "team": "1430",
+        "vehicle_make": "Chevrolet",
+        "vehicle_model": "Camaro",
+        "vehicle_generation": "next_gen",
+        "points_eligible": true
+      }
+    ],
+    "id": "nascar-2026-r18-sonoma-entry",
+    "published": "2026-06-22",
+    "utc_offset": "-04:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2026/6/22/12618_PREENTNUM.pdf"
+  },
+  {
+    "series": "nascar",
+    "season": 2026,
+    "round": 18,
+    "kind": "grid",
+    "id": "nascar-2026-r18-sonoma-grid",
+    "published": "2026-06-27T16:23:00-04:00",
+    "source": "https://www.jayski.com/wp-content/uploads/sites/31/2026/6/27/12618_STARTROW.pdf",
+    "positions": {
+      "4368": 1,
+      "4326": 2,
+      "4030": 3,
+      "3832": 4,
+      "4001": 5,
+      "4469": 6,
+      "4228": 7,
+      "3774": 8,
+      "1361": 9,
+      "3859": 10,
+      "4065": 11,
+      "4133": 12,
+      "4184": 13,
+      "4153": 14,
+      "3989": 15,
+      "4023": 16,
+      "4481": 17,
+      "4062": 18,
+      "4070": 19,
+      "4092": 20,
+      "4113": 21,
+      "4045": 22,
+      "4180": 23,
+      "4272": 24,
+      "4269": 25,
+      "4025": 26,
+      "4104": 27,
+      "4123": 28,
+      "4231": 29,
+      "3873": 30,
+      "4013": 31,
+      "4059": 32,
+      "3888": 33,
+      "4224": 34,
+      "1816": 35,
+      "4125": 36
+    }
+  },
+  {
+    "series": "wrc",
+    "season": 2026,
+    "round": 7,
+    "complete": true,
+    "kind": "roster",
+    "rows": [
+      {
+        "driver_id": "elfyn-evans",
+        "driver": "Elfyn Evans",
+        "team": "toyota-gazoo-racing-wrt",
+        "vehicle_make": "toyota",
+        "vehicle_model": "toyota-gr-yaris-rally1",
+        "vehicle_generation": "rally1_non_hybrid"
+      },
+      {
+        "driver_id": "takamoto-katsuta",
+        "driver": "Takamoto Katsuta",
+        "team": "toyota-gazoo-racing-wrt",
+        "vehicle_make": "toyota",
+        "vehicle_model": "toyota-gr-yaris-rally1",
+        "vehicle_generation": "rally1_non_hybrid"
+      },
+      {
+        "driver_id": "sami-pajari",
+        "driver": "Sami Pajari",
+        "team": "toyota-gazoo-racing-wrt2",
+        "vehicle_make": "toyota",
+        "vehicle_model": "toyota-gr-yaris-rally1",
+        "vehicle_generation": "rally1_non_hybrid"
+      },
+      {
+        "driver_id": "oliver-solberg",
+        "driver": "Oliver Solberg",
+        "team": "toyota-gazoo-racing-wrt",
+        "vehicle_make": "toyota",
+        "vehicle_model": "toyota-gr-yaris-rally1",
+        "vehicle_generation": "rally1_non_hybrid"
+      },
+      {
+        "driver_id": "sebastien-ogier",
+        "driver": "Sébastien Ogier",
+        "team": "toyota-gazoo-racing-wrt",
+        "vehicle_make": "toyota",
+        "vehicle_model": "toyota-gr-yaris-rally1",
+        "vehicle_generation": "rally1_non_hybrid"
+      },
+      {
+        "driver_id": "thierry-neuville",
+        "driver": "Thierry Neuville",
+        "team": "hyundai-shell-mobis-wrt",
+        "vehicle_make": "hyundai",
+        "vehicle_model": "hyundai-i20-n-rally1",
+        "vehicle_generation": "rally1_non_hybrid"
+      },
+      {
+        "driver_id": "adrien-fourmaux",
+        "driver": "Adrien Fourmaux",
+        "team": "hyundai-shell-mobis-wrt",
+        "vehicle_make": "hyundai",
+        "vehicle_model": "hyundai-i20-n-rally1",
+        "vehicle_generation": "rally1_non_hybrid"
+      },
+      {
+        "driver_id": "hayden-paddon",
+        "driver": "Hayden Paddon",
+        "team": "hyundai-shell-mobis-wrt",
+        "vehicle_make": "hyundai",
+        "vehicle_model": "hyundai-i20-n-rally1",
+        "vehicle_generation": "rally1_non_hybrid"
+      },
+      {
+        "driver_id": "josh-mcerlean",
+        "driver": "Josh McErlean",
+        "team": "m-sport-ford-wrt",
+        "vehicle_make": "ford",
+        "vehicle_model": "ford-puma-rally1",
+        "vehicle_generation": "rally1_non_hybrid"
+      },
+      {
+        "driver_id": "jon-armstrong",
+        "driver": "Jon Armstrong",
+        "team": "m-sport-ford-wrt",
+        "vehicle_make": "ford",
+        "vehicle_model": "ford-puma-rally1",
+        "vehicle_generation": "rally1_non_hybrid"
+      }
+    ],
+    "id": "wrc-2026-r7-japan-rally1",
+    "published": "2026-05-05",
+    "utc_offset": "+09:00",
+    "source": "https://rally-japan.jp/news/press-release/news-60325/"
+  }
+]

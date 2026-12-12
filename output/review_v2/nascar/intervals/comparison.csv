@@ -1,0 +1,2 @@
+﻿series,method,calibrated_through,artifact_version,residual_validation_years,padding_per_sqrt_round,nominal_coverage,drivers,raw_final_coverage,adjusted_final_coverage,raw_final_mean_width,adjusted_final_mean_width,raw_all_rounds_coverage,adjusted_all_rounds_coverage,raw_all_rounds_mean_width,adjusted_all_rounds_mean_width
+nascar,hybrid,2025,3,"[2020, 2021, 2022, 2023, 2024, 2025]",2.3724334901547524,0.8,57,0.6491228070175439,0.7543859649122807,88.62396321242805,105.03155940137816,0.665692007797271,0.7865497076023392,52.44574315662257,63.758845251005035

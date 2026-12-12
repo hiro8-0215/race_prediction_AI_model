@@ -1,0 +1,46 @@
+﻿series,season,round,event,meeting,event_date,cutoff_date,driver_id,driver,predicted_top3,probability,predicted_points,podium_model,points_model
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4153,Christopher Bell,True,0.33940231104096663,28.06525628608085,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4023,Ryan Blaney,True,0.296141430072213,30.45129100532986,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4030,Kyle Larson,True,0.2720330833535721,31.409162476731574,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4228,Chase Briscoe,False,0.25645412127554995,28.60351489098891,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4062,Chase Elliott,False,0.20979027916527912,28.50602734889195,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4184,William Byron,False,0.20939647653933371,24.77665364096812,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,1361,Denny Hamlin,False,0.1952927627927628,23.698992354517564,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4481,Connor Zilisch,False,0.17778631091131095,14.948836361467668,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,1816,Brad Keselowski,False,0.17133140902048458,20.503829781851405,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,1717,Jimmie Johnson,False,0.16126746269603412,16.020684876821548,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4045,Alex Bowman,False,0.15120896162415393,19.923765494972365,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,454,Kyle Busch,False,0.14491661116661111,20.917312939161683,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4368,Ty Gibbs,False,0.12405286240370272,20.93363875159927,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4180,Austin Cindric,False,0.12010260864252462,25.836633831271453,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4065,Tyler Reddick,False,0.11564924746122224,21.69727923456831,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4025,Bubba Wallace,False,0.11396187495977408,20.487447901378673,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3888,Ricky Stenhouse Jr,False,0.11218385780885781,18.0050132280553,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3832,Michael McDowell,False,0.11038733092304522,16.854042636990997,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4059,Erik Jones,False,0.10982236017950302,21.22438273963124,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4231,Todd Gilliland,False,0.10704915124557982,16.92362415374688,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3859,Joey Logano,False,0.10685806840218603,20.380483772855232,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3989,Chris Buescher,False,0.09556883525094495,19.75857387029158,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4113,Daniel Suárez,False,0.07882187257187256,19.91715914343899,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4001,Ross Chastain,False,0.07605957534528962,16.97976143920333,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4070,Ryan Preece,False,0.07396170589447901,21.052392202372296,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4013,Ty Dillon,False,0.06657209853638425,16.714470962044487,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4104,Cole Custer,False,0.06498905856048713,15.468826054713379,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4123,Josh Berry,False,0.06270847208347208,14.780145284220904,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4387,Corey Heim,False,0.054216527520098944,2.7245886081705404,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4326,Carson Hocevar,False,0.053143562786419934,21.45881548823543,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3774,AJ Allmendinger,False,0.04440190761619334,17.505820075699283,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,34,Justin Allgaier,False,0.043522598433312715,3.8389747944632395,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3669,JJ Yeley,False,0.04325945879517309,1.2856752613632865,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3873,Austin Dillon,False,0.04177530802530803,16.970787538208757,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4096,Corey LaJoie,False,0.0403500666000666,16.631024221460144,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4469,Shane Van Gisbergen,False,0.03643674777603349,15.403175346478918,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4272,Zane Smith,False,0.03349031920460492,14.869968562108934,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4092,John H. Nemechek,False,0.022998866213151926,19.566844849245058,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4125,Cody Ware,False,0.021898656898656894,7.194426836002466,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4312,Chandler Smith,False,0.015841836734693877,2.9957839079687814,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4224,Noah Gragson,False,0.004251700680272109,13.818432760081095,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,2215,Casey Mears,False,0.003061224489795918,3.470395711314831,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4269,Riley Herbst,False,0.0028061224489795917,16.585283704114698,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3973,BJ McLeod,False,0.0026190476190476194,1.501899552944721,random_forest,random_forest
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4301,Anthony Alfredo,False,0.001,3.4334734138410616,random_forest,random_forest

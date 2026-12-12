@@ -1,0 +1,15 @@
+formula_e: training forward validation for 2020 (286 prior entries)
+formula_e: training forward validation for 2021 (550 prior entries)
+formula_e: training forward validation for 2022 (910 prior entries)
+formula_e: training forward validation for 2023 (1262 prior entries)
+formula_e: training forward validation for 2024 (1610 prior entries)
+formula_e: training forward validation for 2025 (1962 prior entries)
+formula_e: fitting before 2026; podium=recent_form, points=recent_form, season=random_forest
+   series             method  races  top3_hit_rate  points_mae  brier  random_top3_hit_rate  hit_delta_pp  points_improvement_pct
+formula_e         form_blend     17         0.2549      5.6060 0.1218                  0.15       -5.8824                  0.6205
+formula_e             hybrid     17         0.2157      5.5598 0.1251                  0.15       -9.8039                  1.4382
+formula_e           lightgbm     17         0.2549      5.5324 0.1267                  0.15       -5.8824                  1.9252
+formula_e lightgbm_pit_boost     17         0.2353      5.5499 0.1257                  0.15       -7.8431                  1.6147
+formula_e                mlp     17         0.1765      5.8457 0.1536                  0.15      -13.7255                 -3.6295
+formula_e      random_forest     17         0.2941      5.5841 0.1204                  0.15       -1.9608                  1.0082
+formula_e        recent_form     17         0.3137      5.6410 0.1356                  0.15        0.0000                  0.0000

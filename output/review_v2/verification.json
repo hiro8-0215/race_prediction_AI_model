@@ -1,0 +1,88 @@
+{
+  "series": {
+    "f1": {
+      "forward_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "race_method_pairs": 138,
+      "max_podium_mass_error": 4.218847493575595e-14,
+      "forward": {
+        "race_method_pairs": 786,
+        "max_podium_mass_error": 1.2567724638756772e-13
+      }
+    },
+    "wrc": {
+      "forward_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "race_method_pairs": 91,
+      "max_podium_mass_error": 8.171241461241152e-14,
+      "forward": {
+        "race_method_pairs": 504,
+        "max_podium_mass_error": 7.993605777301127e-14
+      }
+    },
+    "formula_e": {
+      "forward_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "race_method_pairs": 119,
+      "max_podium_mass_error": 3.2862601528904634e-14,
+      "forward": {
+        "race_method_pairs": 540,
+        "max_podium_mass_error": 8.881784197001252e-14
+      }
+    },
+    "nascar": {
+      "forward_years": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "race_method_pairs": 252,
+      "max_podium_mass_error": 1.0125233984581428e-13,
+      "forward": {
+        "race_method_pairs": 1476,
+        "max_podium_mass_error": 1.4788170688007085e-13
+      }
+    }
+  },
+  "grid": {
+    "race_method_pairs": 380,
+    "max_podium_mass_error": 1.0125233984581428e-13,
+    "dated_grid_races": 5
+  },
+  "prospective": {
+    "status": "pending_results",
+    "forecast_at": "2026-12-11T07:02:12.633153+00:00",
+    "entrants": 22,
+    "race_method_pairs": 4,
+    "max_podium_mass_error": 4.04121180963557e-14
+  },
+  "reproductions": {
+    "official_chase_seed_rows": 16,
+    "deductions": {
+      "4326": -25.0,
+      "4123": -25.0
+    },
+    "frozen_candidates_reproduced": 4
+  }
+}

@@ -1,0 +1,46 @@
+series,season,round,event,meeting,event_date,cutoff_date,circuit,course_type,surface,distance_km,course_length_km,turns_per_km,longest_straight_km,elevation_gain_m_per_km,scoring_format,has_sprint,pit_boost,playoff_phase,driver_id,driver,team,vehicle_make,vehicle_model,vehicle_generation,grid_position
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,1361,Denny Hamlin,1447,Toyota,Camry,next_gen,22.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,1717,Jimmie Johnson,3179,Toyota,Camry,next_gen,31.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,1816,Brad Keselowski,2803,Ford,Mustang,next_gen,9.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,2215,Casey Mears,2256,Ford,Mustang,next_gen,17.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,34,Justin Allgaier,3251,Chevrolet,Camaro,next_gen,40.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,3669,JJ Yeley,2987,Chevrolet,Camaro,next_gen,0.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,3774,AJ Allmendinger,3049,Chevrolet,Camaro,next_gen,35.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,3832,Michael McDowell,3213,Chevrolet,Camaro,next_gen,10.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,3859,Joey Logano,2593,Ford,Mustang,next_gen,3.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,3873,Austin Dillon,2765,Chevrolet,Camaro,next_gen,7.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,3888,Ricky Stenhouse Jr,3252,Chevrolet,Camaro,next_gen,16.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,3973,BJ McLeod,3080,Chevrolet,Camaro,next_gen,38.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,3989,Chris Buescher,1513,Ford,Mustang,next_gen,41.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4001,Ross Chastain,3126,Chevrolet,Camaro,next_gen,37.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4013,Ty Dillon,3249,Chevrolet,Camaro,next_gen,34.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4023,Ryan Blaney,1460,Ford,Mustang,next_gen,5.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4025,Bubba Wallace,3078,Toyota,Camry,next_gen,27.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4030,Kyle Larson,1717,Chevrolet,Camaro,next_gen,8.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4045,Alex Bowman,1707,Chevrolet,Camaro,next_gen,21.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4059,Erik Jones,1690,Toyota,Camry,next_gen,24.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4062,Chase Elliott,2952,Chevrolet,Camaro,next_gen,4.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4065,Tyler Reddick,3131,Toyota,Camry,next_gen,26.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4070,Ryan Preece,3212,Ford,Mustang,next_gen,19.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4092,John H. Nemechek,3130,Toyota,Camry,next_gen,11.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4096,Corey LaJoie,3285,Ford,Mustang,next_gen,0.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4104,Cole Custer,2767,Chevrolet,Camaro,next_gen,23.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4113,Daniel Suárez,3077,Chevrolet,Camaro,next_gen,15.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4123,Josh Berry,1560,Ford,Mustang,next_gen,14.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4125,Cody Ware,1430,Chevrolet,Camaro,next_gen,33.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4153,Christopher Bell,1550,Toyota,Camry,next_gen,12.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4180,Austin Cindric,1547,Ford,Mustang,next_gen,36.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4184,William Byron,1581,Chevrolet,Camaro,next_gen,39.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4224,Noah Gragson,3247,Ford,Mustang,next_gen,25.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4228,Chase Briscoe,2810,Toyota,Camry,next_gen,2.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4231,Todd Gilliland,1648,Ford,Mustang,next_gen,18.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4269,Riley Herbst,3250,Toyota,Camry,next_gen,28.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4272,Zane Smith,2485,Ford,Mustang,next_gen,30.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4301,Anthony Alfredo,2794,Chevrolet,Camaro,next_gen,0.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4312,Chandler Smith,3177,Ford,Mustang,next_gen,0.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4326,Carson Hocevar,3000,Chevrolet,Camaro,next_gen,6.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4368,Ty Gibbs,3175,Toyota,Camry,next_gen,20.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4387,Corey Heim,3178,Toyota,Camry,next_gen,29.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4469,Shane Van Gisbergen,3284,Chevrolet,Camaro,next_gen,13.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,4481,Connor Zilisch,3255,Chevrolet,Camaro,next_gen,32.0
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,105,superspeedway,tarmac,804.672,4.02336,,,,chase_55,,,regular,454,Kyle Busch,2983,Chevrolet,Camaro,next_gen,1.0

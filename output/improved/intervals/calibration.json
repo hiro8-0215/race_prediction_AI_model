@@ -1,0 +1,30 @@
+[
+  {
+    "series": "f1",
+    "method": "recent_form",
+    "calibrated_through": 2025,
+    "padding_per_sqrt_round": 3.5408211643121454,
+    "nominal_coverage": 0.8
+  },
+  {
+    "series": "wrc",
+    "method": "form_blend",
+    "calibrated_through": 2025,
+    "padding_per_sqrt_round": 3.9674672455776374,
+    "nominal_coverage": 0.8
+  },
+  {
+    "series": "formula_e",
+    "method": "lightgbm",
+    "calibrated_through": 2025,
+    "padding_per_sqrt_round": 5.74764248270224,
+    "nominal_coverage": 0.8
+  },
+  {
+    "series": "nascar",
+    "method": "lightgbm",
+    "calibrated_through": 2025,
+    "padding_per_sqrt_round": 3.166913211687142,
+    "nominal_coverage": 0.8
+  }
+]

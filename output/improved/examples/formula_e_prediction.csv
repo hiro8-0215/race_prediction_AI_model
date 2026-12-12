@@ -1,0 +1,21 @@
+﻿series,season,round,event,meeting,event_date,cutoff_date,driver_id,driver,predicted_top3,probability,predicted_points,podium_model,points_model
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,jake-dennis,Jake Dennis,True,0.5968745375654063,15.654539055446604,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,pascal-wehrlein,Pascal Wehrlein,True,0.4669675371443458,10.833345473967263,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,dan-ticktum,Dan Ticktum,True,0.4234031410134483,13.317015005372957,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,edoardo-mortara,Edoardo Mortara,False,0.41400269969319337,10.903218907309803,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,nyck-de-vries,Nyck De Vries,False,0.31932626115718427,9.775022888808124,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,antonio-felix-da-costa,António Félix Da Costa,False,0.15960966853022826,6.673148428783957,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,jean-eric-vergne,Jean-Éric Vergne,False,0.1194602338164511,5.8695251297683,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,sebastien-buemi,Sébastien Buemi,False,0.08616261216264696,5.094937967872573,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,norman-nato,Norman Nato,False,0.07870194301663769,4.729940665694247,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,mitch-evans,Mitch Evans,False,0.07806771944177458,5.232817229635146,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,nick-cassidy,Nick Cassidy,False,0.07339651912014362,5.862397941187903,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,oliver-rowland,Oliver Rowland,False,0.04855766940887283,3.9379404794198596,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,nico-muller,Nico Müller,False,0.0415270095442871,3.741226451885511,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,taylor-barnard,Taylor Barnard,False,0.03760691674816415,3.575284522686305,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,josep-maria-marti,Josep Maria Martí,False,0.0174133845553951,1.8812833785460665,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,maximilian-gunther,Maximilian Günther,False,0.01148226579491731,1.6639937291731073,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,felipe-drugovich,Felipe Drugovich,False,0.010442122280260233,1.4802652864790358,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,joel-eriksson,Joel Eriksson,False,0.007939880735002574,1.1577886691516743,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,lucas-di-grassi,Lucas Di Grassi,False,0.004671260513349992,0.08375540784489165,grid_logit,grid_logit
+formula_e,2026,1,Sao Paulo E-Prix,formula_e-2026-1,2025-12-06,2025-12-06,zane-maloney,Zane Maloney,False,0.004385216549587439,0.0,grid_logit,grid_logit

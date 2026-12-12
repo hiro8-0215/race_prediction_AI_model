@@ -1,0 +1,960 @@
+﻿series,season,round,event,event_date,cutoff_date,driver_id,driver,podium,finish,points,field_size,probability,predicted_points,method,predicted_top3
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,adrien-fourmaux,Adrien Fourmaux,False,4.0,17.0,11,0.3243599173504575,8.741819692262082,random_forest,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,elfyn-evans,Elfyn Evans,True,2.0,26.0,11,0.40296879987772677,16.429197647473597,random_forest,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,gregoire-munster,Grégoire Munster,False,,0.0,11,0.027701980546009097,2.9962728734250654,random_forest,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,hayden-paddon,Hayden Paddon,False,7.0,0.0,11,0.15560074667804175,5.663634186334942,random_forest,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,jon-armstrong,Jon Armstrong,False,,0.0,11,0.02628327193979388,1.400410643536394,random_forest,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,josh-mcerlean,Josh McErlean,False,,0.0,11,0.04308459123839289,2.364213162571134,random_forest,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,oliver-solberg,Oliver Solberg,True,1.0,30.0,11,0.36165476500853566,9.996704713074163,random_forest,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,sami-pajari,Sami Pajari,False,,0.0,11,0.2532485811103638,9.693339878912544,random_forest,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,sebastien-ogier,Sébastien Ogier,True,3.0,18.0,11,0.5448199714351158,18.4842816841444,random_forest,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,takamoto-katsuta,Takamoto Katsuta,False,6.0,6.0,11,0.26192287806022235,10.422253909693266,random_forest,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,thierry-neuville,Thierry Neuville,False,5.0,10.0,11,0.5983544967553437,17.77260176905173,random_forest,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,adrien-fourmaux,Adrien Fourmaux,False,5.0,11.0,11,0.25074949759390724,7.354671084558996,random_forest,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,elfyn-evans,Elfyn Evans,True,1.0,34.0,11,0.5811193223251832,19.701320117741986,random_forest,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,esapekka-lappi,Esapekka Lappi,False,6.0,9.0,11,0.4066392702850033,13.59872786969256,random_forest,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,jon-armstrong,Jon Armstrong,False,8.0,4.0,11,0.012024942699754727,1.4834641510145499,random_forest,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,josh-mcerlean,Josh McErlean,False,,0.0,11,0.040135729602213635,2.336115003034827,random_forest,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,lorenzo-bertelli,Lorenzo Bertelli,False,9.0,0.0,11,0.23959422656383325,6.182325861986721,random_forest,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,martins-sesks,Mārtiņš Sesks,False,10.0,0.0,11,0.03136841925979232,1.9013640199385797,random_forest,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,oliver-solberg,Oliver Solberg,False,4.0,17.0,11,0.22400039453754023,11.851893173862539,random_forest,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,sami-pajari,Sami Pajari,True,3.0,17.0,11,0.23607289529931946,8.747114017840325,random_forest,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,takamoto-katsuta,Takamoto Katsuta,True,2.0,24.0,11,0.3948103422686834,9.928237782859512,random_forest,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,thierry-neuville,Thierry Neuville,False,7.0,11.0,11,0.5834849595647577,15.8240587995999,random_forest,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,adrien-fourmaux,Adrien Fourmaux,True,2.0,19.0,10,0.1723423391099964,9.445761182347528,random_forest,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,elfyn-evans,Elfyn Evans,False,8.0,6.0,10,0.5662033473580222,19.917693387661657,random_forest,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,esapekka-lappi,Esapekka Lappi,False,4.0,12.0,10,0.3022949350624295,9.72768513900321,random_forest,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,jon-armstrong,Jon Armstrong,False,9.0,0.0,10,0.007416144662914601,3.8058891854446975,random_forest,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,josh-mcerlean,Josh McErlean,False,,0.0,10,0.03696396894142573,1.996087506329528,random_forest,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,oliver-solberg,Oliver Solberg,False,5.0,11.0,10,0.2794313118011436,16.54423625809294,random_forest,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,sami-pajari,Sami Pajari,True,3.0,15.0,10,0.20583648049693112,9.84437286916729,random_forest,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,sebastien-ogier,Sébastien Ogier,False,6.0,8.0,10,0.590925769934961,18.785014271340856,random_forest,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,takamoto-katsuta,Takamoto Katsuta,True,1.0,25.0,10,0.232935628729084,8.367263347824535,random_forest,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,thierry-neuville,Thierry Neuville,False,7.0,4.0,10,0.6056500739030933,16.17835933099897,random_forest,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,adrien-fourmaux,Adrien Fourmaux,False,4.0,2.0,9,0.35994223768062367,10.304821401747736,random_forest,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,elfyn-evans,Elfyn Evans,False,6.0,8.0,9,0.5664997495462809,18.465610398693375,random_forest,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,hayden-paddon,Hayden Paddon,True,3.0,15.0,9,0.2525937079529415,3.8683540441243847,random_forest,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,jon-armstrong,Jon Armstrong,False,5.0,6.0,9,0.0481082041935083,3.0199771721383786,random_forest,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,josh-mcerlean,Josh McErlean,False,,0.0,9,0.0037179651530089932,0.8344989368993928,random_forest,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,oliver-solberg,Oliver Solberg,False,7.0,10.0,9,0.2898407953751831,14.822591453089817,random_forest,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,sami-pajari,Sami Pajari,True,2.0,20.0,9,0.3096417611583782,9.2780425806643,random_forest,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,takamoto-katsuta,Takamoto Katsuta,True,1.0,26.0,9,0.5209118311183423,13.236365714804469,random_forest,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,thierry-neuville,Thierry Neuville,False,,0.0,9,0.6487437478217392,14.396826796263351,random_forest,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,adrien-fourmaux,Adrien Fourmaux,False,5.0,10.0,10,0.22929148319630027,9.496149810482994,random_forest,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,dani-sordo,Dani Sordo,False,7.0,6.0,10,0.42804953693974795,10.85289311394091,random_forest,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,elfyn-evans,Elfyn Evans,True,2.0,27.0,10,0.4518716822144558,19.100657706846103,random_forest,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,jon-armstrong,Jon Armstrong,False,8.0,0.0,10,0.0012954409711956503,4.213419227871686,random_forest,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,josh-mcerlean,Josh McErlean,False,,0.0,10,0.028840508099000777,1.971590472360597,random_forest,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,oliver-solberg,Oliver Solberg,False,,0.0,10,0.1901812776569062,16.53251921833526,random_forest,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,sami-pajari,Sami Pajari,True,3.0,20.0,10,0.21317172529237388,11.023274171129536,random_forest,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,sebastien-ogier,Sébastien Ogier,True,1.0,32.0,10,0.5450912647754593,21.488677742734094,random_forest,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,takamoto-katsuta,Takamoto Katsuta,False,4.0,18.0,10,0.4504318140860577,15.177609526633852,random_forest,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,thierry-neuville,Thierry Neuville,False,6.0,10.0,10,0.4617752667684997,12.691162658083503,random_forest,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,adrien-fourmaux,Adrien Fourmaux,False,4.0,20.0,11,0.21494139840316304,9.826829262097265,random_forest,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,dani-sordo,Dani Sordo,False,8.0,4.0,11,0.5301729464372334,12.521073589775058,random_forest,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,elfyn-evans,Elfyn Evans,True,3.0,22.0,11,0.4226884066636005,17.133717985364342,random_forest,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,jon-armstrong,Jon Armstrong,False,,0.0,11,0.0013280394054553167,3.1904951207260805,random_forest,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,josh-mcerlean,Josh McErlean,False,,0.0,11,0.03493226934241805,1.9405534939586322,random_forest,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,martins-sesks,Mārtiņš Sesks,False,9.0,2.0,11,0.0013280394054553167,2.2237075728848934,random_forest,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,oliver-solberg,Oliver Solberg,True,2.0,24.0,11,0.19462316817173045,15.355500714982881,random_forest,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,sami-pajari,Sami Pajari,False,7.0,6.0,11,0.25660137993146054,10.20962276892242,random_forest,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,sebastien-ogier,Sébastien Ogier,False,6.0,9.0,11,0.5331287343727593,18.460663436080498,random_forest,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,takamoto-katsuta,Takamoto Katsuta,False,5.0,12.0,11,0.3004360569091794,14.828358935740722,random_forest,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,thierry-neuville,Thierry Neuville,True,1.0,30.0,11,0.5098195609575555,15.240951812386164,random_forest,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,adrien-fourmaux,Adrien Fourmaux,False,5.0,10.0,10,0.27478203887125646,11.27483867490902,random_forest,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,elfyn-evans,Elfyn Evans,True,1.0,28.0,10,0.4114788815883188,17.527961635351428,random_forest,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,hayden-paddon,Hayden Paddon,False,7.0,6.0,10,0.32516614350112427,9.673975321269591,random_forest,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,jon-armstrong,Jon Armstrong,False,8.0,4.0,10,0.013185941864339442,2.840677160608129,random_forest,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,josh-mcerlean,Josh McErlean,False,,0.0,10,0.04030294971982906,1.8746064737165913,random_forest,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,oliver-solberg,Oliver Solberg,False,9.0,10.0,10,0.2579469788182595,14.346759537393758,random_forest,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,sami-pajari,Sami Pajari,True,3.0,18.0,10,0.33085910397912954,12.500546282749672,random_forest,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,sebastien-ogier,Sébastien Ogier,True,2.0,23.0,10,0.5586396676601909,18.369099254151042,random_forest,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,takamoto-katsuta,Takamoto Katsuta,False,4.0,20.0,10,0.3122798575798121,14.957116611309301,random_forest,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,thierry-neuville,Thierry Neuville,False,6.0,8.0,10,0.47535843641772846,11.824843935908737,random_forest,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,adrien-fourmaux,Adrien Fourmaux,False,6.0,6.0,12,0.19445821008290556,8.291856976659476,random_forest,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,dani-sordo,Dani Sordo,False,,0.0,12,0.4672751257308583,12.879747664990097,random_forest,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,elfyn-evans,Elfyn Evans,False,5.0,11.0,12,0.4041077590848119,18.8432686696075,random_forest,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,jon-armstrong,Jon Armstrong,False,9.0,0.0,12,0.04887716748127472,3.1711035869854998,random_forest,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,josh-mcerlean,Josh McErlean,False,,0.0,12,0.026532362678007487,1.9256006601918711,random_forest,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,jourdan-serderidis,Jourdan Serderidis,False,10.0,0.0,12,0.0036898701028358818,1.2329998010572716,random_forest,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,martins-sesks,Mārtiņš Sesks,False,7.0,4.0,12,0.0010730921628658299,1.9106869384698577,random_forest,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,oliver-solberg,Oliver Solberg,False,8.0,1.0,12,0.16972134474484862,10.290736133818886,random_forest,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,sami-pajari,Sami Pajari,False,4.0,20.0,12,0.30662625833005086,14.019022473572063,random_forest,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,sebastien-ogier,Sébastien Ogier,True,1.0,35.0,12,0.5187147694293792,14.727407796305389,random_forest,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,takamoto-katsuta,Takamoto Katsuta,True,3.0,20.0,12,0.24935237841260702,16.60244592639598,random_forest,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,thierry-neuville,Thierry Neuville,True,2.0,22.0,12,0.609571661759569,16.348762174050545,random_forest,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,adrien-fourmaux,Adrien Fourmaux,True,3.0,16.0,11,0.19805389672511542,7.431428071515563,random_forest,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,elfyn-evans,Elfyn Evans,False,6.0,15.0,11,0.4979501142091016,19.160843731829097,random_forest,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,esapekka-lappi,Esapekka Lappi,False,8.0,4.0,11,0.363014827024963,9.787494571490807,random_forest,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,jon-armstrong,Jon Armstrong,False,9.0,2.0,11,0.0011370010538892797,2.756403614548894,random_forest,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,josh-mcerlean,Josh McErlean,False,,0.0,11,0.0285249855720965,2.007482768013681,random_forest,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,martins-sesks,Mārtiņš Sesks,False,7.0,6.0,11,0.0011370010538892797,2.944894346600811,random_forest,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,oliver-solberg,Oliver Solberg,True,2.0,27.0,11,0.29991330734693294,11.918779505328226,random_forest,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,sami-pajari,Sami Pajari,True,1.0,28.0,11,0.2716835645567621,14.548099242711459,random_forest,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,sebastien-ogier,Sébastien Ogier,False,5.0,14.0,11,0.5036922027602868,15.84555670745748,random_forest,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,takamoto-katsuta,Takamoto Katsuta,False,10.0,1.0,11,0.2949006003365896,16.152039224518404,random_forest,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,thierry-neuville,Thierry Neuville,False,4.0,16.0,11,0.5399924993603947,14.917565303648695,random_forest,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,adrien-fourmaux,Adrien Fourmaux,False,4.0,18.0,11,0.18898071040891357,7.429471827709316,random_forest,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,elfyn-evans,Elfyn Evans,True,3.0,24.0,11,0.3329212520929943,16.49784090020589,random_forest,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,esapekka-lappi,Esapekka Lappi,False,,0.0,11,0.3405269817170605,10.691759186930742,random_forest,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,jon-armstrong,Jon Armstrong,False,8.0,0.0,11,0.0018033088462020253,3.2393281507033214,random_forest,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,josh-mcerlean,Josh McErlean,False,,0.0,11,0.03608785837948342,1.9287417581831487,random_forest,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,martins-sesks,Mārtiņš Sesks,False,7.0,0.0,11,0.0018033088462020253,2.785163149559327,random_forest,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,oliver-solberg,Oliver Solberg,True,2.0,26.0,11,0.3000507615435047,10.503457310024196,random_forest,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,sami-pajari,Sami Pajari,True,1.0,27.0,11,0.4789082635599011,14.348115499814293,random_forest,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,sebastien-ogier,Sébastien Ogier,False,,0.0,11,0.5009069937245788,18.75499082357491,random_forest,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,takamoto-katsuta,Takamoto Katsuta,False,6.0,8.0,11,0.3415624524210932,15.93800597966964,random_forest,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,thierry-neuville,Thierry Neuville,False,5.0,14.0,11,0.4764481084600596,15.278399817544933,random_forest,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,adrien-fourmaux,Adrien Fourmaux,True,3.0,20.0,10,0.2808812285190338,10.766971670407449,random_forest,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,elfyn-evans,Elfyn Evans,False,4.0,15.0,10,0.3553222927294328,17.147058698513412,random_forest,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,hayden-paddon,Hayden Paddon,True,2.0,17.0,10,0.25146018651970187,8.822990553514732,random_forest,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,jon-armstrong,Jon Armstrong,False,,0.0,10,0.006182300935668269,2.4023826834694186,random_forest,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,josh-mcerlean,Josh McErlean,False,,0.0,10,0.03261019774943248,1.795200862540954,random_forest,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,oliver-solberg,Oliver Solberg,False,5.0,19.0,10,0.3668189012914117,14.611520862275576,random_forest,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,sami-pajari,Sami Pajari,True,1.0,25.0,10,0.36384871282967357,15.332375226469722,random_forest,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,sebastien-ogier,Sébastien Ogier,False,6.0,9.0,10,0.5727286495821333,21.566181721886696,random_forest,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,takamoto-katsuta,Takamoto Katsuta,False,,0.0,10,0.30362036635320366,13.174122891688846,random_forest,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,thierry-neuville,Thierry Neuville,False,7.0,4.0,10,0.4665271634903236,17.418915747769624,random_forest,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,adrien-fourmaux,Adrien Fourmaux,True,3.0,18.0,10,0.33555851106224793,13.523667063031787,random_forest,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,elfyn-evans,Elfyn Evans,False,5.0,14.0,10,0.35451282909261006,15.879322608371483,random_forest,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,esapekka-lappi,Esapekka Lappi,False,6.0,8.0,10,0.3020925557825718,9.798731184042254,random_forest,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,jon-armstrong,Jon Armstrong,False,7.0,0.0,10,0.000951385815947439,2.5024419871100543,random_forest,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,josh-mcerlean,Josh McErlean,False,,0.0,10,0.027317846704065223,1.918519695627909,random_forest,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,oliver-solberg,Oliver Solberg,True,1.0,34.0,10,0.38872954268100246,16.774928782100925,random_forest,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,sami-pajari,Sami Pajari,False,4.0,17.0,10,0.3687768850962119,15.20737011877497,random_forest,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,sebastien-ogier,Sébastien Ogier,True,2.0,23.0,10,0.5854426116015692,20.615585382205524,random_forest,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,takamoto-katsuta,Takamoto Katsuta,False,8.0,3.0,10,0.15797364749547937,8.725437860530269,random_forest,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,thierry-neuville,Thierry Neuville,False,,0.0,10,0.4786441846682818,17.523698493500003,random_forest,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,adrien-fourmaux,Adrien Fourmaux,False,4.0,16.0,11,0.30331307666305035,13.469302067967153,random_forest,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,dani-sordo,Dani Sordo,False,,0.0,11,0.37401766525340024,12.70886396275115,random_forest,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,elfyn-evans,Elfyn Evans,False,5.0,13.0,11,0.34910096527930995,16.000872386955997,random_forest,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,jon-armstrong,Jon Armstrong,False,7.0,6.0,11,0.008189176317851968,2.2459847844760272,random_forest,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,josh-mcerlean,Josh McErlean,False,,0.0,11,0.03207972907085365,1.9884011084359745,random_forest,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,martins-sesks,Mārtiņš Sesks,False,9.0,0.0,11,0.022307590122022814,3.3246596856406887,random_forest,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,oliver-solberg,Oliver Solberg,True,1.0,29.0,11,0.3847293716766997,17.447601480996198,random_forest,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,sami-pajari,Sami Pajari,True,3.0,24.0,11,0.44353220231293233,18.62301967559591,random_forest,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,sebastien-ogier,Sébastien Ogier,True,2.0,18.0,11,0.5925231451720431,20.66582921743821,random_forest,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,takamoto-katsuta,Takamoto Katsuta,False,6.0,12.0,11,0.154653850952107,9.074156440139019,random_forest,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,thierry-neuville,Thierry Neuville,False,8.0,5.0,11,0.33555322717974456,12.894899055211368,random_forest,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,adrien-fourmaux,Adrien Fourmaux,False,4.0,17.0,11,0.3646834765323991,6.742109985839777,lightgbm,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,elfyn-evans,Elfyn Evans,True,2.0,26.0,11,0.40457926019559687,18.66991839682511,lightgbm,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,gregoire-munster,Grégoire Munster,False,,0.0,11,0.02214718691481556,0.5139794169830085,lightgbm,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,hayden-paddon,Hayden Paddon,False,7.0,0.0,11,0.16054924479688878,5.854384087959566,lightgbm,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,jon-armstrong,Jon Armstrong,False,,0.0,11,0.048813197680563886,0.0,lightgbm,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,josh-mcerlean,Josh McErlean,False,,0.0,11,0.021425563080094384,0.0690875676722438,lightgbm,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,oliver-solberg,Oliver Solberg,True,1.0,30.0,11,0.35298263623165094,8.971297172938877,lightgbm,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,sami-pajari,Sami Pajari,False,,0.0,11,0.2035412514978339,10.663997984113013,lightgbm,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,sebastien-ogier,Sébastien Ogier,True,3.0,18.0,11,0.5525699368733822,22.139632932502764,lightgbm,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,takamoto-katsuta,Takamoto Katsuta,False,6.0,6.0,11,0.2134099716903057,9.669114020929909,lightgbm,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,thierry-neuville,Thierry Neuville,False,5.0,10.0,11,0.655298274506461,17.756115518322417,lightgbm,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,adrien-fourmaux,Adrien Fourmaux,False,5.0,11.0,11,0.38272698966592605,8.457402101337125,lightgbm,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,elfyn-evans,Elfyn Evans,True,1.0,34.0,11,0.4616904000441923,18.646067689628794,lightgbm,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,esapekka-lappi,Esapekka Lappi,False,6.0,9.0,11,0.5290109136730974,14.3219883270082,lightgbm,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,jon-armstrong,Jon Armstrong,False,8.0,4.0,11,0.023115278134611696,0.0,lightgbm,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,josh-mcerlean,Josh McErlean,False,,0.0,11,0.02188355444411167,0.0,lightgbm,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,lorenzo-bertelli,Lorenzo Bertelli,False,9.0,0.0,11,0.08605594279309402,4.054174166086606,lightgbm,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,martins-sesks,Mārtiņš Sesks,False,10.0,0.0,11,0.050337580195434654,0.7137041440662586,lightgbm,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,oliver-solberg,Oliver Solberg,False,4.0,17.0,11,0.2727862676770131,11.850287699810497,lightgbm,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,sami-pajari,Sami Pajari,True,3.0,17.0,11,0.18749234928361475,8.879075843964884,lightgbm,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,takamoto-katsuta,Takamoto Katsuta,True,2.0,24.0,11,0.3536515977015129,7.592846338740189,lightgbm,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,thierry-neuville,Thierry Neuville,False,7.0,11.0,11,0.6312491263873791,17.577929938501626,lightgbm,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,adrien-fourmaux,Adrien Fourmaux,True,2.0,19.0,10,0.24419235123724325,11.374236572579449,lightgbm,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,elfyn-evans,Elfyn Evans,False,8.0,6.0,10,0.38200655667339956,19.355294574804304,lightgbm,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,esapekka-lappi,Esapekka Lappi,False,4.0,12.0,10,0.41490947343190165,7.7705045723093,lightgbm,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,jon-armstrong,Jon Armstrong,False,9.0,0.0,10,0.020357180259225633,0.6025879645967673,lightgbm,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,josh-mcerlean,Josh McErlean,False,,0.0,10,0.017385898303812777,0.23564765065545318,lightgbm,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,oliver-solberg,Oliver Solberg,False,5.0,11.0,10,0.45084860521490905,17.33945082032208,lightgbm,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,sami-pajari,Sami Pajari,True,3.0,15.0,10,0.10726669425526483,10.942652630935116,lightgbm,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,sebastien-ogier,Sébastien Ogier,False,6.0,8.0,10,0.5695325314465862,20.935790011945173,lightgbm,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,takamoto-katsuta,Takamoto Katsuta,True,1.0,25.0,10,0.18970136775997676,9.815871589641803,lightgbm,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,thierry-neuville,Thierry Neuville,False,7.0,4.0,10,0.6037993414176824,14.617150418708833,lightgbm,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,adrien-fourmaux,Adrien Fourmaux,False,4.0,2.0,9,0.4230048464880526,10.578060072588388,lightgbm,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,elfyn-evans,Elfyn Evans,False,6.0,8.0,9,0.44939638534179194,17.702495556927403,lightgbm,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,hayden-paddon,Hayden Paddon,True,3.0,15.0,9,0.1028727359677865,2.0946603767969045,lightgbm,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,jon-armstrong,Jon Armstrong,False,5.0,6.0,9,0.05617568163455056,0.8067083358170337,lightgbm,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,josh-mcerlean,Josh McErlean,False,,0.0,9,0.027468850649308617,0.04771829299893693,lightgbm,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,oliver-solberg,Oliver Solberg,False,7.0,10.0,9,0.29639108525925156,14.659444597023498,lightgbm,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,sami-pajari,Sami Pajari,True,2.0,20.0,9,0.4062655147452162,9.490166726183606,lightgbm,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,takamoto-katsuta,Takamoto Katsuta,True,1.0,26.0,9,0.45396114349122996,15.4565419893744,lightgbm,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,thierry-neuville,Thierry Neuville,False,,0.0,9,0.7844637564228203,15.037281592158596,lightgbm,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,adrien-fourmaux,Adrien Fourmaux,False,5.0,10.0,10,0.2061684728486787,10.530316706336734,lightgbm,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,dani-sordo,Dani Sordo,False,7.0,6.0,10,0.4234458843223561,11.069065901509145,lightgbm,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,elfyn-evans,Elfyn Evans,True,2.0,27.0,10,0.3853849913971539,18.41800745860088,lightgbm,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,jon-armstrong,Jon Armstrong,False,8.0,0.0,10,0.01548503341933844,1.8902709836054452,lightgbm,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,josh-mcerlean,Josh McErlean,False,,0.0,10,0.014389649332258727,0.12597555265851798,lightgbm,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,oliver-solberg,Oliver Solberg,False,,0.0,10,0.24735970404601698,17.49712351462047,lightgbm,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,sami-pajari,Sami Pajari,True,3.0,20.0,10,0.19015508783125182,11.36910335034577,lightgbm,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,sebastien-ogier,Sébastien Ogier,True,1.0,32.0,10,0.5819975375473144,20.680426278070478,lightgbm,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,takamoto-katsuta,Takamoto Katsuta,False,4.0,18.0,10,0.4099949937046,17.55324867507853,lightgbm,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,thierry-neuville,Thierry Neuville,False,6.0,10.0,10,0.5256186455510393,12.056115014615338,lightgbm,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,adrien-fourmaux,Adrien Fourmaux,False,4.0,20.0,11,0.22700766249935622,10.866863450303084,lightgbm,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,dani-sordo,Dani Sordo,False,8.0,4.0,11,0.5589454364935864,14.334676146388668,lightgbm,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,elfyn-evans,Elfyn Evans,True,3.0,22.0,11,0.4185900424303698,17.134462800333885,lightgbm,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,jon-armstrong,Jon Armstrong,False,,0.0,11,0.023492584743339814,0.7587419967186972,lightgbm,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,josh-mcerlean,Josh McErlean,False,,0.0,11,0.021623209982168375,0.1476052548152857,lightgbm,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,martins-sesks,Mārtiņš Sesks,False,9.0,2.0,11,0.020802285283892705,0.041548462720088164,lightgbm,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,oliver-solberg,Oliver Solberg,True,2.0,24.0,11,0.2244421557808423,15.809509482497917,lightgbm,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,sami-pajari,Sami Pajari,False,7.0,6.0,11,0.1928521618982098,11.74826834472627,lightgbm,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,sebastien-ogier,Sébastien Ogier,False,6.0,9.0,11,0.5945323866134662,19.881718174884252,lightgbm,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,takamoto-katsuta,Takamoto Katsuta,False,5.0,12.0,11,0.24364372162437217,15.689650688620276,lightgbm,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,thierry-neuville,Thierry Neuville,True,1.0,30.0,11,0.4740683526503916,13.924238785865295,lightgbm,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,adrien-fourmaux,Adrien Fourmaux,False,5.0,10.0,10,0.295030622498537,11.579365856303214,lightgbm,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,elfyn-evans,Elfyn Evans,True,1.0,28.0,10,0.3320256739152357,16.133819478541916,lightgbm,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,hayden-paddon,Hayden Paddon,False,7.0,6.0,10,0.2834542659970113,8.760436872851912,lightgbm,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,jon-armstrong,Jon Armstrong,False,8.0,4.0,10,0.018136004986957093,1.3527736682724885,lightgbm,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,josh-mcerlean,Josh McErlean,False,,0.0,10,0.01805899062913801,0.12593145485882776,lightgbm,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,oliver-solberg,Oliver Solberg,False,9.0,10.0,10,0.4150298261541662,14.117220142091217,lightgbm,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,sami-pajari,Sami Pajari,True,3.0,18.0,10,0.3268171509857073,12.827122888379433,lightgbm,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,sebastien-ogier,Sébastien Ogier,True,2.0,23.0,10,0.5922689280142823,18.98771378761422,lightgbm,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,takamoto-katsuta,Takamoto Katsuta,False,4.0,20.0,10,0.31342351365810295,16.777139479663095,lightgbm,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,thierry-neuville,Thierry Neuville,False,6.0,8.0,10,0.4057550231608541,10.986165295293837,lightgbm,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,adrien-fourmaux,Adrien Fourmaux,False,6.0,6.0,12,0.1189543396019522,9.673318871201872,lightgbm,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,dani-sordo,Dani Sordo,False,,0.0,12,0.630337198625986,14.82027928394432,lightgbm,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,elfyn-evans,Elfyn Evans,False,5.0,11.0,12,0.39891048946436547,17.70328176189646,lightgbm,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,jon-armstrong,Jon Armstrong,False,9.0,0.0,12,0.032330102657968526,0.7760855817422481,lightgbm,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,josh-mcerlean,Josh McErlean,False,,0.0,12,0.01612399382639359,0.22976901901944513,lightgbm,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,jourdan-serderidis,Jourdan Serderidis,False,10.0,0.0,12,0.018319444057318755,0.38031897417296856,lightgbm,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,martins-sesks,Mārtiņš Sesks,False,7.0,4.0,12,0.016686251398303608,0.0,lightgbm,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,oliver-solberg,Oliver Solberg,False,8.0,1.0,12,0.1664021775093425,11.45395649669058,lightgbm,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,sami-pajari,Sami Pajari,False,4.0,20.0,12,0.31200807359092986,14.807055778053655,lightgbm,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,sebastien-ogier,Sébastien Ogier,True,1.0,35.0,12,0.530728878257874,17.70131224950023,lightgbm,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,takamoto-katsuta,Takamoto Katsuta,True,3.0,20.0,12,0.157084923217267,15.09476227003513,lightgbm,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,thierry-neuville,Thierry Neuville,True,2.0,22.0,12,0.6021141277922863,14.639358255180234,lightgbm,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,adrien-fourmaux,Adrien Fourmaux,True,3.0,16.0,11,0.14037221951214568,9.208534081597401,lightgbm,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,elfyn-evans,Elfyn Evans,False,6.0,15.0,11,0.531794595087247,22.79454588803827,lightgbm,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,esapekka-lappi,Esapekka Lappi,False,8.0,4.0,11,0.5296805910141237,9.639072572391974,lightgbm,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,jon-armstrong,Jon Armstrong,False,9.0,2.0,11,0.013997555074324701,0.7826608322906077,lightgbm,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,josh-mcerlean,Josh McErlean,False,,0.0,11,0.014760305490089436,0.17490912592150498,lightgbm,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,martins-sesks,Mārtiņš Sesks,False,7.0,6.0,11,0.014646430252770942,0.9798411959801157,lightgbm,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,oliver-solberg,Oliver Solberg,True,2.0,27.0,11,0.2751280525547156,12.10771228786336,lightgbm,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,sami-pajari,Sami Pajari,True,1.0,28.0,11,0.28292595446392116,15.782257833044067,lightgbm,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,sebastien-ogier,Sébastien Ogier,False,5.0,14.0,11,0.4465071096300508,16.860715194043554,lightgbm,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,takamoto-katsuta,Takamoto Katsuta,False,10.0,1.0,11,0.18735035952613674,14.613866944103293,lightgbm,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,thierry-neuville,Thierry Neuville,False,4.0,16.0,11,0.5628368273944883,14.85854815423269,lightgbm,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,adrien-fourmaux,Adrien Fourmaux,False,4.0,18.0,11,0.11128930145891365,8.580223410322668,lightgbm,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,elfyn-evans,Elfyn Evans,True,3.0,24.0,11,0.2934549655254102,16.62431732311519,lightgbm,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,esapekka-lappi,Esapekka Lappi,False,,0.0,11,0.5982516538209884,9.021357935544108,lightgbm,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,jon-armstrong,Jon Armstrong,False,8.0,0.0,11,0.017248479416149435,0.8481294154267056,lightgbm,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,josh-mcerlean,Josh McErlean,False,,0.0,11,0.017908185081361883,0.19050123328461907,lightgbm,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,martins-sesks,Mārtiņš Sesks,False,7.0,0.0,11,0.01859137443603844,0.4834666903114009,lightgbm,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,oliver-solberg,Oliver Solberg,True,2.0,26.0,11,0.3057925618149336,11.636395998066886,lightgbm,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,sami-pajari,Sami Pajari,True,1.0,27.0,11,0.4864567182870383,16.091114179455218,lightgbm,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,sebastien-ogier,Sébastien Ogier,False,,0.0,11,0.4748939295156323,19.0017709438562,lightgbm,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,takamoto-katsuta,Takamoto Katsuta,False,6.0,8.0,11,0.2141349339401843,16.41333263211857,lightgbm,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,thierry-neuville,Thierry Neuville,False,5.0,14.0,11,0.46197789670333794,15.668254477861115,lightgbm,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,adrien-fourmaux,Adrien Fourmaux,True,3.0,20.0,10,0.19779008285527241,13.172875268135922,lightgbm,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,elfyn-evans,Elfyn Evans,False,4.0,15.0,10,0.3156382739594911,17.603359915121192,lightgbm,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,hayden-paddon,Hayden Paddon,True,2.0,17.0,10,0.21635003603128694,5.722940880481784,lightgbm,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,jon-armstrong,Jon Armstrong,False,,0.0,10,0.01846541318876328,0.11743236375219057,lightgbm,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,josh-mcerlean,Josh McErlean,False,,0.0,10,0.016879895587934707,0.23672717050938505,lightgbm,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,oliver-solberg,Oliver Solberg,False,5.0,19.0,10,0.3925668586397094,16.454983266840852,lightgbm,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,sami-pajari,Sami Pajari,True,1.0,25.0,10,0.3291502161974892,16.460254868712855,lightgbm,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,sebastien-ogier,Sébastien Ogier,False,6.0,9.0,10,0.6976046267167001,21.768462298849432,lightgbm,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,takamoto-katsuta,Takamoto Katsuta,False,,0.0,10,0.21273927399221484,12.798388863248046,lightgbm,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,thierry-neuville,Thierry Neuville,False,7.0,4.0,10,0.6028153228311501,19.043021343264908,lightgbm,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,adrien-fourmaux,Adrien Fourmaux,True,3.0,18.0,10,0.278399268229842,13.879167898616267,lightgbm,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,elfyn-evans,Elfyn Evans,False,5.0,14.0,10,0.283256267928281,15.723762357344798,lightgbm,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,esapekka-lappi,Esapekka Lappi,False,6.0,8.0,10,0.42855463524841725,8.417678735004671,lightgbm,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,jon-armstrong,Jon Armstrong,False,7.0,0.0,10,0.015001463795587673,0.547746671105916,lightgbm,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,josh-mcerlean,Josh McErlean,False,,0.0,10,0.01394610835243824,0.384544906581537,lightgbm,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,oliver-solberg,Oliver Solberg,True,1.0,34.0,10,0.3525746391931839,17.455883467572782,lightgbm,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,sami-pajari,Sami Pajari,False,4.0,17.0,10,0.3311237723814098,17.489450083489164,lightgbm,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,sebastien-ogier,Sébastien Ogier,True,2.0,23.0,10,0.7298706005290672,20.98649515178119,lightgbm,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,takamoto-katsuta,Takamoto Katsuta,False,8.0,3.0,10,0.11354772357296829,10.24672451915993,lightgbm,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,thierry-neuville,Thierry Neuville,False,,0.0,10,0.453725520768802,18.57288002662876,lightgbm,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,adrien-fourmaux,Adrien Fourmaux,False,4.0,16.0,11,0.26613410797392834,14.973071124139741,lightgbm,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,dani-sordo,Dani Sordo,False,,0.0,11,0.348736282810544,14.772487888519263,lightgbm,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,elfyn-evans,Elfyn Evans,False,5.0,13.0,11,0.37313737669570834,17.823459837913553,lightgbm,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,jon-armstrong,Jon Armstrong,False,7.0,6.0,11,0.014082057042702139,0.4324064916203404,lightgbm,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,josh-mcerlean,Josh McErlean,False,,0.0,11,0.013931007135679206,0.11721035295515561,lightgbm,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,martins-sesks,Mārtiņš Sesks,False,9.0,0.0,11,0.015074710164182745,0.4313231808629203,lightgbm,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,oliver-solberg,Oliver Solberg,True,1.0,29.0,11,0.3405839275006428,17.877288300124054,lightgbm,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,sami-pajari,Sami Pajari,True,3.0,24.0,11,0.49756870435721423,19.486360819675653,lightgbm,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,sebastien-ogier,Sébastien Ogier,True,2.0,18.0,11,0.6732817914517069,20.86780298326973,lightgbm,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,takamoto-katsuta,Takamoto Katsuta,False,6.0,12.0,11,0.1260161860854816,8.62464433730471,lightgbm,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,thierry-neuville,Thierry Neuville,False,8.0,5.0,11,0.33145384878219614,12.574980496341464,lightgbm,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,adrien-fourmaux,Adrien Fourmaux,False,4.0,17.0,11,0.2952027580803379,10.756923503064625,mlp,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,elfyn-evans,Elfyn Evans,True,2.0,26.0,11,0.3325126744687428,21.245841708345832,mlp,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,gregoire-munster,Grégoire Munster,False,,0.0,11,0.17077519701439775,3.8208216951018126,mlp,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,hayden-paddon,Hayden Paddon,False,7.0,0.0,11,0.30159030121734703,11.460406933928619,mlp,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,jon-armstrong,Jon Armstrong,False,,0.0,11,0.2440188052100552,2.020993160029095,mlp,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,josh-mcerlean,Josh McErlean,False,,0.0,11,0.1358786959599912,2.3646704355995274,mlp,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,oliver-solberg,Oliver Solberg,True,1.0,30.0,11,0.2614153066391301,9.451143214188601,mlp,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,sami-pajari,Sami Pajari,False,,0.0,11,0.28450097788569767,10.438308975741538,mlp,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,sebastien-ogier,Sébastien Ogier,True,3.0,18.0,11,0.34705825647937494,24.7209594717555,mlp,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,takamoto-katsuta,Takamoto Katsuta,False,6.0,6.0,11,0.3382998867655418,12.569588937920006,mlp,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,thierry-neuville,Thierry Neuville,False,5.0,10.0,11,0.2887471402793883,18.294907345642375,mlp,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,adrien-fourmaux,Adrien Fourmaux,False,5.0,11.0,11,0.2922135632630359,10.697198760702772,mlp,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,elfyn-evans,Elfyn Evans,True,1.0,34.0,11,0.3148100773938456,20.687389817138584,mlp,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,esapekka-lappi,Esapekka Lappi,False,6.0,9.0,11,0.2869260461030892,13.077328963211613,mlp,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,jon-armstrong,Jon Armstrong,False,8.0,4.0,11,0.16965877055226694,1.8811685208511741,mlp,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,josh-mcerlean,Josh McErlean,False,,0.0,11,0.1549160569667275,1.6690577242164986,mlp,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,lorenzo-bertelli,Lorenzo Bertelli,False,9.0,0.0,11,0.26618352015245467,5.498820439013042,mlp,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,martins-sesks,Mārtiņš Sesks,False,10.0,0.0,11,0.22366295777537276,2.610737515384963,mlp,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,oliver-solberg,Oliver Solberg,False,4.0,17.0,11,0.32940726268387327,12.223749093618279,mlp,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,sami-pajari,Sami Pajari,True,3.0,17.0,11,0.32463624073891384,9.274962408466894,mlp,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,takamoto-katsuta,Takamoto Katsuta,True,2.0,24.0,11,0.3412498733049176,10.888535920685122,mlp,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,thierry-neuville,Thierry Neuville,False,7.0,11.0,11,0.29633563106550403,17.298529697019205,mlp,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,adrien-fourmaux,Adrien Fourmaux,True,2.0,19.0,10,0.3181013887706553,11.008385262685065,mlp,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,elfyn-evans,Elfyn Evans,False,8.0,6.0,10,0.3666273314042832,20.442493306603044,mlp,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,esapekka-lappi,Esapekka Lappi,False,4.0,12.0,10,0.2869000292802538,9.895841750603225,mlp,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,jon-armstrong,Jon Armstrong,False,9.0,0.0,10,0.15575173603724865,1.9085296797634443,mlp,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,josh-mcerlean,Josh McErlean,False,,0.0,10,0.11966376315277023,0.8724025761626398,mlp,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,oliver-solberg,Oliver Solberg,False,5.0,11.0,10,0.3608510560810291,13.801099112080427,mlp,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,sami-pajari,Sami Pajari,True,3.0,15.0,10,0.30679934501696204,10.380370308520305,mlp,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,sebastien-ogier,Sébastien Ogier,False,6.0,8.0,10,0.39665603889172457,22.241229823162104,mlp,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,takamoto-katsuta,Takamoto Katsuta,True,1.0,25.0,10,0.36765834525837743,11.607284375987714,mlp,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,thierry-neuville,Thierry Neuville,False,7.0,4.0,10,0.32099096610669414,15.214845712113753,mlp,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,adrien-fourmaux,Adrien Fourmaux,False,4.0,2.0,9,0.37626360666017,11.218202008007466,mlp,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,elfyn-evans,Elfyn Evans,False,6.0,8.0,9,0.42724464706541937,21.86063426494976,mlp,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,hayden-paddon,Hayden Paddon,True,3.0,15.0,9,0.26210960635911523,2.9063146579645527,mlp,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,jon-armstrong,Jon Armstrong,False,5.0,6.0,9,0.20473348997333427,2.1647786534134417,mlp,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,josh-mcerlean,Josh McErlean,False,,0.0,9,0.16269561415763936,0.9316835613558813,mlp,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,oliver-solberg,Oliver Solberg,False,7.0,10.0,9,0.4003646564579565,15.215421987853835,mlp,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,sami-pajari,Sami Pajari,True,2.0,20.0,9,0.40677114307578666,9.923182140467784,mlp,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,takamoto-katsuta,Takamoto Katsuta,True,1.0,26.0,9,0.41458097249849934,14.741650000971196,mlp,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,thierry-neuville,Thierry Neuville,False,,0.0,9,0.3452362637520771,13.591023456923837,mlp,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,adrien-fourmaux,Adrien Fourmaux,False,5.0,10.0,10,0.3227355879588155,10.421292280848139,mlp,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,dani-sordo,Dani Sordo,False,7.0,6.0,10,0.2753064275377929,13.98176021249633,mlp,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,elfyn-evans,Elfyn Evans,True,2.0,27.0,10,0.3594359611023637,21.745561693459326,mlp,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,jon-armstrong,Jon Armstrong,False,8.0,0.0,10,0.16084265723623298,2.1705580917262726,mlp,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,josh-mcerlean,Josh McErlean,False,,0.0,10,0.11653969827790922,1.5032208037705612,mlp,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,oliver-solberg,Oliver Solberg,False,,0.0,10,0.3898720292377101,16.636918612519317,mlp,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,sami-pajari,Sami Pajari,True,3.0,20.0,10,0.34469667561089934,10.499102651982986,mlp,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,sebastien-ogier,Sébastien Ogier,True,1.0,32.0,10,0.38653799964826535,22.482221948484753,mlp,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,takamoto-katsuta,Takamoto Katsuta,False,4.0,18.0,10,0.37669264718920814,14.961175923143065,mlp,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,thierry-neuville,Thierry Neuville,False,6.0,10.0,10,0.26734031620079807,13.392995691319022,mlp,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,adrien-fourmaux,Adrien Fourmaux,False,4.0,20.0,11,0.3040297462180018,10.90929757276249,mlp,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,dani-sordo,Dani Sordo,False,8.0,4.0,11,0.3193664007377405,11.746871218400198,mlp,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,elfyn-evans,Elfyn Evans,True,3.0,22.0,11,0.32329097923300504,20.223235312277254,mlp,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,jon-armstrong,Jon Armstrong,False,,0.0,11,0.13134864199661636,1.5675044227708854,mlp,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,josh-mcerlean,Josh McErlean,False,,0.0,11,0.09945250514333913,0.5197722495161893,mlp,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,martins-sesks,Mārtiņš Sesks,False,9.0,2.0,11,0.12539643235316342,1.0678610755617581,mlp,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,oliver-solberg,Oliver Solberg,True,2.0,24.0,11,0.37665228696982556,16.033250756134425,mlp,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,sami-pajari,Sami Pajari,False,7.0,6.0,11,0.3507767387477635,11.037970604168846,mlp,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,sebastien-ogier,Sébastien Ogier,False,6.0,9.0,11,0.3487240293411136,21.522171300927187,mlp,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,takamoto-katsuta,Takamoto Katsuta,False,5.0,12.0,11,0.38816865473120377,15.930496503602177,mlp,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,thierry-neuville,Thierry Neuville,True,1.0,30.0,11,0.23279358452822885,14.160956943197242,mlp,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,adrien-fourmaux,Adrien Fourmaux,False,5.0,10.0,10,0.33446900662395684,11.75979940063323,mlp,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,elfyn-evans,Elfyn Evans,True,1.0,28.0,10,0.35658963190311677,20.9347341994306,mlp,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,hayden-paddon,Hayden Paddon,False,7.0,6.0,10,0.2602596745114549,8.992598698618309,mlp,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,jon-armstrong,Jon Armstrong,False,8.0,4.0,10,0.14032009997661607,1.5014425270873792,mlp,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,josh-mcerlean,Josh McErlean,False,,0.0,10,0.10501814811209509,1.273946343689173,mlp,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,oliver-solberg,Oliver Solberg,False,9.0,10.0,10,0.35920379409076164,14.28364668369884,mlp,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,sami-pajari,Sami Pajari,True,3.0,18.0,10,0.344529367350444,11.122512551942755,mlp,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,sebastien-ogier,Sébastien Ogier,True,2.0,23.0,10,0.40384654756663596,22.18612749809653,mlp,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,takamoto-katsuta,Takamoto Katsuta,False,4.0,20.0,10,0.4177433665662141,16.818636432804993,mlp,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,thierry-neuville,Thierry Neuville,False,6.0,8.0,10,0.27802036329869934,14.76522002911429,mlp,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,adrien-fourmaux,Adrien Fourmaux,False,6.0,6.0,12,0.29372992862128583,10.801168588140655,mlp,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,dani-sordo,Dani Sordo,False,,0.0,12,0.2797862632706264,11.216662363013146,mlp,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,elfyn-evans,Elfyn Evans,False,5.0,11.0,12,0.31653916764353535,20.34318536323767,mlp,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,jon-armstrong,Jon Armstrong,False,9.0,0.0,12,0.1233250817520874,2.0114001613266757,mlp,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,josh-mcerlean,Josh McErlean,False,,0.0,12,0.09691047713535988,0.675522432610447,mlp,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,jourdan-serderidis,Jourdan Serderidis,False,10.0,0.0,12,0.12934518715552762,0.7837368280610496,mlp,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,martins-sesks,Mārtiņš Sesks,False,7.0,4.0,12,0.13307962202931703,1.3352261948640995,mlp,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,oliver-solberg,Oliver Solberg,False,8.0,1.0,12,0.33580014135756897,11.934624948516825,mlp,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,sami-pajari,Sami Pajari,False,4.0,20.0,12,0.32285366012731515,11.714060088593545,mlp,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,sebastien-ogier,Sébastien Ogier,True,1.0,35.0,12,0.31941148284896065,20.316120987758662,mlp,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,takamoto-katsuta,Takamoto Katsuta,True,3.0,20.0,12,0.37289938508644327,17.38960158734567,mlp,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,thierry-neuville,Thierry Neuville,True,2.0,22.0,12,0.27631960297196767,14.420729903553356,mlp,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,adrien-fourmaux,Adrien Fourmaux,True,3.0,16.0,11,0.3088929091226966,10.425823719879695,mlp,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,elfyn-evans,Elfyn Evans,False,6.0,15.0,11,0.3517112753332822,19.482890585610008,mlp,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,esapekka-lappi,Esapekka Lappi,False,8.0,4.0,11,0.23795554964098256,9.324887907994793,mlp,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,jon-armstrong,Jon Armstrong,False,9.0,2.0,11,0.1303953592059304,1.4197977161842508,mlp,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,josh-mcerlean,Josh McErlean,False,,0.0,11,0.10316061770327949,0.8795198986718689,mlp,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,martins-sesks,Mārtiņš Sesks,False,7.0,6.0,11,0.15132782105830955,1.9437914668018075,mlp,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,oliver-solberg,Oliver Solberg,True,2.0,27.0,11,0.3135620019994044,10.91409451425918,mlp,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,sami-pajari,Sami Pajari,True,1.0,28.0,11,0.33109313027872506,12.40634398035306,mlp,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,sebastien-ogier,Sébastien Ogier,False,5.0,14.0,11,0.36151507044096015,21.435096645161888,mlp,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,takamoto-katsuta,Takamoto Katsuta,False,10.0,1.0,11,0.3989999833327749,16.954249228891342,mlp,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,thierry-neuville,Thierry Neuville,False,4.0,16.0,11,0.3113862818836513,15.730906304718571,mlp,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,adrien-fourmaux,Adrien Fourmaux,False,4.0,18.0,11,0.2988766156002057,10.07086741126228,mlp,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,elfyn-evans,Elfyn Evans,True,3.0,24.0,11,0.35943709185288186,19.448296702066997,mlp,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,esapekka-lappi,Esapekka Lappi,False,,0.0,11,0.24354239068720368,8.378987773515224,mlp,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,jon-armstrong,Jon Armstrong,False,8.0,0.0,11,0.12513587468176343,1.6992327931931364,mlp,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,josh-mcerlean,Josh McErlean,False,,0.0,11,0.09848431515324409,0.757189432304581,mlp,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,martins-sesks,Mārtiņš Sesks,False,7.0,0.0,11,0.1485967061761767,2.2265946994425687,mlp,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,oliver-solberg,Oliver Solberg,True,2.0,26.0,11,0.291522452581288,11.963780482219422,mlp,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,sami-pajari,Sami Pajari,True,1.0,27.0,11,0.36134895734821626,13.88545893200739,mlp,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,sebastien-ogier,Sébastien Ogier,False,,0.0,11,0.36430231728930507,21.68245947962432,mlp,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,takamoto-katsuta,Takamoto Katsuta,False,6.0,8.0,11,0.39511800015206455,15.6642432738749,mlp,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,thierry-neuville,Thierry Neuville,False,5.0,14.0,11,0.3136352784776503,16.457981481597493,mlp,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,adrien-fourmaux,Adrien Fourmaux,True,3.0,20.0,10,0.3022966195062606,12.415546238733368,mlp,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,elfyn-evans,Elfyn Evans,False,4.0,15.0,10,0.36185753663783454,20.249228131938136,mlp,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,hayden-paddon,Hayden Paddon,True,2.0,17.0,10,0.25979538525691354,7.830467107192533,mlp,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,jon-armstrong,Jon Armstrong,False,,0.0,10,0.12797746511997318,0.9511187365914422,mlp,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,josh-mcerlean,Josh McErlean,False,,0.0,10,0.09665463428652567,0.7971744676303865,mlp,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,oliver-solberg,Oliver Solberg,False,5.0,19.0,10,0.35750593914871404,13.15616683385479,mlp,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,sami-pajari,Sami Pajari,True,1.0,25.0,10,0.3853117136539336,15.2271961254982,mlp,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,sebastien-ogier,Sébastien Ogier,False,6.0,9.0,10,0.40630102731594897,22.101403027347676,mlp,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,takamoto-katsuta,Takamoto Katsuta,False,,0.0,10,0.3759314161976195,14.271605419919648,mlp,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,thierry-neuville,Thierry Neuville,False,7.0,4.0,10,0.3263682628762746,17.279179769919207,mlp,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,adrien-fourmaux,Adrien Fourmaux,True,3.0,18.0,10,0.3225150465840265,12.721696871094279,mlp,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,elfyn-evans,Elfyn Evans,False,5.0,14.0,10,0.37989424540798367,20.268911058721883,mlp,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,esapekka-lappi,Esapekka Lappi,False,6.0,8.0,10,0.23655101972006626,8.424432882388755,mlp,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,jon-armstrong,Jon Armstrong,False,7.0,0.0,10,0.12673103604885302,1.14376813173178,mlp,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,josh-mcerlean,Josh McErlean,False,,0.0,10,0.10162811581043085,0.7874798494902593,mlp,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,oliver-solberg,Oliver Solberg,True,1.0,34.0,10,0.3826766341507669,14.99161734307139,mlp,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,sami-pajari,Sami Pajari,False,4.0,17.0,10,0.4117075144860252,16.032101976432564,mlp,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,sebastien-ogier,Sébastien Ogier,True,2.0,23.0,10,0.3782808788349728,20.19171318531698,mlp,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,takamoto-katsuta,Takamoto Katsuta,False,8.0,3.0,10,0.315701138215487,12.542132584046339,mlp,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,thierry-neuville,Thierry Neuville,False,,0.0,10,0.34431437074139315,16.78495549417282,mlp,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,adrien-fourmaux,Adrien Fourmaux,False,4.0,16.0,11,0.3312176145426318,11.657071396820026,mlp,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,dani-sordo,Dani Sordo,False,,0.0,11,0.2407761074698094,11.059534714115108,mlp,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,elfyn-evans,Elfyn Evans,False,5.0,13.0,11,0.377530151689189,20.242568066710785,mlp,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,jon-armstrong,Jon Armstrong,False,7.0,6.0,11,0.11404067498748843,0.921676034960803,mlp,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,josh-mcerlean,Josh McErlean,False,,0.0,11,0.09141241295829569,0.744976111509552,mlp,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,martins-sesks,Mārtiņš Sesks,False,9.0,0.0,11,0.13811784679821162,1.667641432319348,mlp,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,oliver-solberg,Oliver Solberg,True,1.0,29.0,11,0.37913174519233733,16.039542936500737,mlp,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,sami-pajari,Sami Pajari,True,3.0,24.0,11,0.423569468095923,17.241074129925863,mlp,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,sebastien-ogier,Sébastien Ogier,True,2.0,18.0,11,0.36529178507868976,20.27260781880424,mlp,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,takamoto-katsuta,Takamoto Katsuta,False,6.0,12.0,11,0.28023645454831514,12.002224248285064,mlp,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,thierry-neuville,Thierry Neuville,False,8.0,5.0,11,0.25867573863910565,13.732849294901534,mlp,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,adrien-fourmaux,Adrien Fourmaux,False,4.0,17.0,11,0.33655714958240723,7.333333333333333,recent_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,elfyn-evans,Elfyn Evans,True,2.0,26.0,11,0.6698749684525964,21.333333333333332,recent_form,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,gregoire-munster,Grégoire Munster,False,,0.0,11,1.0145776666989836e-12,3.5,recent_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,hayden-paddon,Hayden Paddon,False,7.0,0.0,11,0.3156177177516615,11.0625,recent_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,jon-armstrong,Jon Armstrong,False,,0.0,11,1.0145776666989836e-12,1.5625,recent_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,josh-mcerlean,Josh McErlean,False,,0.0,11,1.0145776666989836e-12,0.0,recent_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,oliver-solberg,Oliver Solberg,True,1.0,30.0,11,0.16868643534465042,9.666666666666666,recent_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,sami-pajari,Sami Pajari,False,,0.0,11,0.16868643534465042,11.5,recent_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,sebastien-ogier,Sébastien Ogier,True,3.0,18.0,11,0.8353337085938988,25.333333333333332,recent_form,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,takamoto-katsuta,Takamoto Katsuta,False,6.0,6.0,11,0.16868643534465042,9.833333333333334,recent_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,thierry-neuville,Thierry Neuville,False,5.0,10.0,11,0.33655714958240723,13.333333333333334,recent_form,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,adrien-fourmaux,Adrien Fourmaux,False,5.0,11.0,11,0.5039222805815157,10.166666666666666,recent_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,elfyn-evans,Elfyn Evans,True,1.0,34.0,11,0.9103792617660005,23.166666666666668,recent_form,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,esapekka-lappi,Esapekka Lappi,False,6.0,9.0,11,0.2889269482396291,8.0,recent_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,jon-armstrong,Jon Armstrong,False,8.0,4.0,11,2.031626339403862e-12,0.0,recent_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,josh-mcerlean,Josh McErlean,False,,0.0,11,2.031626339403862e-12,0.0,recent_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,lorenzo-bertelli,Lorenzo Bertelli,False,9.0,0.0,11,2.031626339403862e-12,1.0,recent_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,martins-sesks,Mārtiņš Sesks,False,10.0,0.0,11,2.031626339403862e-12,1.3333333333333333,recent_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,oliver-solberg,Oliver Solberg,False,4.0,17.0,11,0.5039222805815157,14.5,recent_form,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,sami-pajari,Sami Pajari,True,3.0,17.0,11,0.2889269482396291,9.833333333333334,recent_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,takamoto-katsuta,Takamoto Katsuta,True,2.0,24.0,11,2.031626339403862e-12,6.833333333333333,recent_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,thierry-neuville,Thierry Neuville,False,7.0,11.0,11,0.5039222805815157,13.166666666666666,recent_form,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,adrien-fourmaux,Adrien Fourmaux,True,2.0,19.0,10,0.3063150725844395,12.0,recent_form,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,elfyn-evans,Elfyn Evans,False,8.0,6.0,10,0.8153539330863137,25.166666666666668,recent_form,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,esapekka-lappi,Esapekka Lappi,False,4.0,12.0,10,0.15011563869074485,7.0,recent_form,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,jon-armstrong,Jon Armstrong,False,9.0,0.0,10,8.831533178202473e-13,2.0,recent_form,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,josh-mcerlean,Josh McErlean,False,,0.0,10,8.831533178202473e-13,0.0,recent_form,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,oliver-solberg,Oliver Solberg,False,5.0,11.0,10,0.3063150725844395,17.333333333333332,recent_form,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,sami-pajari,Sami Pajari,True,3.0,15.0,10,0.3063150725844395,11.333333333333334,recent_form,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,sebastien-ogier,Sébastien Ogier,False,6.0,8.0,10,0.8153539330863137,24.666666666666668,recent_form,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,takamoto-katsuta,Takamoto Katsuta,True,1.0,25.0,10,0.15011563869074485,10.666666666666666,recent_form,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,thierry-neuville,Thierry Neuville,False,7.0,4.0,10,0.15011563869074485,10.833333333333334,recent_form,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,adrien-fourmaux,Adrien Fourmaux,False,4.0,2.0,9,0.4530936594611156,12.666666666666666,recent_form,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,elfyn-evans,Elfyn Evans,False,6.0,8.0,9,0.7681893994187832,22.166666666666668,recent_form,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,hayden-paddon,Hayden Paddon,True,3.0,15.0,9,1.656933284095298e-12,0.0,recent_form,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,jon-armstrong,Jon Armstrong,False,5.0,6.0,9,1.656933284095298e-12,1.3333333333333333,recent_form,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,josh-mcerlean,Josh McErlean,False,,0.0,9,1.656933284095298e-12,0.0,recent_form,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,oliver-solberg,Oliver Solberg,False,7.0,10.0,9,0.4530936594611156,19.166666666666668,recent_form,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,sami-pajari,Sami Pajari,True,2.0,20.0,9,0.6236262287857576,11.5,recent_form,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,takamoto-katsuta,Takamoto Katsuta,True,1.0,26.0,9,0.4530936594611156,13.833333333333334,recent_form,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,thierry-neuville,Thierry Neuville,False,,0.0,9,0.248903393407119,8.833333333333334,recent_form,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,adrien-fourmaux,Adrien Fourmaux,False,5.0,10.0,10,0.25440085627695186,11.333333333333334,recent_form,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,dani-sordo,Dani Sordo,False,7.0,6.0,10,0.4056133332561823,11.833333333333334,recent_form,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,elfyn-evans,Elfyn Evans,True,2.0,27.0,10,0.4056133332561823,19.333333333333332,recent_form,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,jon-armstrong,Jon Armstrong,False,8.0,0.0,10,6.824065140598631e-13,2.5,recent_form,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,josh-mcerlean,Josh McErlean,False,,0.0,10,6.824065140598631e-13,0.0,recent_form,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,oliver-solberg,Oliver Solberg,False,,0.0,10,0.25440085627695186,18.833333333333332,recent_form,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,sami-pajari,Sami Pajari,True,3.0,20.0,10,0.5771335881064192,13.333333333333334,recent_form,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,sebastien-ogier,Sébastien Ogier,True,1.0,32.0,10,0.5771335881064192,21.666666666666668,recent_form,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,takamoto-katsuta,Takamoto Katsuta,False,4.0,18.0,10,0.4056133332561823,15.5,recent_form,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,thierry-neuville,Thierry Neuville,False,6.0,10.0,10,0.12009111146328746,8.833333333333334,recent_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,adrien-fourmaux,Adrien Fourmaux,False,4.0,20.0,11,0.2544008562768844,13.0,recent_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,dani-sordo,Dani Sordo,False,8.0,4.0,11,0.40561333325609655,11.166666666666666,recent_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,elfyn-evans,Elfyn Evans,True,3.0,22.0,11,0.40561333325609655,19.666666666666668,recent_form,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,jon-armstrong,Jon Armstrong,False,,0.0,11,6.824065140596207e-13,2.0,recent_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,josh-mcerlean,Josh McErlean,False,,0.0,11,6.824065140596207e-13,0.0,recent_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,martins-sesks,Mārtiņš Sesks,False,9.0,2.0,11,6.824065140596207e-13,1.3333333333333333,recent_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,oliver-solberg,Oliver Solberg,True,2.0,24.0,11,0.2544008562768844,16.833333333333332,recent_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,sami-pajari,Sami Pajari,False,7.0,6.0,11,0.5771335881063325,14.166666666666666,recent_form,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,sebastien-ogier,Sébastien Ogier,False,6.0,9.0,11,0.5771335881063325,21.166666666666668,recent_form,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,takamoto-katsuta,Takamoto Katsuta,False,5.0,12.0,11,0.40561333325609655,18.333333333333332,recent_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,thierry-neuville,Thierry Neuville,True,1.0,30.0,11,0.12009111146324988,10.5,recent_form,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,adrien-fourmaux,Adrien Fourmaux,False,5.0,10.0,10,0.11767415497355631,13.166666666666666,recent_form,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,elfyn-evans,Elfyn Evans,True,1.0,28.0,10,0.571492488652405,20.5,recent_form,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,hayden-paddon,Hayden Paddon,False,7.0,6.0,10,0.4000626416820746,7.5,recent_form,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,jon-armstrong,Jon Armstrong,False,8.0,4.0,10,6.66840689507791e-13,1.6666666666666667,recent_form,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,josh-mcerlean,Josh McErlean,False,,0.0,10,6.66840689507791e-13,0.0,recent_form,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,oliver-solberg,Oliver Solberg,False,9.0,10.0,10,0.2500489407302018,15.333333333333334,recent_form,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,sami-pajari,Sami Pajari,True,3.0,18.0,10,0.571492488652405,13.0,recent_form,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,sebastien-ogier,Sébastien Ogier,True,2.0,23.0,10,0.571492488652405,21.0,recent_form,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,takamoto-katsuta,Takamoto Katsuta,False,4.0,20.0,10,0.4000626416820746,18.5,recent_form,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,thierry-neuville,Thierry Neuville,False,6.0,8.0,10,0.11767415497355631,10.833333333333334,recent_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,adrien-fourmaux,Adrien Fourmaux,False,6.0,6.0,12,0.12403660071507083,12.0,recent_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,dani-sordo,Dani Sordo,False,,0.0,12,0.26144784824652423,9.0,recent_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,elfyn-evans,Elfyn Evans,False,5.0,11.0,12,0.5860930738753739,20.833333333333332,recent_form,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,jon-armstrong,Jon Armstrong,False,9.0,0.0,12,7.080010467124603e-13,2.3333333333333335,recent_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,josh-mcerlean,Josh McErlean,False,,0.0,12,7.080010467124603e-13,0.0,recent_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,jourdan-serderidis,Jourdan Serderidis,False,10.0,0.0,12,7.080010467124603e-13,0.6666666666666666,recent_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,martins-sesks,Mārtiņš Sesks,False,7.0,4.0,12,7.080010467124603e-13,1.6666666666666667,recent_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,oliver-solberg,Oliver Solberg,False,8.0,1.0,12,0.12403660071507083,12.0,recent_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,sami-pajari,Sami Pajari,False,4.0,20.0,12,0.7797359367324826,16.0,recent_form,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,sebastien-ogier,Sébastien Ogier,True,1.0,35.0,12,0.5860930738753739,19.0,recent_form,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,takamoto-katsuta,Takamoto Katsuta,True,3.0,20.0,12,0.414520265122256,20.833333333333332,recent_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,thierry-neuville,Thierry Neuville,True,2.0,22.0,12,0.12403660071507083,10.5,recent_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,adrien-fourmaux,Adrien Fourmaux,True,3.0,16.0,11,0.16666666666666666,11.166666666666666,recent_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,elfyn-evans,Elfyn Evans,False,6.0,15.0,11,0.5,17.0,recent_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,esapekka-lappi,Esapekka Lappi,False,8.0,4.0,11,0.0,5.833333333333333,recent_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,jon-armstrong,Jon Armstrong,False,9.0,2.0,11,0.0,1.6666666666666667,recent_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,josh-mcerlean,Josh McErlean,False,,0.0,11,0.0,0.0,recent_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,martins-sesks,Mārtiņš Sesks,False,7.0,6.0,11,0.0,2.3333333333333335,recent_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,oliver-solberg,Oliver Solberg,True,2.0,27.0,11,0.16666666666666666,9.333333333333334,recent_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,sami-pajari,Sami Pajari,True,1.0,28.0,11,0.6666666666666666,16.5,recent_form,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,sebastien-ogier,Sébastien Ogier,False,5.0,14.0,11,0.6666666666666666,20.833333333333332,recent_form,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,takamoto-katsuta,Takamoto Katsuta,False,10.0,1.0,11,0.5,20.166666666666668,recent_form,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,thierry-neuville,Thierry Neuville,False,4.0,16.0,11,0.3333333333333333,12.333333333333334,recent_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,adrien-fourmaux,Adrien Fourmaux,False,4.0,18.0,11,0.18224712061899817,10.666666666666666,recent_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,elfyn-evans,Elfyn Evans,True,3.0,24.0,11,0.5270339347721152,18.5,recent_form,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,esapekka-lappi,Esapekka Lappi,False,,0.0,11,1.1143165937668658e-12,5.833333333333333,recent_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,jon-armstrong,Jon Armstrong,False,8.0,0.0,11,1.1143165937668658e-12,2.0,recent_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,josh-mcerlean,Josh McErlean,False,,0.0,11,1.1143165937668658e-12,0.0,recent_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,martins-sesks,Mārtiņš Sesks,False,7.0,0.0,11,1.1143165937668658e-12,2.6666666666666665,recent_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,oliver-solberg,Oliver Solberg,True,2.0,26.0,11,0.35780453278166807,12.0,recent_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,sami-pajari,Sami Pajari,True,1.0,27.0,11,0.6902714114873504,18.666666666666668,recent_form,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,sebastien-ogier,Sébastien Ogier,False,,0.0,11,0.5270339347721152,20.166666666666668,recent_form,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,takamoto-katsuta,Takamoto Katsuta,False,6.0,8.0,11,0.35780453278166807,16.166666666666668,recent_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,thierry-neuville,Thierry Neuville,False,5.0,14.0,11,0.35780453278166807,14.333333333333334,recent_form,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,adrien-fourmaux,Adrien Fourmaux,True,3.0,20.0,10,0.14038080906302042,13.333333333333334,recent_form,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,elfyn-evans,Elfyn Evans,False,4.0,15.0,10,0.6202134709882156,21.166666666666668,recent_form,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,hayden-paddon,Hayden Paddon,True,2.0,17.0,10,0.2899061358112709,7.0,recent_form,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,jon-armstrong,Jon Armstrong,False,,0.0,10,8.165290546272701e-13,1.0,recent_form,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,josh-mcerlean,Josh McErlean,False,,0.0,10,8.165290546272701e-13,0.0,recent_form,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,oliver-solberg,Oliver Solberg,False,5.0,19.0,10,0.4494995841366984,14.666666666666666,recent_form,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,sami-pajari,Sami Pajari,True,1.0,25.0,10,0.6202134709882156,19.833333333333332,recent_form,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,sebastien-ogier,Sébastien Ogier,False,6.0,9.0,10,0.4494995841366984,18.833333333333332,recent_form,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,takamoto-katsuta,Takamoto Katsuta,False,,0.0,10,0.14038080906302042,13.166666666666666,recent_form,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,thierry-neuville,Thierry Neuville,False,7.0,4.0,10,0.2899061358112709,16.666666666666668,recent_form,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,adrien-fourmaux,Adrien Fourmaux,True,3.0,18.0,10,0.3578045327818191,15.0,recent_form,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,elfyn-evans,Elfyn Evans,False,5.0,14.0,10,0.5270339347722791,19.166666666666668,recent_form,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,esapekka-lappi,Esapekka Lappi,False,6.0,8.0,10,1.1143165937676021e-12,5.833333333333333,recent_form,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,jon-armstrong,Jon Armstrong,False,7.0,0.0,10,1.1143165937676021e-12,1.0,recent_form,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,josh-mcerlean,Josh McErlean,False,,0.0,10,1.1143165937676021e-12,0.0,recent_form,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,oliver-solberg,Oliver Solberg,True,1.0,34.0,10,0.5270339347722791,17.833333333333332,recent_form,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,sami-pajari,Sami Pajari,False,4.0,17.0,10,0.6902714114874909,20.666666666666668,recent_form,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,sebastien-ogier,Sébastien Ogier,True,2.0,23.0,10,0.3578045327818191,15.0,recent_form,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,takamoto-katsuta,Takamoto Katsuta,False,8.0,3.0,10,0.18224712061909612,10.166666666666666,recent_form,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,thierry-neuville,Thierry Neuville,False,,0.0,10,0.3578045327818191,15.666666666666666,recent_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,adrien-fourmaux,Adrien Fourmaux,False,4.0,16.0,11,0.4752289990455596,14.666666666666666,recent_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,dani-sordo,Dani Sordo,False,,0.0,11,0.31167237489963207,9.0,recent_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,elfyn-evans,Elfyn Evans,False,5.0,13.0,11,0.31167237489963207,17.833333333333332,recent_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,jon-armstrong,Jon Armstrong,False,7.0,6.0,11,9.055931028606183e-13,1.0,recent_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,josh-mcerlean,Josh McErlean,False,,0.0,11,9.055931028606183e-13,0.0,recent_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,martins-sesks,Mārtiņš Sesks,False,9.0,0.0,11,9.055931028606183e-13,2.0,recent_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,oliver-solberg,Oliver Solberg,True,1.0,29.0,11,0.4752289990455596,19.5,recent_form,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,sami-pajari,Sami Pajari,True,3.0,24.0,11,0.6442782772749481,22.5,recent_form,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,sebastien-ogier,Sébastien Ogier,True,2.0,18.0,11,0.4752289990455596,17.333333333333332,recent_form,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,takamoto-katsuta,Takamoto Katsuta,False,6.0,12.0,11,0.15334498789323714,8.666666666666666,recent_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,thierry-neuville,Thierry Neuville,False,8.0,5.0,11,0.15334498789323714,10.666666666666666,recent_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,adrien-fourmaux,Adrien Fourmaux,False,4.0,17.0,11,0.34071628150598865,9.719853306407805,wrc_surface_form,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,elfyn-evans,Elfyn Evans,True,2.0,26.0,11,0.580229231127756,19.179216712768497,wrc_surface_form,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,gregoire-munster,Grégoire Munster,False,,0.0,11,0.06428647700079211,4.827051672246139,wrc_surface_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,hayden-paddon,Hayden Paddon,False,7.0,0.0,11,0.2875412900197955,11.246202530456522,wrc_surface_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,jon-armstrong,Jon Armstrong,False,,0.0,11,0.07222224864559214,4.124507997715449,wrc_surface_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,josh-mcerlean,Josh McErlean,False,,0.0,11,0.0663423119315122,2.8575268282773445,wrc_surface_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,oliver-solberg,Oliver Solberg,True,1.0,30.0,11,0.2225209832255128,11.01918086573552,wrc_surface_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,sami-pajari,Sami Pajari,False,,0.0,11,0.17175699240720285,10.091807068039055,wrc_surface_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,sebastien-ogier,Sébastien Ogier,True,3.0,18.0,11,0.6946965904299836,22.298993758463137,wrc_surface_form,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,takamoto-katsuta,Takamoto Katsuta,False,6.0,6.0,11,0.19487534901025166,10.17404965182062,wrc_surface_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,thierry-neuville,Thierry Neuville,False,5.0,10.0,11,0.3048122446956103,13.030314484000094,wrc_surface_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,adrien-fourmaux,Adrien Fourmaux,False,5.0,11.0,11,0.36646496768103287,9.927633351897196,wrc_surface_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,elfyn-evans,Elfyn Evans,True,1.0,34.0,11,0.7254057219899221,20.523486101716557,wrc_surface_form,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,esapekka-lappi,Esapekka Lappi,False,6.0,9.0,11,0.2847464162671691,9.463850202765622,wrc_surface_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,jon-armstrong,Jon Armstrong,False,8.0,4.0,11,0.09222340993175779,2.9052609318134257,wrc_surface_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,josh-mcerlean,Josh McErlean,False,,0.0,11,0.08488907616197668,2.6703678015234056,wrc_surface_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,lorenzo-bertelli,Lorenzo Bertelli,False,9.0,0.0,11,0.1305878989014124,4.68023401246223,wrc_surface_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,martins-sesks,Mārtiņš Sesks,False,10.0,0.0,11,0.08488907616197668,4.113771303673879,wrc_surface_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,oliver-solberg,Oliver Solberg,False,4.0,17.0,11,0.37718669223251045,13.669076310483689,wrc_surface_form,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,sami-pajari,Sami Pajari,True,3.0,17.0,11,0.21319983876969856,9.4849498941036,wrc_surface_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,takamoto-katsuta,Takamoto Katsuta,True,2.0,24.0,11,0.20998107932500992,9.727435574359761,wrc_surface_form,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,thierry-neuville,Thierry Neuville,False,7.0,11.0,11,0.4304258225775435,13.269313760095844,wrc_surface_form,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,adrien-fourmaux,Adrien Fourmaux,True,2.0,19.0,10,0.3685242616551393,10.538330556637705,wrc_surface_form,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,elfyn-evans,Elfyn Evans,False,8.0,6.0,10,0.4778869671622375,18.522560134306737,wrc_surface_form,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,esapekka-lappi,Esapekka Lappi,False,4.0,12.0,10,0.2344145826564057,8.237039518599776,wrc_surface_form,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,jon-armstrong,Jon Armstrong,False,9.0,0.0,10,0.022502119831945496,2.4883687854126055,wrc_surface_form,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,josh-mcerlean,Josh McErlean,False,,0.0,10,0.010662882863733776,0.5628957989163464,wrc_surface_form,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,oliver-solberg,Oliver Solberg,False,5.0,11.0,10,0.4206918082259806,18.156342890536585,wrc_surface_form,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,sami-pajari,Sami Pajari,True,3.0,15.0,10,0.12301670424258229,9.733253958728525,wrc_surface_form,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,sebastien-ogier,Sébastien Ogier,False,6.0,8.0,10,0.7872521884456335,22.958486617749962,wrc_surface_form,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,takamoto-katsuta,Takamoto Katsuta,True,1.0,25.0,10,0.17355679468238538,9.598245389184891,wrc_surface_form,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,thierry-neuville,Thierry Neuville,False,7.0,4.0,10,0.38149169023395735,15.354923407958067,wrc_surface_form,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,adrien-fourmaux,Adrien Fourmaux,False,4.0,2.0,9,0.3112744107360048,10.15227101115804,wrc_surface_form,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,elfyn-evans,Elfyn Evans,False,6.0,8.0,9,0.8002745212821846,21.15539825870286,wrc_surface_form,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,hayden-paddon,Hayden Paddon,True,3.0,15.0,9,0.12745258927899009,3.602590560682926,wrc_surface_form,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,jon-armstrong,Jon Armstrong,False,5.0,6.0,9,0.09309142911027816,3.52540728943334,wrc_surface_form,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,josh-mcerlean,Josh McErlean,False,,0.0,9,0.06783022560605582,1.9198220631471155,wrc_surface_form,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,oliver-solberg,Oliver Solberg,False,7.0,10.0,9,0.47504384562921514,18.058355057109278,wrc_surface_form,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,sami-pajari,Sami Pajari,True,2.0,20.0,9,0.5173802502175331,10.35443809705678,wrc_surface_form,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,takamoto-katsuta,Takamoto Katsuta,True,1.0,26.0,9,0.32220518534489656,13.547404145796417,wrc_surface_form,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,thierry-neuville,Thierry Neuville,False,,0.0,9,0.28544754279484724,8.744288098560508,wrc_surface_form,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,adrien-fourmaux,Adrien Fourmaux,False,5.0,10.0,10,0.17751335356372308,8.584540114275717,wrc_surface_form,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,dani-sordo,Dani Sordo,False,7.0,6.0,10,0.36395369351874374,10.758781129844326,wrc_surface_form,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,elfyn-evans,Elfyn Evans,True,2.0,27.0,10,0.5322517110489574,18.55946787951886,wrc_surface_form,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,jon-armstrong,Jon Armstrong,False,8.0,0.0,10,0.0399520999985031,4.459531308743883,wrc_surface_form,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,josh-mcerlean,Josh McErlean,False,,0.0,10,0.030551611632067335,1.5760599685302252,wrc_surface_form,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,oliver-solberg,Oliver Solberg,False,,0.0,10,0.26842631594535094,16.436609053405725,wrc_surface_form,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,sami-pajari,Sami Pajari,True,3.0,20.0,10,0.5288445161855397,12.579221641334387,wrc_surface_form,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,sebastien-ogier,Sébastien Ogier,True,1.0,32.0,10,0.5529043532424562,20.08415111810113,wrc_surface_form,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,takamoto-katsuta,Takamoto Katsuta,False,4.0,18.0,10,0.34684276353586446,15.626421921759267,wrc_surface_form,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,thierry-neuville,Thierry Neuville,False,6.0,10.0,10,0.15875958132879905,7.556619179052126,wrc_surface_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,adrien-fourmaux,Adrien Fourmaux,False,4.0,20.0,11,0.38164082710565056,11.52985819732691,wrc_surface_form,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,dani-sordo,Dani Sordo,False,8.0,4.0,11,0.45733645134829076,12.154920886569966,wrc_surface_form,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,elfyn-evans,Elfyn Evans,True,3.0,22.0,11,0.32538392380548414,16.298123596433275,wrc_surface_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,jon-armstrong,Jon Armstrong,False,,0.0,11,0.016508193487977375,2.0737177562950833,wrc_surface_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,josh-mcerlean,Josh McErlean,False,,0.0,11,0.009130796026527502,0.5453349549211051,wrc_surface_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,martins-sesks,Mārtiņš Sesks,False,9.0,2.0,11,0.011089172037514049,2.1342548192933237,wrc_surface_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,oliver-solberg,Oliver Solberg,True,2.0,24.0,11,0.30880640628555106,16.546618912603897,wrc_surface_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,sami-pajari,Sami Pajari,False,7.0,6.0,11,0.2831180999175022,11.135893642671528,wrc_surface_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,sebastien-ogier,Sébastien Ogier,False,6.0,9.0,11,0.6243400392321413,20.46780678521144,wrc_surface_form,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,takamoto-katsuta,Takamoto Katsuta,False,5.0,12.0,11,0.28697559656968397,12.871185070076129,wrc_surface_form,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,thierry-neuville,Thierry Neuville,True,1.0,30.0,11,0.2956704941836911,13.981821872923794,wrc_surface_form,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,adrien-fourmaux,Adrien Fourmaux,False,5.0,10.0,10,0.09932641553963802,9.421457566941783,wrc_surface_form,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,elfyn-evans,Elfyn Evans,True,1.0,28.0,10,0.6136786166993641,19.876420163916883,wrc_surface_form,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,hayden-paddon,Hayden Paddon,False,7.0,6.0,10,0.4388048193419574,9.306160057036369,wrc_surface_form,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,jon-armstrong,Jon Armstrong,False,8.0,4.0,10,0.028406602822274037,3.2465140309672464,wrc_surface_form,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,josh-mcerlean,Josh McErlean,False,,0.0,10,0.022835205112271578,1.3114673490740687,wrc_surface_form,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,oliver-solberg,Oliver Solberg,False,9.0,10.0,10,0.21920818150094537,12.644312427902387,wrc_surface_form,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,sami-pajari,Sami Pajari,True,3.0,18.0,10,0.5703050304840278,13.472443228684229,wrc_surface_form,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,sebastien-ogier,Sébastien Ogier,True,2.0,23.0,10,0.5836130785587857,21.278812124724798,wrc_surface_form,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,takamoto-katsuta,Takamoto Katsuta,False,4.0,20.0,10,0.2976289599441982,16.96427007980017,wrc_surface_form,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,thierry-neuville,Thierry Neuville,False,6.0,8.0,10,0.1261930899965421,8.487816390919388,wrc_surface_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,adrien-fourmaux,Adrien Fourmaux,False,6.0,6.0,12,0.3167327937892626,12.20546780777204,wrc_surface_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,dani-sordo,Dani Sordo,False,,0.0,12,0.3189287953402404,10.057762751200631,wrc_surface_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,elfyn-evans,Elfyn Evans,False,5.0,11.0,12,0.44111110418292954,17.114553104928774,wrc_surface_form,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,jon-armstrong,Jon Armstrong,False,9.0,0.0,12,0.015148800627638856,1.9090231998789662,wrc_surface_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,josh-mcerlean,Josh McErlean,False,,0.0,12,0.009345236049393803,0.4942571119340908,wrc_surface_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,jourdan-serderidis,Jourdan Serderidis,False,10.0,0.0,12,0.015215874460260854,1.3863530208685666,wrc_surface_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,martins-sesks,Mārtiņš Sesks,False,7.0,4.0,12,0.01101246136998725,2.186984467012764,wrc_surface_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,oliver-solberg,Oliver Solberg,False,8.0,1.0,12,0.33465615297488555,15.352183334653235,wrc_surface_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,sami-pajari,Sami Pajari,False,4.0,20.0,12,0.3194607586039275,11.256981585319153,wrc_surface_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,sebastien-ogier,Sébastien Ogier,True,1.0,35.0,12,0.5780238241007452,18.912884372613195,wrc_surface_form,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,takamoto-katsuta,Takamoto Katsuta,True,3.0,20.0,12,0.2822005145809883,13.77334368630801,wrc_surface_form,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,thierry-neuville,Thierry Neuville,True,2.0,22.0,12,0.35816368391972764,15.258049552434853,wrc_surface_form,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,adrien-fourmaux,Adrien Fourmaux,True,3.0,16.0,11,0.3087712037199862,11.335918039092974,wrc_surface_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,elfyn-evans,Elfyn Evans,False,6.0,15.0,11,0.3955655074261505,15.704323707162578,wrc_surface_form,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,esapekka-lappi,Esapekka Lappi,False,8.0,4.0,11,0.127215396789007,8.245994663247263,wrc_surface_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,jon-armstrong,Jon Armstrong,False,9.0,2.0,11,0.014695885702085819,1.3828851850780364,wrc_surface_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,josh-mcerlean,Josh McErlean,False,,0.0,11,0.00970329217905999,0.4548129645278075,wrc_surface_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,martins-sesks,Mārtiņš Sesks,False,7.0,6.0,11,0.011207998860996538,2.5765107418714073,wrc_surface_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,oliver-solberg,Oliver Solberg,True,2.0,27.0,11,0.32598072463420524,12.516241247059645,wrc_surface_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,sami-pajari,Sami Pajari,True,1.0,28.0,11,0.28264861691637866,12.316095870140394,wrc_surface_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,sebastien-ogier,Sébastien Ogier,False,5.0,14.0,11,0.6480864572553088,20.771011687568997,wrc_surface_form,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,takamoto-katsuta,Takamoto Katsuta,False,10.0,1.0,11,0.38580712873252204,14.422629321212316,wrc_surface_form,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,thierry-neuville,Thierry Neuville,False,4.0,16.0,11,0.49031778778429735,16.163853550740324,wrc_surface_form,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,adrien-fourmaux,Adrien Fourmaux,False,4.0,18.0,11,0.36786212581932304,11.597233104091753,wrc_surface_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,elfyn-evans,Elfyn Evans,True,3.0,24.0,11,0.3661970970099433,16.061464902756143,wrc_surface_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,esapekka-lappi,Esapekka Lappi,False,,0.0,11,0.10938587689142362,7.643098561744857,wrc_surface_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,jon-armstrong,Jon Armstrong,False,8.0,0.0,11,0.012431695396793379,1.642571029584665,wrc_surface_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,josh-mcerlean,Josh McErlean,False,,0.0,11,0.008626763668420053,0.45587584190199026,wrc_surface_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,martins-sesks,Mārtiņš Sesks,False,7.0,0.0,11,0.009813747228447293,3.041700856635766,wrc_surface_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,oliver-solberg,Oliver Solberg,True,2.0,26.0,11,0.45976655745834644,15.067442513338737,wrc_surface_form,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,sami-pajari,Sami Pajari,True,1.0,27.0,11,0.35340674050218546,14.36622578226821,wrc_surface_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,sebastien-ogier,Sébastien Ogier,False,,0.0,11,0.5445632559261154,19.968073614478033,wrc_surface_form,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,takamoto-katsuta,Takamoto Katsuta,False,6.0,8.0,11,0.31511771581337905,12.470836947288506,wrc_surface_form,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,thierry-neuville,Thierry Neuville,False,5.0,14.0,11,0.4528284242856167,16.66428613224393,wrc_surface_form,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,adrien-fourmaux,Adrien Fourmaux,True,3.0,20.0,10,0.2892973886307567,12.601027280271271,wrc_surface_form,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,elfyn-evans,Elfyn Evans,False,4.0,15.0,10,0.4243198506989779,17.444471580968305,wrc_surface_form,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,hayden-paddon,Hayden Paddon,True,2.0,17.0,10,0.30437306821338056,8.891886584718456,wrc_surface_form,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,jon-armstrong,Jon Armstrong,False,,0.0,10,0.009992373357270538,1.1336591752364624,wrc_surface_form,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,josh-mcerlean,Josh McErlean,False,,0.0,10,0.00725302050878854,0.4238846669939506,wrc_surface_form,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,oliver-solberg,Oliver Solberg,False,5.0,19.0,10,0.5274090369274433,16.867401403172188,wrc_surface_form,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,sami-pajari,Sami Pajari,True,1.0,25.0,10,0.37923021415552094,15.792165671720303,wrc_surface_form,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,sebastien-ogier,Sébastien Ogier,False,6.0,9.0,10,0.46666800248949053,18.146764733625616,wrc_surface_form,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,takamoto-katsuta,Takamoto Katsuta,False,,0.0,10,0.22548664231789575,11.461536488094378,wrc_surface_form,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,thierry-neuville,Thierry Neuville,False,7.0,4.0,10,0.36597040270048786,16.822210252470388,wrc_surface_form,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,adrien-fourmaux,Adrien Fourmaux,True,3.0,18.0,10,0.4341409944486876,13.559222552517973,wrc_surface_form,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,elfyn-evans,Elfyn Evans,False,5.0,14.0,10,0.40167183282743496,16.850791337327244,wrc_surface_form,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,esapekka-lappi,Esapekka Lappi,False,6.0,8.0,10,0.09680294824230952,6.684445329756223,wrc_surface_form,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,jon-armstrong,Jon Armstrong,False,7.0,0.0,10,0.010984405036489314,1.0150875098827095,wrc_surface_form,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,josh-mcerlean,Josh McErlean,False,,0.0,10,0.008248398476373592,0.39051434518438094,wrc_surface_form,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,oliver-solberg,Oliver Solberg,True,1.0,34.0,10,0.514133730109625,17.8775291502285,wrc_surface_form,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,sami-pajari,Sami Pajari,False,4.0,17.0,10,0.48685908500314323,16.842430848701778,wrc_surface_form,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,sebastien-ogier,Sébastien Ogier,True,2.0,23.0,10,0.4268285190055481,16.36430421612305,wrc_surface_form,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,takamoto-katsuta,Takamoto Katsuta,False,8.0,3.0,10,0.23947397754493085,9.850135124267519,wrc_surface_form,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,thierry-neuville,Thierry Neuville,False,,0.0,10,0.3808561093054574,15.492934620123624,wrc_surface_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,adrien-fourmaux,Adrien Fourmaux,False,4.0,16.0,11,0.48235315111957655,13.803715207905649,wrc_surface_form,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,dani-sordo,Dani Sordo,False,,0.0,11,0.28112319346061027,8.553043173260217,wrc_surface_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,elfyn-evans,Elfyn Evans,False,5.0,13.0,11,0.3003230701024315,16.328748048832107,wrc_surface_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,jon-armstrong,Jon Armstrong,False,7.0,6.0,11,0.00887104679251309,0.9231766806297799,wrc_surface_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,josh-mcerlean,Josh McErlean,False,,0.0,11,0.006860186483630522,0.36449001684742455,wrc_surface_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,martins-sesks,Mārtiņš Sesks,False,9.0,0.0,11,0.008941697233439422,2.536213326925396,wrc_surface_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,oliver-solberg,Oliver Solberg,True,1.0,29.0,11,0.5266062410219273,19.79514506689041,wrc_surface_form,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,sami-pajari,Sami Pajari,True,3.0,24.0,11,0.42364501360882884,17.41816788986377,wrc_surface_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,sebastien-ogier,Sébastien Ogier,True,2.0,18.0,11,0.4696007569803509,17.302460830513215,wrc_surface_form,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,takamoto-katsuta,Takamoto Katsuta,False,6.0,12.0,11,0.20319664688579012,9.133141262884838,wrc_surface_form,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,thierry-neuville,Thierry Neuville,False,8.0,5.0,11,0.28847899631088825,13.18019895078843,wrc_surface_form,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,adrien-fourmaux,Adrien Fourmaux,False,4.0,17.0,11,0.30554481728216826,7.1435913375622615,hybrid,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,elfyn-evans,Elfyn Evans,True,2.0,26.0,11,0.34268092314079,18.927510727977186,hybrid,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,gregoire-munster,Grégoire Munster,False,,0.0,11,0.14805512466548731,0.8446636447948888,hybrid,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,hayden-paddon,Hayden Paddon,False,7.0,0.0,11,0.27117535961011036,6.414986372556472,hybrid,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,jon-armstrong,Jon Armstrong,False,,0.0,11,0.20897152428875138,0.20209931600290948,hybrid,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,josh-mcerlean,Josh McErlean,False,,0.0,11,0.11982834600833157,0.2986458544649721,hybrid,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,oliver-solberg,Oliver Solberg,True,1.0,30.0,11,0.2766452281803243,9.01928177706385,hybrid,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,sami-pajari,Sami Pajari,False,,0.0,11,0.26621096485361245,10.641429083275867,hybrid,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,sebastien-ogier,Sébastien Ogier,True,3.0,18.0,11,0.38763291521823323,22.397765586428036,hybrid,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,takamoto-katsuta,Takamoto Katsuta,False,6.0,6.0,11,0.30804035554618575,9.959161512628917,hybrid,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,thierry-neuville,Thierry Neuville,False,5.0,10.0,11,0.36521444120600555,17.809994701054414,hybrid,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,adrien-fourmaux,Adrien Fourmaux,False,5.0,11.0,11,0.30651165400463337,8.68138176727369,hybrid,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,elfyn-evans,Elfyn Evans,True,1.0,34.0,11,0.340915430555924,18.85019990237977,hybrid,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,esapekka-lappi,Esapekka Lappi,False,6.0,9.0,11,0.33357392620544946,14.19752239062854,hybrid,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,jon-armstrong,Jon Armstrong,False,8.0,4.0,11,0.14765250125157267,0.18811685208511736,hybrid,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,josh-mcerlean,Josh McErlean,False,,0.0,11,0.1356420427216917,0.1669057724216498,hybrid,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,lorenzo-bertelli,Lorenzo Bertelli,False,9.0,0.0,11,0.2321301720399784,4.19863879337925,hybrid,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,martins-sesks,Mārtiņš Sesks,False,10.0,0.0,11,0.19408139742060004,0.903407481198129,hybrid,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,oliver-solberg,Oliver Solberg,False,4.0,17.0,11,0.3129546562548311,11.887633839191276,hybrid,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,sami-pajari,Sami Pajari,True,3.0,17.0,11,0.2932233671232893,8.918664500415085,hybrid,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,takamoto-katsuta,Takamoto Katsuta,True,2.0,24.0,11,0.33813495396287785,7.922415296934682,hybrid,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,thierry-neuville,Thierry Neuville,False,7.0,11.0,11,0.36517989845914983,17.549989914353386,hybrid,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,adrien-fourmaux,Adrien Fourmaux,True,2.0,19.0,10,0.30032370439246864,11.33765144159001,hybrid,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,elfyn-evans,Elfyn Evans,False,8.0,6.0,10,0.36551525387090844,19.464014447984177,hybrid,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,esapekka-lappi,Esapekka Lappi,False,4.0,12.0,10,0.31122683616559554,7.983038290138693,hybrid,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,jon-armstrong,Jon Armstrong,False,9.0,0.0,10,0.13518258667904678,0.733182136113435,hybrid,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,josh-mcerlean,Josh McErlean,False,,0.0,10,0.10536125296488584,0.2993231432061718,hybrid,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,oliver-solberg,Oliver Solberg,False,5.0,11.0,10,0.37665501821617936,16.985615649497916,hybrid,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,sami-pajari,Sami Pajari,True,3.0,15.0,10,0.2659031687346727,10.886424398693634,hybrid,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,sebastien-ogier,Sébastien Ogier,False,6.0,8.0,10,0.43255351913238443,21.066333993066866,hybrid,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,takamoto-katsuta,Takamoto Katsuta,True,1.0,25.0,10,0.3258683549967293,9.995012868276394,hybrid,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,thierry-neuville,Thierry Neuville,False,7.0,4.0,10,0.3814103048471347,14.676919948049324,hybrid,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,adrien-fourmaux,Adrien Fourmaux,False,4.0,2.0,9,0.3783112751138225,10.642074266130296,hybrid,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,elfyn-evans,Elfyn Evans,False,6.0,8.0,9,0.42226963538554274,18.11830942772964,hybrid,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,hayden-paddon,Hayden Paddon,True,3.0,15.0,9,0.23712429667688636,2.175825804913669,hybrid,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,jon-armstrong,Jon Armstrong,False,5.0,6.0,9,0.18468916065111216,0.9425153675766744,hybrid,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,josh-mcerlean,Josh McErlean,False,,0.0,9,0.14628879788772162,0.13611481983463133,hybrid,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,oliver-solberg,Oliver Solberg,False,7.0,10.0,9,0.37321540270022624,14.715042336106531,hybrid,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,sami-pajari,Sami Pajari,True,2.0,20.0,9,0.39818528940312303,9.533468267612024,hybrid,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,takamoto-katsuta,Takamoto Katsuta,True,1.0,26.0,9,0.4137202093999587,15.38505279053408,hybrid,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,thierry-neuville,Thierry Neuville,False,,0.0,9,0.4461959327816111,14.89265577863512,hybrid,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,adrien-fourmaux,Adrien Fourmaux,False,5.0,10.0,10,0.2956637341979125,10.519414263787874,hybrid,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,dani-sordo,Dani Sordo,False,7.0,6.0,10,0.3074180842792285,11.360335332607864,hybrid,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,elfyn-evans,Elfyn Evans,True,2.0,27.0,10,0.36402696645601285,18.750762882086725,hybrid,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,jon-armstrong,Jon Armstrong,False,8.0,0.0,10,0.1335379164695954,1.918299694417528,hybrid,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,josh-mcerlean,Josh McErlean,False,,0.0,10,0.09847004351349671,0.26370007776972226,hybrid,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,oliver-solberg,Oliver Solberg,False,,0.0,10,0.3541488825525854,17.411103024410355,hybrid,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,sami-pajari,Sami Pajari,True,3.0,20.0,10,0.30821721531455787,11.28210328050949,hybrid,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,sebastien-ogier,Sébastien Ogier,True,1.0,32.0,10,0.43199867791920066,20.860605845111905,hybrid,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,takamoto-katsuta,Takamoto Katsuta,False,4.0,18.0,10,0.38286258102175613,17.294041399884986,hybrid,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,thierry-neuville,Thierry Neuville,False,6.0,10.0,10,0.32365589827566,12.189803082285707,hybrid,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,adrien-fourmaux,Adrien Fourmaux,False,4.0,20.0,11,0.28728998303587316,10.871106862549023,hybrid,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,dani-sordo,Dani Sordo,False,8.0,4.0,11,0.3661053205820147,14.075895653589821,hybrid,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,elfyn-evans,Elfyn Evans,True,3.0,22.0,11,0.3382718493128906,17.443340051528224,hybrid,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,jon-armstrong,Jon Armstrong,False,,0.0,11,0.11893177417755128,0.839618239323916,hybrid,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,josh-mcerlean,Josh McErlean,False,,0.0,11,0.09156200175778711,0.18482195428537604,hybrid,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,martins-sesks,Mārtiņš Sesks,False,9.0,2.0,11,0.11357613878842425,0.14417972400425513,hybrid,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,oliver-solberg,Oliver Solberg,True,2.0,24.0,11,0.34070028798004437,15.831883609861569,hybrid,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,sami-pajari,Sami Pajari,False,7.0,6.0,11,0.3162819744642977,11.677238570670527,hybrid,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,sebastien-ogier,Sébastien Ogier,False,6.0,9.0,11,0.3980779524332749,20.045763487488546,hybrid,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,takamoto-katsuta,Takamoto Katsuta,False,5.0,12.0,11,0.352521210067594,15.713735270118466,hybrid,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,thierry-neuville,Thierry Neuville,True,1.0,30.0,11,0.2766815074002475,13.94791060159849,hybrid,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,adrien-fourmaux,Adrien Fourmaux,False,5.0,10.0,10,0.32433467789026416,11.597409210736217,hybrid,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,elfyn-evans,Elfyn Evans,True,1.0,28.0,10,0.34866116062078034,16.613910950630785,hybrid,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,hayden-paddon,Hayden Paddon,False,7.0,6.0,10,0.2647552330079831,8.783653055428552,hybrid,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,jon-armstrong,Jon Armstrong,False,8.0,4.0,10,0.12309911565011449,1.3676405541539776,hybrid,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,josh-mcerlean,Josh McErlean,False,,0.0,10,0.09383445371509021,0.24073294374186224,hybrid,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,oliver-solberg,Oliver Solberg,False,9.0,10.0,10,0.368666081556836,14.133862796251979,hybrid,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,sami-pajari,Sami Pajari,True,3.0,18.0,10,0.33849516971218063,12.656661854735765,hybrid,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,sebastien-ogier,Sébastien Ogier,True,2.0,23.0,10,0.44519115844968016,19.30755515866245,hybrid,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,takamoto-katsuta,Takamoto Katsuta,False,4.0,20.0,10,0.3895693039163187,16.781289174977285,hybrid,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,thierry-neuville,Thierry Neuville,False,6.0,8.0,10,0.3033936454807594,11.364070768675882,hybrid,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,adrien-fourmaux,Adrien Fourmaux,False,6.0,6.0,12,0.25615322730320017,9.78610384289575,hybrid,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,dani-sordo,Dani Sordo,False,,0.0,12,0.3528662986806726,14.459917591851202,hybrid,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,elfyn-evans,Elfyn Evans,False,5.0,11.0,12,0.3301755771766934,17.96727212203058,hybrid,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,jon-armstrong,Jon Armstrong,False,9.0,0.0,12,0.10964779406958107,0.8996170397006908,hybrid,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,josh-mcerlean,Josh McErlean,False,,0.0,12,0.08548707839853319,0.2743443603785453,hybrid,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,jourdan-serderidis,Jourdan Serderidis,False,10.0,0.0,12,0.11236008647373574,0.4206607595617767,hybrid,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,martins-sesks,Mārtiņš Sesks,False,7.0,4.0,12,0.11512043476394215,0.13352261948640992,hybrid,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,oliver-solberg,Oliver Solberg,False,8.0,1.0,12,0.2959554363661025,11.502023341873205,hybrid,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,sami-pajari,Sami Pajari,False,4.0,20.0,12,0.31635565497077534,14.497756209107646,hybrid,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,sebastien-ogier,Sébastien Ogier,True,1.0,35.0,12,0.36205787855239624,17.962793123326072,hybrid,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,takamoto-katsuta,Takamoto Katsuta,True,3.0,20.0,12,0.32040650716795915,15.324246201766185,hybrid,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,thierry-neuville,Thierry Neuville,True,2.0,22.0,12,0.3434140260764081,14.617495420017546,hybrid,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,adrien-fourmaux,Adrien Fourmaux,True,3.0,16.0,11,0.27111855635485166,9.33026304542563,hybrid,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,elfyn-evans,Elfyn Evans,False,6.0,15.0,11,0.39119967634642977,22.463380357795444,hybrid,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,esapekka-lappi,Esapekka Lappi,False,8.0,4.0,11,0.29880581589619803,9.607654105952255,hybrid,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,jon-armstrong,Jon Armstrong,False,9.0,2.0,11,0.11030834548988469,0.846374520679972,hybrid,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,josh-mcerlean,Josh McErlean,False,,0.0,11,0.08857988090255946,0.24537020319654135,hybrid,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,martins-sesks,Mārtiņš Sesks,False,7.0,6.0,11,0.12697749998744864,1.0762362230622848,hybrid,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,oliver-solberg,Oliver Solberg,True,2.0,27.0,11,0.3034121439626598,11.988350510502942,hybrid,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,sami-pajari,Sami Pajari,True,1.0,28.0,11,0.31830062000395126,15.444666447774967,hybrid,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,sebastien-ogier,Sébastien Ogier,False,5.0,14.0,11,0.3785970358191147,17.318153339155387,hybrid,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,takamoto-katsuta,Takamoto Katsuta,False,10.0,1.0,11,0.34624758635284214,14.847905172582097,hybrid,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,thierry-neuville,Thierry Neuville,False,4.0,16.0,11,0.3664528388840543,14.945783969281278,hybrid,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,adrien-fourmaux,Adrien Fourmaux,False,4.0,18.0,11,0.2605806131306169,8.72928781041663,hybrid,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,elfyn-evans,Elfyn Evans,True,3.0,24.0,11,0.34120913051143414,16.90671526101037,hybrid,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,esapekka-lappi,Esapekka Lappi,False,,0.0,11,0.31618786977354457,8.95712091934122,hybrid,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,jon-armstrong,Jon Armstrong,False,8.0,0.0,11,0.1094723074225211,0.9332397532033487,hybrid,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,josh-mcerlean,Josh McErlean,False,,0.0,11,0.0875332941487077,0.24717005318661525,hybrid,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,martins-sesks,Mārtiņš Sesks,False,7.0,0.0,11,0.12874562663270148,0.6577794912245176,hybrid,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,oliver-solberg,Oliver Solberg,True,2.0,26.0,11,0.2924070514923173,11.66913444648214,hybrid,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,sami-pajari,Sami Pajari,True,1.0,27.0,11,0.3855031067801462,15.870548654710435,hybrid,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,sebastien-ogier,Sébastien Ogier,False,,0.0,11,0.3850682300514036,19.269839797433015,hybrid,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,takamoto-katsuta,Takamoto Katsuta,False,6.0,8.0,11,0.35052214592645686,16.338423696294203,hybrid,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,thierry-neuville,Thierry Neuville,False,5.0,14.0,11,0.3427706241301537,15.747227178234752,hybrid,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,adrien-fourmaux,Adrien Fourmaux,True,3.0,20.0,10,0.27863765865822243,13.097142365195666,hybrid,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,elfyn-evans,Elfyn Evans,False,4.0,15.0,10,0.3482816815447447,17.86794673680289,hybrid,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,hayden-paddon,Hayden Paddon,True,2.0,17.0,10,0.2499933399776442,5.933693503152859,hybrid,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,jon-armstrong,Jon Armstrong,False,,0.0,10,0.1098099432678527,0.2008010010361157,hybrid,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,josh-mcerlean,Josh McErlean,False,,0.0,10,0.0841120565717274,0.29277190022148514,hybrid,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,oliver-solberg,Oliver Solberg,False,5.0,19.0,10,0.3622972315114317,16.125101623542246,hybrid,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,sami-pajari,Sami Pajari,True,1.0,25.0,10,0.36868913570289413,16.336948994391392,hybrid,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,sebastien-ogier,Sébastien Ogier,False,6.0,9.0,10,0.47484770703473833,21.801756371699256,hybrid,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,takamoto-katsuta,Takamoto Katsuta,False,,0.0,10,0.33610737613703295,12.945710518915208,hybrid,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,thierry-neuville,Thierry Neuville,False,7.0,4.0,10,0.387223869593708,18.86663718593034,hybrid,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,adrien-fourmaux,Adrien Fourmaux,True,3.0,18.0,10,0.3115528866550609,13.763420795864068,hybrid,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,elfyn-evans,Elfyn Evans,False,5.0,14.0,10,0.35538890124239086,16.178277227482507,hybrid,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,esapekka-lappi,Esapekka Lappi,False,6.0,8.0,10,0.27779677539132897,8.41835414974308,hybrid,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,jon-armstrong,Jon Armstrong,False,7.0,0.0,10,0.10562929694350705,0.6073488171685024,hybrid,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,josh-mcerlean,Josh McErlean,False,,0.0,10,0.08554835439239267,0.4248384008724092,hybrid,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,oliver-solberg,Oliver Solberg,True,1.0,34.0,10,0.37388003971840006,17.209456855122642,hybrid,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,sami-pajari,Sami Pajari,False,4.0,17.0,10,0.3901590685729251,17.343715272783506,hybrid,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,sebastien-ogier,Sébastien Ogier,True,2.0,23.0,10,0.46194795304878605,20.90701695513477,hybrid,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,takamoto-katsuta,Takamoto Katsuta,False,8.0,3.0,10,0.2694229409794382,10.47626532564857,hybrid,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,thierry-neuville,Thierry Neuville,False,,0.0,10,0.36867378305576987,18.394087573383164,hybrid,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,adrien-fourmaux,Adrien Fourmaux,False,4.0,16.0,11,0.31433330906215107,14.64147115140777,hybrid,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,dani-sordo,Dani Sordo,False,,0.0,11,0.2628398754980061,14.401192571078848,hybrid,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,elfyn-evans,Elfyn Evans,False,5.0,13.0,11,0.37367174391161223,18.065370660793278,hybrid,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,jon-armstrong,Jon Armstrong,False,7.0,6.0,11,0.09578047659963748,0.48133344595438665,hybrid,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,josh-mcerlean,Josh McErlean,False,,0.0,11,0.07769145013437251,0.17998692881059525,hybrid,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,martins-sesks,Mārtiņš Sesks,False,9.0,0.0,11,0.11493539358561189,0.5549550060085631,hybrid,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,oliver-solberg,Oliver Solberg,True,1.0,29.0,11,0.3671514144473713,17.69351376376172,hybrid,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,sami-pajari,Sami Pajari,True,3.0,24.0,11,0.43837451299528557,19.261832150700677,hybrid,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,sebastien-ogier,Sébastien Ogier,True,2.0,18.0,11,0.4363939941823039,20.808283466823184,hybrid,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,takamoto-katsuta,Takamoto Katsuta,False,6.0,12.0,11,0.24555169994320283,8.962402328402746,hybrid,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,thierry-neuville,Thierry Neuville,False,8.0,5.0,11,0.27327612964045217,12.69076737619747,hybrid,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,adrien-fourmaux,Adrien Fourmaux,False,4.0,17.0,11,0.30268745854439066,6.9785993248372,form_blend,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,elfyn-evans,Elfyn Evans,True,2.0,26.0,11,0.4522621861916305,19.7352843714284,form_blend,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,gregoire-munster,Grégoire Munster,False,,0.0,11,0.11866658207276677,1.7083876501898052,form_blend,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,hayden-paddon,Hayden Paddon,False,7.0,0.0,11,0.2993887269994008,7.937630452775739,form_blend,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,jon-armstrong,Jon Armstrong,False,,0.0,11,0.16333056608963772,0.625,form_blend,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,josh-mcerlean,Josh McErlean,False,,0.0,11,0.09616592146976005,0.04145254060334628,form_blend,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,oliver-solberg,Oliver Solberg,True,1.0,30.0,11,0.22582438649621006,9.249444970429993,form_blend,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,sami-pajari,Sami Pajari,False,,0.0,11,0.23975260509001706,10.998398790467808,form_blend,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,sebastien-ogier,Sébastien Ogier,True,3.0,18.0,11,0.5322485347268545,23.417113092834988,form_blend,True
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,takamoto-katsuta,Takamoto Katsuta,False,6.0,6.0,11,0.27103560478456107,9.734801745891279,form_blend,False
+wrc,2026,1,Rallye Automobile Monte Carlo,2026-01-25,2026-01-22,thierry-neuville,Thierry Neuville,False,5.0,10.0,11,0.29863742753476796,15.987002644326784,form_blend,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,adrien-fourmaux,Adrien Fourmaux,False,5.0,11.0,11,0.332360282242747,9.14110792746894,form_blend,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,elfyn-evans,Elfyn Evans,True,1.0,34.0,11,0.5450857632182305,20.454307280443942,form_blend,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,esapekka-lappi,Esapekka Lappi,False,6.0,9.0,11,0.26883536211082615,11.793192996204919,form_blend,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,jon-armstrong,Jon Armstrong,False,8.0,4.0,11,0.1338290953338318,0.0,form_blend,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,josh-mcerlean,Josh McErlean,False,,0.0,11,0.12331454872766318,0.0,form_blend,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,lorenzo-bertelli,Lorenzo Bertelli,False,9.0,0.0,11,0.19823662743453466,2.8325044996519635,form_blend,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,martins-sesks,Mārtiņš Sesks,False,10.0,0.0,11,0.17077354512824497,0.9615558197730885,form_blend,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,oliver-solberg,Oliver Solberg,False,4.0,17.0,11,0.3564724127439014,12.9101726198863,form_blend,True
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,sami-pajari,Sami Pajari,True,3.0,17.0,11,0.2924527908224414,9.260778839712263,form_blend,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,takamoto-katsuta,Takamoto Katsuta,True,2.0,24.0,11,0.2435574758869475,7.289041136577447,form_blend,False
+wrc,2026,2,Rally Sweden,2026-02-15,2026-02-12,thierry-neuville,Thierry Neuville,False,7.0,11.0,11,0.3350820963506374,15.813424629767642,form_blend,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,adrien-fourmaux,Adrien Fourmaux,True,2.0,19.0,10,0.3098039097776506,11.62454194354767,form_blend,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,elfyn-evans,Elfyn Evans,False,8.0,6.0,10,0.5374547275047418,21.67984341154925,form_blend,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,esapekka-lappi,Esapekka Lappi,False,4.0,12.0,10,0.23472829518289637,7.46230274338558,form_blend,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,jon-armstrong,Jon Armstrong,False,9.0,0.0,10,0.1046411286184817,1.1615527787580604,form_blend,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,josh-mcerlean,Josh McErlean,False,,0.0,10,0.08173920829057005,0.1413885903932719,form_blend,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,oliver-solberg,Oliver Solberg,False,5.0,11.0,10,0.33528711555600144,17.33700382552658,form_blend,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,sami-pajari,Sami Pajari,True,3.0,15.0,10,0.30291770124256523,11.098924911894404,form_blend,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,sebastien-ogier,Sébastien Ogier,False,6.0,8.0,10,0.5583324246456575,22.42814067383377,form_blend,True
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,takamoto-katsuta,Takamoto Katsuta,True,1.0,25.0,10,0.28061934435561364,10.156189620451748,form_blend,False
+wrc,2026,3,Safari Rally Kenya,2026-03-15,2026-03-12,thierry-neuville,Thierry Neuville,False,7.0,4.0,10,0.2544761448258206,13.103623584558633,form_blend,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,adrien-fourmaux,Adrien Fourmaux,False,4.0,2.0,9,0.38902042069439063,11.4135027102197,form_blend,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,elfyn-evans,Elfyn Evans,False,6.0,8.0,9,0.5536160311906326,19.488164000823108,form_blend,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,hayden-paddon,Hayden Paddon,True,3.0,15.0,9,0.18920021004309387,1.2567962260781427,form_blend,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,jon-armstrong,Jon Armstrong,False,5.0,6.0,9,0.15090352604400215,1.0173583348235535,form_blend,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,josh-mcerlean,Josh McErlean,False,,0.0,9,0.12180227476821724,0.028630975799362156,form_blend,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,oliver-solberg,Oliver Solberg,False,7.0,10.0,9,0.40390460432434805,16.462333424880768,form_blend,False
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,sami-pajari,Sami Pajari,True,2.0,20.0,9,0.47376939436914833,10.294100035710164,form_blend,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,takamoto-katsuta,Takamoto Katsuta,True,1.0,26.0,9,0.41256974178386885,14.807258526957973,form_blend,True
+wrc,2026,4,Croatia Rally,2026-04-12,2026-04-09,thierry-neuville,Thierry Neuville,False,,0.0,9,0.30521379678229527,12.55570228862849,form_blend,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,adrien-fourmaux,Adrien Fourmaux,False,5.0,10.0,10,0.2963339380128797,10.851523357135374,form_blend,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,dani-sordo,Dani Sordo,False,7.0,6.0,10,0.32551936533488707,11.37477287423882,form_blend,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,elfyn-evans,Elfyn Evans,True,2.0,27.0,10,0.3784118216589553,18.78413780849386,form_blend,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,jon-armstrong,Jon Armstrong,False,8.0,0.0,10,0.09905653114638524,2.134162590163267,form_blend,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,josh-mcerlean,Josh McErlean,False,,0.0,10,0.07289820917345845,0.07558533159511079,form_blend,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,oliver-solberg,Oliver Solberg,False,,0.0,10,0.33500324310162394,18.031607442105614,form_blend,False
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,sami-pajari,Sami Pajari,True,3.0,20.0,10,0.4335577918900375,12.154795343540794,form_blend,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,sebastien-ogier,Sébastien Ogier,True,1.0,32.0,10,0.46086953367568045,21.074922433508952,form_blend,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,takamoto-katsuta,Takamoto Katsuta,False,4.0,18.0,10,0.388935434810139,16.73194920504712,form_blend,True
+wrc,2026,5,Rally Islas Canarias,2026-04-26,2026-04-23,thierry-neuville,Thierry Neuville,False,6.0,10.0,10,0.20941413119594626,10.767002342102536,form_blend,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,adrien-fourmaux,Adrien Fourmaux,False,4.0,20.0,11,0.28451382193062474,11.72011807018185,form_blend,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,dani-sordo,Dani Sordo,False,8.0,4.0,11,0.3524143962644656,13.067472354499868,form_blend,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,elfyn-evans,Elfyn Evans,True,3.0,22.0,11,0.35487885502273003,18.147344346866998,form_blend,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,jon-armstrong,Jon Armstrong,False,,0.0,11,0.08288257785042902,1.2552451980312185,form_blend,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,josh-mcerlean,Josh McErlean,False,,0.0,11,0.0635879251076799,0.08856315288917141,form_blend,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,martins-sesks,Mārtiņš Sesks,False,9.0,2.0,11,0.07932038203113122,0.5582624109653862,form_blend,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,oliver-solberg,Oliver Solberg,True,2.0,24.0,11,0.3265035065483049,16.219039022832085,form_blend,False
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,sami-pajari,Sami Pajari,False,7.0,6.0,11,0.43655074945473865,12.715627673502429,form_blend,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,sebastien-ogier,Sébastien Ogier,False,6.0,9.0,11,0.43519185932654164,20.395697571597218,form_blend,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,takamoto-katsuta,Takamoto Katsuta,False,5.0,12.0,11,0.394671006392333,16.747123746505498,form_blend,True
+wrc,2026,6,Rally de Portugal,2026-05-10,2026-05-07,thierry-neuville,Thierry Neuville,True,1.0,30.0,11,0.18948492007102033,12.554543271519176,form_blend,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,adrien-fourmaux,Adrien Fourmaux,False,5.0,10.0,10,0.2462531717041747,12.214286180448596,form_blend,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,elfyn-evans,Elfyn Evans,True,1.0,28.0,10,0.4400191162808961,17.88029168712515,form_blend,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,hayden-paddon,Hayden Paddon,False,7.0,6.0,10,0.314395691306848,8.256262123711146,form_blend,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,jon-armstrong,Jon Armstrong,False,8.0,4.0,10,0.08721390646963122,1.4783308676301599,form_blend,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,josh-mcerlean,Josh McErlean,False,,0.0,10,0.06614132066079212,0.07555887291529666,form_blend,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,oliver-solberg,Oliver Solberg,False,9.0,10.0,10,0.3163275794797965,14.603665418588065,form_blend,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,sami-pajari,Sami Pajari,True,3.0,18.0,10,0.4320653687433161,12.896273733027659,form_blend,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,sebastien-ogier,Sébastien Ogier,True,2.0,23.0,10,0.4706353597505023,19.792628272568532,form_blend,True
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,takamoto-katsuta,Takamoto Katsuta,False,4.0,20.0,10,0.41207767930211625,17.466283687797855,form_blend,False
+wrc,2026,7,Rally Japan,2026-05-31,2026-05-28,thierry-neuville,Thierry Neuville,False,6.0,8.0,10,0.2148708063019307,10.925032510509636,form_blend,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,adrien-fourmaux,Adrien Fourmaux,False,6.0,6.0,12,0.22761303737759672,10.603991322721123,form_blend,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,dani-sordo,Dani Sordo,False,,0.0,12,0.2731363406290527,12.492167570366592,form_blend,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,elfyn-evans,Elfyn Evans,False,5.0,11.0,12,0.41732635020625597,18.95530239047121,form_blend,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,jon-armstrong,Jon Armstrong,False,9.0,0.0,12,0.08040376581364547,1.3989846823786822,form_blend,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,josh-mcerlean,Josh McErlean,False,,0.0,12,0.06398434703823976,0.13786141141166708,form_blend,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,jourdan-serderidis,Jourdan Serderidis,False,10.0,0.0,12,0.08408845490771549,0.4948580511704478,form_blend,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,martins-sesks,Mārtiņš Sesks,False,7.0,4.0,12,0.08636363629860279,0.6666666666666667,form_blend,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,oliver-solberg,Oliver Solberg,False,8.0,1.0,12,0.25081489690682557,11.67237389801435,form_blend,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,sami-pajari,Sami Pajari,False,4.0,20.0,12,0.49026367698846096,15.284233466832193,form_blend,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,sebastien-ogier,Sébastien Ogier,True,1.0,35.0,12,0.4192851613161204,18.22078734970014,form_blend,True
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,takamoto-katsuta,Takamoto Katsuta,True,3.0,20.0,12,0.38895495621550324,17.390190695354413,form_blend,False
+wrc,2026,8,Acropolis Rally Greece,2026-06-28,2026-06-25,thierry-neuville,Thierry Neuville,True,2.0,22.0,12,0.2177653763019789,12.983614953108141,form_blend,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,adrien-fourmaux,Adrien Fourmaux,True,3.0,16.0,11,0.2535372371757827,9.991787115625108,form_blend,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,elfyn-evans,Elfyn Evans,False,6.0,15.0,11,0.39981292871274093,20.476727532822963,form_blend,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,esapekka-lappi,Esapekka Lappi,False,8.0,4.0,11,0.15754203076607382,8.116776876768517,form_blend,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,jon-armstrong,Jon Armstrong,False,9.0,2.0,11,0.09047690255006516,1.1362631660410314,form_blend,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,josh-mcerlean,Josh McErlean,False,,0.0,11,0.07246092630682766,0.10494547555290298,form_blend,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,martins-sesks,Mārtiņš Sesks,False,7.0,6.0,11,0.10402878590579052,1.521238050921403,form_blend,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,oliver-solberg,Oliver Solberg,True,2.0,27.0,11,0.2562822015763112,10.99796070605135,form_blend,False
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,sami-pajari,Sami Pajari,True,1.0,28.0,11,0.45170736636240844,16.06935469982644,form_blend,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,sebastien-ogier,Sébastien Ogier,False,5.0,14.0,11,0.47207089240850536,18.449762449759465,form_blend,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,takamoto-katsuta,Takamoto Katsuta,False,10.0,1.0,11,0.4291370323008338,16.834986833128646,form_blend,True
+wrc,2026,9,Rally Estonia,2026-07-19,2026-07-16,thierry-neuville,Thierry Neuville,False,4.0,16.0,11,0.3129436959346588,13.848462225872947,form_blend,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,adrien-fourmaux,Adrien Fourmaux,False,4.0,18.0,11,0.2544038557690767,9.414800712860266,form_blend,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,elfyn-evans,Elfyn Evans,True,3.0,24.0,11,0.41309250808080616,17.374590393869113,form_blend,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,esapekka-lappi,Esapekka Lappi,False,,0.0,11,0.16616583747193747,7.746148094659798,form_blend,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,jon-armstrong,Jon Armstrong,False,8.0,0.0,11,0.09031934304561925,1.3088776492560235,form_blend,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,josh-mcerlean,Josh McErlean,False,,0.0,11,0.07202114533773168,0.11430073997077143,form_blend,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,martins-sesks,Mārtiņš Sesks,False,7.0,0.0,11,0.10603685460270836,1.3567466808535071,form_blend,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,oliver-solberg,Oliver Solberg,True,2.0,26.0,11,0.30800249451239947,11.781837598840132,form_blend,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,sami-pajari,Sami Pajari,True,1.0,27.0,11,0.4807105373115183,17.121335174339798,form_blend,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,sebastien-ogier,Sébastien Ogier,False,,0.0,11,0.41615871375246877,19.46772923298039,form_blend,True
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,takamoto-katsuta,Takamoto Katsuta,False,6.0,8.0,11,0.3711324985759453,16.31466624593781,form_blend,False
+wrc,2026,10,Rally Finland,2026-08-02,2026-07-30,thierry-neuville,Thierry Neuville,False,5.0,14.0,11,0.3219562115397902,15.134286020050004,form_blend,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,adrien-fourmaux,Adrien Fourmaux,True,3.0,20.0,10,0.24002101824098457,13.237058494214887,form_blend,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,elfyn-evans,Elfyn Evans,False,4.0,15.0,10,0.4599154409573871,19.02868261573938,form_blend,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,hayden-paddon,Hayden Paddon,True,2.0,17.0,10,0.2704187082416958,6.23376452828907,form_blend,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,jon-armstrong,Jon Armstrong,False,,0.0,10,0.0840308034701625,0.4704594182513144,form_blend,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,josh-mcerlean,Josh McErlean,False,,0.0,10,0.06422624930765033,0.14203630230563102,form_blend,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,oliver-solberg,Oliver Solberg,False,5.0,19.0,10,0.3916633408181487,15.739656626771177,form_blend,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,sami-pajari,Sami Pajari,True,1.0,25.0,10,0.4752175048246112,17.809486254561044,form_blend,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,sebastien-ogier,Sébastien Ogier,False,6.0,9.0,10,0.4215545501141638,20.59441071264299,form_blend,True
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,takamoto-katsuta,Takamoto Katsuta,False,,0.0,10,0.281599373840051,12.945699984615494,form_blend,False
+wrc,2026,11,Rally del Paraguay,2026-08-30,2026-08-27,thierry-neuville,Thierry Neuville,False,7.0,4.0,10,0.3113530101851394,18.092479472625612,form_blend,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,adrien-fourmaux,Adrien Fourmaux,True,3.0,18.0,10,0.3296676940348285,14.327500739169759,form_blend,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,elfyn-evans,Elfyn Evans,False,5.0,14.0,10,0.42876528716689233,17.100924081073547,form_blend,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,esapekka-lappi,Esapekka Lappi,False,6.0,8.0,10,0.16039016162997166,7.383940574336135,form_blend,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,jon-armstrong,Jon Armstrong,False,7.0,0.0,10,0.08971606859841413,0.7286480026635496,form_blend,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,josh-mcerlean,Josh McErlean,False,,0.0,10,0.07267739786594342,0.23072694394892218,form_blend,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,oliver-solberg,Oliver Solberg,True,1.0,34.0,10,0.43049891916054517,17.606863413877,form_blend,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,sami-pajari,Sami Pajari,False,4.0,17.0,10,0.5159016289547337,18.760336716760165,form_blend,True
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,sebastien-ogier,Sébastien Ogier,True,2.0,23.0,10,0.36378618399762536,18.591897091068716,form_blend,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,takamoto-katsuta,Takamoto Katsuta,False,8.0,3.0,10,0.26542795849683604,10.214701378162623,form_blend,False
+wrc,2026,12,Rally Chile,2026-09-13,2026-09-10,thierry-neuville,Thierry Neuville,False,,0.0,10,0.343168700094207,17.410394682643922,form_blend,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,adrien-fourmaux,Adrien Fourmaux,False,4.0,16.0,11,0.38177376127559903,14.850509341150511,form_blend,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,dani-sordo,Dani Sordo,False,,0.0,11,0.2638179715156874,12.463492733111558,form_blend,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,elfyn-evans,Elfyn Evans,False,5.0,13.0,11,0.3479492631139195,17.827409236081465,form_blend,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,jon-armstrong,Jon Armstrong,False,7.0,6.0,11,0.07747922917507985,0.6594438949722042,form_blend,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,josh-mcerlean,Josh McErlean,False,,0.0,11,0.06268390871616004,0.07032621177309337,form_blend,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,martins-sesks,Mārtiņš Sesks,False,9.0,0.0,11,0.09292503992861133,1.0587939085177522,form_blend,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,oliver-solberg,Oliver Solberg,True,1.0,29.0,11,0.41182238768545654,18.526372980074434,form_blend,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,sami-pajari,Sami Pajari,True,3.0,24.0,11,0.5067710478308344,20.69181649180539,form_blend,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,sebastien-ogier,Sébastien Ogier,True,2.0,18.0,11,0.4032464612973723,19.45401512329517,form_blend,True
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,takamoto-katsuta,Takamoto Katsuta,False,6.0,12.0,11,0.23225351762495158,8.641453269049492,form_blend,False
+wrc,2026,13,Rally Italia Sardegna,2026-10-04,2026-10-01,thierry-neuville,Thierry Neuville,False,8.0,5.0,11,0.2192774118363342,11.811654964471543,form_blend,False

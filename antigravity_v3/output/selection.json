@@ -1,0 +1,86 @@
+[
+  {
+    "series": "f1",
+    "latest_training_season": 2025,
+    "test_season": 2026,
+    "training_races": 152,
+    "podium_method": "recent_form",
+    "points_method": "recent_form",
+    "season_method": "recent_form",
+    "hybrid_lightgbm_podium_weight": 0.75,
+    "hybrid_lightgbm_points_weight": 0.75,
+    "form_blend_podium": [
+      "random_forest",
+      0.6
+    ],
+    "form_blend_points": [
+      "lightgbm",
+      0.15
+    ],
+    "best_learned_podium": "lightgbm",
+    "best_learned_points": "form_blend"
+  },
+  {
+    "series": "wrc",
+    "latest_training_season": 2025,
+    "test_season": 2026,
+    "training_races": 85,
+    "podium_method": "race_ranker",
+    "points_method": "form_blend",
+    "season_method": "form_blend",
+    "hybrid_lightgbm_podium_weight": 0.75,
+    "hybrid_lightgbm_points_weight": 0.75,
+    "form_blend_podium": [
+      "random_forest",
+      0.6
+    ],
+    "form_blend_points": [
+      "lightgbm",
+      0.35
+    ],
+    "best_learned_podium": "race_ranker",
+    "best_learned_points": "form_blend"
+  },
+  {
+    "series": "formula_e",
+    "latest_training_season": 2025,
+    "test_season": 2026,
+    "training_races": 103,
+    "podium_method": "recent_form",
+    "points_method": "recent_form",
+    "season_method": "lightgbm",
+    "hybrid_lightgbm_podium_weight": 0.75,
+    "hybrid_lightgbm_points_weight": 0.75,
+    "form_blend_podium": [
+      "random_forest",
+      0.6
+    ],
+    "form_blend_points": [
+      "lightgbm",
+      0.15
+    ],
+    "best_learned_podium": "form_blend",
+    "best_learned_points": "form_blend"
+  },
+  {
+    "series": "nascar",
+    "latest_training_season": 2025,
+    "test_season": 2026,
+    "training_races": 252,
+    "podium_method": "random_forest",
+    "points_method": "random_forest",
+    "season_method": "lightgbm",
+    "hybrid_lightgbm_podium_weight": 0.75,
+    "hybrid_lightgbm_points_weight": 0.75,
+    "form_blend_podium": [
+      "random_forest",
+      0.6
+    ],
+    "form_blend_points": [
+      "random_forest",
+      0.6
+    ],
+    "best_learned_podium": "random_forest",
+    "best_learned_points": "random_forest"
+  }
+]

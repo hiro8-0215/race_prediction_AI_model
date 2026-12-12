@@ -1,0 +1,82 @@
+[
+  {
+    "series": "f1",
+    "trained_before": 2026,
+    "podium": {
+      "candidate": "rating_form",
+      "previous_method": "recent_form",
+      "rolling_change": 0.004103535353535331,
+      "rolling_seasons_improved": 2,
+      "replay_change": 0.0,
+      "promoted": true
+    },
+    "points": {
+      "candidate": "rating_logit",
+      "previous_method": "recent_form",
+      "rolling_change": -0.1282204674667975,
+      "rolling_seasons_improved": 0,
+      "replay_change": -0.024746572444574344,
+      "promoted": false
+    }
+  },
+  {
+    "series": "wrc",
+    "trained_before": 2026,
+    "podium": {
+      "candidate": "rating_logit",
+      "previous_method": "race_ranker",
+      "rolling_change": 0.03617216117216117,
+      "rolling_seasons_improved": 2,
+      "replay_change": 0.0,
+      "promoted": true
+    },
+    "points": {
+      "candidate": "rating_logit",
+      "previous_method": "form_blend",
+      "rolling_change": -0.0237887894519202,
+      "rolling_seasons_improved": 2,
+      "replay_change": -0.001965545059100293,
+      "promoted": false
+    }
+  },
+  {
+    "series": "formula_e",
+    "trained_before": 2026,
+    "podium": {
+      "candidate": "rating_form",
+      "previous_method": "recent_form",
+      "rolling_change": 0.005208333333333343,
+      "rolling_seasons_improved": 1,
+      "replay_change": 0.0,
+      "promoted": false
+    },
+    "points": {
+      "candidate": "rating_form",
+      "previous_method": "recent_form",
+      "rolling_change": -0.0378737324463827,
+      "rolling_seasons_improved": 1,
+      "replay_change": 0.1264800477200554,
+      "promoted": false
+    }
+  },
+  {
+    "series": "nascar",
+    "trained_before": 2026,
+    "podium": {
+      "candidate": "rating_logit",
+      "previous_method": "random_forest",
+      "rolling_change": -0.018518518518518497,
+      "rolling_seasons_improved": 1,
+      "replay_change": -0.10185185185185186,
+      "promoted": false
+    },
+    "points": {
+      "candidate": "rating_logit",
+      "previous_method": "random_forest",
+      "rolling_change": -0.19223855862211447,
+      "rolling_seasons_improved": 0,
+      "replay_change": -0.02773100860327027,
+      "promoted": false
+    }
+  }
+]

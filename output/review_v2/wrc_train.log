@@ -1,0 +1,15 @@
+wrc: training forward validation for 2020 (142 prior entries)
+wrc: training forward validation for 2021 (220 prior entries)
+wrc: training forward validation for 2022 (351 prior entries)
+wrc: training forward validation for 2023 (499 prior entries)
+wrc: training forward validation for 2024 (620 prior entries)
+wrc: training forward validation for 2025 (738 prior entries)
+wrc: fitting before 2026; podium=wrc_surface_form, points=form_blend, season=recent_form
+series           method  races  top3_hit_rate  points_mae  brier  random_top3_hit_rate  hit_delta_pp  points_improvement_pct
+   wrc       form_blend     13         0.4103      6.3610 0.1826                0.2861      -10.2564                 -3.4211
+   wrc           hybrid     13         0.3077      7.3509 0.2180                0.2861      -20.5128                -19.5164
+   wrc         lightgbm     13         0.3333      7.1328 0.2236                0.2861      -17.9487                -15.9698
+   wrc              mlp     13         0.3846      8.5286 0.2885                0.2861      -12.8205                -38.6648
+   wrc    random_forest     13         0.3590      7.0363 0.1950                0.2861      -15.3846                -14.4018
+   wrc      recent_form     13         0.5128      6.1505 0.1875                0.2861        0.0000                  0.0000
+   wrc wrc_surface_form     13         0.3846      6.4250 0.1868                0.2861      -12.8205                 -4.4627

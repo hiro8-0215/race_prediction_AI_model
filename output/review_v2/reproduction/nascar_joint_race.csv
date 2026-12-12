@@ -1,0 +1,46 @@
+﻿series,season,round,event,meeting,event_date,cutoff_date,driver_id,driver,predicted_top3,probability,predicted_points,podium_model,points_model,scoring_format_publication_id
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4030,Kyle Larson,True,0.134,33.252,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4153,Christopher Bell,True,0.128,29.234,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4023,Ryan Blaney,True,0.122,31.182,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4228,Chase Briscoe,False,0.108,27.352,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,1816,Brad Keselowski,False,0.098,24.742,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4001,Ross Chastain,False,0.098,23.786,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4062,Chase Elliott,False,0.096,28.132,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4065,Tyler Reddick,False,0.092,24.818,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3989,Chris Buescher,False,0.088,22.936,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4368,Ty Gibbs,False,0.088,22.15,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4184,William Byron,False,0.084,28.642,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4025,Bubba Wallace,False,0.084,20.564,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,1361,Denny Hamlin,False,0.078,26.824,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3859,Joey Logano,False,0.078,25.014,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4092,John H. Nemechek,False,0.078,19.6,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4180,Austin Cindric,False,0.074,24.326,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3774,AJ Allmendinger,False,0.074,19.242,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4481,Connor Zilisch,False,0.074,18.388,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4070,Ryan Preece,False,0.072,21.236,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4326,Carson Hocevar,False,0.066,19.684,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4045,Alex Bowman,False,0.064,24.04,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4231,Todd Gilliland,False,0.064,19.402,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4104,Cole Custer,False,0.064,18.922,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4469,Shane Van Gisbergen,False,0.062,17.966,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4096,Corey LaJoie,False,0.062,17.4,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4113,Daniel Suárez,False,0.06,19.146,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4123,Josh Berry,False,0.06,17.77,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3888,Ricky Stenhouse Jr,False,0.06,17.722,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4224,Noah Gragson,False,0.058,15.678,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3873,Austin Dillon,False,0.056,17.364,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4013,Ty Dillon,False,0.056,16.734,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,454,Kyle Busch,False,0.054,20.296,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4059,Erik Jones,False,0.052,19.858,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4312,Chandler Smith,False,0.052,17.056,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4387,Corey Heim,False,0.048,15.24,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4269,Riley Herbst,False,0.046,16.124,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,34,Justin Allgaier,False,0.044,15.774,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4301,Anthony Alfredo,False,0.044,15.314,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3832,Michael McDowell,False,0.038,17.684,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4272,Zane Smith,False,0.034,18.634,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,1717,Jimmie Johnson,False,0.034,16.022,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3669,JJ Yeley,False,0.028,12.544,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,4125,Cody Ware,False,0.018,13.806,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,2215,Casey Mears,False,0.016,11.532,nascar_joint,nascar_joint,nascar-2026-chase-rules
+nascar,2026,1,DAYTONA 500,nascar-2026-1,2026-02-15,2026-02-15,3973,BJ McLeod,False,0.012,11.868,nascar_joint,nascar_joint,nascar-2026-chase-rules

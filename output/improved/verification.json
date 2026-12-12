@@ -1,0 +1,30 @@
+{
+  "f1": {
+    "grid_cli_rows": 22,
+    "podium": "grid_logit",
+    "points": "grid_logit",
+    "round": 1
+  },
+  "formula_e": {
+    "grid_cli_rows": 20,
+    "podium": "grid_logit",
+    "points": "grid_logit",
+    "round": 1
+  },
+  "future_outcome_and_grid_leakage": false,
+  "duplicate_grid_rejected": true,
+  "nascar": {
+    "grid_cli_rows": 45,
+    "podium": "random_forest",
+    "points": "grid_logit",
+    "round": 1
+  },
+  "season_cli_calibrated": true,
+  "nascar_only_points_changed": true,
+  "deployment_models_verified": [
+    "f1",
+    "formula_e",
+    "nascar"
+  ],
+  "interval_replay_all_series_improved": true
+}

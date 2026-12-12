@@ -1,0 +1,7 @@
+test_penalty_transitions_once_across_publication_and_updated_snapshot (test_published_state.NascarPublishedStateTest.test_penalty_transitions_once_across_publication_and_updated_snapshot) ... ok
+test_round_26_official_reset_is_simulation_opening_state (test_published_state.NascarPublishedStateTest.test_round_26_official_reset_is_simulation_opening_state) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.243s
+
+OK

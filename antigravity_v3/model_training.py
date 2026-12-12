@@ -1,0 +1,317 @@
+import numpy as np
+import pandas as pd
+from lightgbm import LGBMClassifier, LGBMRegressor
+from sklearn.compose import ColumnTransformer
+from sklearn.ensemble import RandomForestClassifier, RandomForestRegressor
+from sklearn.impute import SimpleImputer
+from sklearn.neural_network import MLPClassifier, MLPRegressor
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import FunctionTransformer, OneHotEncoder, StandardScaler
+from threadpoolctl import threadpool_limits
+
+from nascar_race import JOINT, sample_cup_race
+from podium import reconcile_podium
+
+METHODS = ("random_forest", "lightgbm", "mlp", "hybrid")
+BASELINE = "recent_form"
+ANCHORED = "form_blend"
+SURFACE_FORM = "wrc_surface_form"
+PIT_BOOST = "lightgbm_pit_boost"
+CATEGORIES = ("driver_id", "team", "vehicle_make", "vehicle_model", "vehicle_generation", "circuit",
+              "course_type", "surface", "scoring_format", "playoff_phase")
+EVENT_VALUES = ("distance_km", "course_length_km", "turns_per_km", "has_sprint", "pit_boost")
+FEATURES = [*CATEGORIES, *EVENT_VALUES, "starts", "days_since_race", "season_starts",
+            "season_points", "season_podium", "career_quality", "recent_points", "recent_podium", "recent_quality",
+            "recent_win", "last_quality", "long_points", "long_podium", "long_quality",
+            "exp_points", "exp_podium", "exp_quality",
+            "track_quality", "track_points",
+            "circuit_quality", "team_points", "team_quality", "team_podium", "opponent_quality", "field_quality_rank",
+            "field_points_rank", "field_podium_rank",
+            "field_points_edge", "field_quality_edge", "team_points_edge",
+            "form_baseline", "points_baseline"]
+SCALES = {"f1": 33, "wrc": 35, "formula_e": 29, "nascar": 80}
+
+
+def grouped_mean(data, field, value):
+    return data.groupby(field, sort=False)[value].mean()
+
+
+def _exp_decay_stats(history, group_cols, cutoff, half_life_days, max_rows):
+    if history.empty:
+        empty = pd.Series(dtype=float)
+        return empty, empty, empty
+    recent = history.groupby(group_cols, sort=False).tail(max_rows).copy()
+    age = (cutoff - recent["event_date"]).dt.days.clip(lower=0).to_numpy(dtype=float)
+    w = np.exp2(-age / half_life_days)
+    recent["_w"] = w
+    recent["_wpodium"] = w * recent["podium"].to_numpy(dtype=float)
+    recent["_wpoints"] = w * recent["points"].to_numpy(dtype=float)
+    grouped = recent.groupby(group_cols, sort=False)[["_w", "_wpodium", "_wpoints"]].sum()
+    eff_n = grouped["_w"]
+    return eff_n, grouped["_wpodium"] / eff_n, grouped["_wpoints"] / eff_n
+
+
+def surface_form(target, history):
+    surface_history = history.dropna(subset="surface")
+    by_driver = ["driver_id", "surface"]
+    by_team = ["team", "surface"]
+    cutoff = target["cutoff_date"].iloc[0]
+    driver_n_s, driver_pod_s, driver_pts_s = _exp_decay_stats(surface_history, by_driver, cutoff, 270.0, 16)
+    team_n_s, team_pod_s, team_pts_s = _exp_decay_stats(
+        surface_history.dropna(subset="team"), by_team, cutoff, 365.0, 32)
+    surface = surface_history.groupby("surface", sort=False).tail(100).groupby("surface", sort=False)
+    driver_key = pd.MultiIndex.from_frame(target[by_driver])
+    team_key = pd.MultiIndex.from_frame(target[by_team])
+    driver_n = driver_n_s.reindex(driver_key, fill_value=0.0).to_numpy()
+    team_n = team_n_s.reindex(team_key, fill_value=0.0).to_numpy()
+    for signal, recent, d_stat, t_stat in (
+        ("podium", "form_baseline", driver_pod_s, team_pod_s),
+        ("points", "points_baseline", driver_pts_s, team_pts_s),
+    ):
+        overall = target[recent].to_numpy(dtype=float)
+        series_prior = target.surface.map(surface[signal].mean()).fillna(history[signal].mean()).fillna(target[recent])
+        team_mean = t_stat.reindex(team_key).fillna(0.0).to_numpy()
+        team_prior = (team_n * team_mean + 6.0 * series_prior.to_numpy(dtype=float)) / (team_n + 6.0)
+        driver_mean = d_stat.reindex(driver_key).fillna(0.0).to_numpy()
+        mixed_prior = 0.65 * overall + 0.35 * team_prior
+        pooled = (driver_n * driver_mean + 4.5 * mixed_prior) / (driver_n + 4.5)
+        target[f"surface_form_{signal}"] = np.where(target.surface.eq("(unknown)"), overall, pooled)
+
+
+def feature_rows(entries, history):
+    """The caller supplies only results published before the forecast cutoff."""
+    target = entries.copy()
+    for column in (*CATEGORIES, *EVENT_VALUES):
+        if column not in target:
+            target[column] = np.nan
+    for column in CATEGORIES:
+        target[column] = target[column].astype("string").fillna("(unknown)").astype(object)
+    target["field_size"] = target.groupby(["season", "round"]).driver_id.transform("size")
+    # A completed race with an unclassified driver is a poor performance, not a missing form observation.
+    prior = history.copy()
+    sizes = prior.groupby(["season", "round"]).driver_id.transform("size")
+    prior["quality"] = (1 - (prior.finish - 1) / sizes).clip(0, 1).fillna(0)
+    prior["win"] = prior.finish.eq(1)
+    short = prior.groupby("driver_id", sort=False).tail(6)
+    long = prior.groupby("driver_id", sort=False).tail(16)
+    this_season = prior[prior.season.eq(target.season.iloc[0])]
+    latest = prior.drop_duplicates("driver_id", keep="last").set_index("driver_id")
+    target["starts"] = target.driver_id.map(prior.groupby("driver_id").size()).fillna(0)
+    target["days_since_race"] = (target.cutoff_date - target.driver_id.map(latest.event_date)).dt.days
+    target["season_starts"] = target.driver_id.map(this_season.groupby("driver_id").size()).fillna(0)
+    target["last_quality"] = target.driver_id.map(latest.quality)
+    for prefix, sample, signals in (
+        ("career", prior, ("quality",)), ("season", this_season, ("points", "podium")),
+        ("recent", short, ("points", "podium", "quality", "win")),
+        ("long", long, ("points", "podium", "quality")),
+    ):
+        for signal in signals:
+            target[f"{prefix}_{signal}"] = target.driver_id.map(grouped_mean(sample, "driver_id", signal))
+    team = prior.dropna(subset="team").assign(team=lambda rows: rows.team.astype(str)).groupby("team", sort=False).tail(16)
+    for signal in ("points", "quality", "podium"):
+        target[f"team_{signal}"] = target.team.map(grouped_mean(team, "team", signal))
+    terrain = "surface" if target.series.iloc[0] == "wrc" else "course_type"
+    for key, prefix, signals in ((terrain, "track", ("points", "quality")),
+                                  ("circuit", "circuit", ("quality",))):
+        reference = prior.dropna(subset=key).assign(**{key: lambda rows: rows[key].astype(str)})
+        reference = reference.groupby(["driver_id", key], sort=False).tail(12)
+        index = pd.MultiIndex.from_frame(target[["driver_id", key]])
+        for signal in signals:
+            values = reference.groupby(["driver_id", key])[signal].mean()
+            target[f"{prefix}_{signal}"] = values.reindex(index).to_numpy()
+    target["opponent_quality"] = target.groupby(["season", "round"]).recent_quality.transform("mean")
+    target["field_quality_rank"] = target.groupby(["season", "round"]).recent_quality.rank(ascending=False, pct=True)
+    target["field_points_rank"] = target.groupby(["season", "round"]).recent_points.rank(ascending=False, pct=True)
+    target["field_podium_rank"] = target.groupby(["season", "round"]).recent_podium.rank(ascending=False, pct=True)
+    if not long.empty:
+        cutoff_ts = target["cutoff_date"].iloc[0]
+        exp_frame = long.copy()
+        exp_age = (cutoff_ts - exp_frame["event_date"]).dt.days.clip(lower=0).to_numpy(dtype=float)
+        exp_rank = exp_frame.groupby("driver_id", sort=False).cumcount(ascending=False).to_numpy(dtype=float)
+        exp_w = np.exp2(-exp_rank / 4.0 - exp_age / 240.0)
+        exp_frame["_w"] = exp_w
+        for sig in ("points", "podium", "quality"):
+            exp_frame[f"_w_{sig}"] = exp_w * exp_frame[sig].to_numpy(dtype=float)
+        exp_sum = exp_frame.groupby("driver_id", sort=False)[["_w", "_w_points", "_w_podium", "_w_quality"]].sum()
+        for sig in ("points", "podium", "quality"):
+            target[f"exp_{sig}"] = target.driver_id.map(exp_sum[f"_w_{sig}"] / exp_sum["_w"])
+    else:
+        for sig in ("points", "podium", "quality"):
+            target[f"exp_{sig}"] = np.nan
+    field_pts_mean = target.groupby(["season", "round"]).recent_points.transform("mean")
+    target["field_points_edge"] = target.recent_points - field_pts_mean
+    target["field_quality_edge"] = target.recent_quality - target.opponent_quality
+    target["team_points_edge"] = target.recent_points - target.team_points
+    field_prior = 3 / target.field_size
+    target["form_baseline"] = target.recent_podium.fillna(target.team_podium).fillna(field_prior)
+    target["points_baseline"] = target.recent_points.fillna(target.team_points).fillna(prior.points.mean()).fillna(0)
+    if target.series.iloc[0] == "wrc":
+        surface_form(target, prior)
+    if target.series.iloc[0] == "nascar":
+        prior_in_season = this_season.groupby("driver_id").points.max()
+        target["cup_eligible"] = target.driver_id.map(prior_in_season).fillna(1).gt(0)
+        if "points_eligible" in target:
+            target["cup_eligible"] = target.points_eligible.fillna(target.cup_eligible).astype(bool)
+    return target
+
+
+def build_features(results):
+    return pd.concat([feature_rows(group, results[results.event_date < cutoff])
+                      for (_, cutoff), group in results.groupby(["season", "cutoff_date"], sort=True)],
+                     ignore_index=True)
+
+
+def make_preprocessor(frame, method, *, use_pit_boost=False):
+    categories = [column for column in CATEGORIES if frame[column].nunique() > 1]
+    numeric = [column for column in FEATURES if column not in CATEGORIES and frame[column].notna().any()]
+    if not use_pit_boost and "pit_boost" in numeric:
+        numeric.remove("pit_boost")
+    if method == "mlp":
+        numeric_pipe = make_pipeline(SimpleImputer(strategy="median"), StandardScaler(),
+                                     FunctionTransformer(np.clip, kw_args={"a_min": -4.0, "a_max": 4.0}))
+    else:
+        numeric_pipe = SimpleImputer(strategy="median", add_indicator=True)
+    return ColumnTransformer([("category", OneHotEncoder(handle_unknown="ignore", min_frequency=3), categories),
+                              ("numeric", numeric_pipe, numeric)])
+
+
+def fit_family(frame, method, seed=21):
+    prep = make_preprocessor(frame, method, use_pit_boost=method == PIT_BOOST)
+    scale = SCALES[frame.series.iloc[0]]
+    baseline_pts = frame.points_baseline.to_numpy(dtype=float)
+    residual_points = (frame.points.to_numpy(dtype=float) - baseline_pts) / scale
+    regression_mean = None
+    if method == "random_forest":
+        settings = dict(n_estimators=140, min_samples_leaf=8, max_features=0.75, random_state=seed, n_jobs=2)
+        classification, regression = RandomForestClassifier(**settings), RandomForestRegressor(**settings)
+    elif method in ("lightgbm", PIT_BOOST):
+        common = dict(n_estimators=140, learning_rate=0.035, num_leaves=11, min_child_samples=20,
+                      feature_fraction=0.85, subsample=0.85, subsample_freq=1,
+                      reg_lambda=2.5, random_state=seed, n_jobs=2, verbosity=-1)
+        classification = LGBMClassifier(reg_alpha=0.2, **common)
+        regression = LGBMRegressor(objective="regression_l1", reg_alpha=0.5, **common)
+        regression_mean = LGBMRegressor(objective="regression", reg_alpha=0.2, **common)
+    elif method == "mlp":
+        settings = dict(hidden_layer_sizes=(24, 12), alpha=1.2, batch_size=128, max_iter=150,
+                        learning_rate_init=0.002, early_stopping=True, validation_fraction=0.15,
+                        n_iter_no_change=14, random_state=seed)
+        classification, regression = MLPClassifier(**settings), MLPRegressor(**settings)
+    else:
+        raise ValueError(f"Unsupported family {method}.")
+    matrix = prep.fit_transform(frame)
+    with threadpool_limits(limits=2):
+        classification.fit(matrix, frame.podium)
+        regression.fit(matrix, residual_points)
+        if regression_mean is not None:
+            regression_mean.fit(matrix, residual_points)
+    return prep, classification, regression, regression_mean, scale, True
+
+
+def family_predict(bundle, frame, *, for_season=False):
+    if len(bundle) == 6:
+        prep, classifier, regressor, mean_regressor, scale, residual_mode = bundle
+    elif len(bundle) == 5:
+        prep, classifier, regressor, scale, residual_mode = bundle
+        mean_regressor = None
+    else:
+        prep, classifier, regressor, scale = bundle
+        mean_regressor, residual_mode = None, False
+    active_regressor = mean_regressor if (for_season and mean_regressor is not None) else regressor
+    matrix = prep.transform(frame)
+    with threadpool_limits(limits=2):
+        # Keeping the same ndarray/sparse representation used for fitting also serves unknown categories.
+        if isinstance(classifier, LGBMClassifier):
+            probability = classifier.booster_.predict(matrix, num_threads=2)
+            points = active_regressor.booster_.predict(matrix, num_threads=2)
+        else:
+            probability = classifier.predict_proba(matrix)[:, 1]
+            points = active_regressor.predict(matrix)
+    if residual_mode:
+        predicted_points = frame.points_baseline.to_numpy(dtype=float) + points * scale
+    else:
+        predicted_points = points * scale
+    return np.clip(probability, 0.001, 0.999), np.clip(predicted_points, 0, scale)
+
+
+def fit_nascar_joint(frame):
+    prep = make_preprocessor(frame, "lightgbm")
+    transformed = prep.fit_transform(frame)
+    finish = (0.5 - (frame.finish.fillna(frame.field_size) - 1) / frame.field_size) * 3
+    available = frame.stage_points.notna()
+    settings = dict(n_estimators=120, learning_rate=0.04, num_leaves=15, min_child_samples=18,
+                    reg_lambda=1.0, random_state=21, n_jobs=2, verbosity=-1)
+    finishing = LGBMRegressor(**settings).fit(transformed, finish)
+    stage = LGBMRegressor(**settings).fit(transformed[available.to_numpy()], frame.loc[available, "stage_points"] / 5)
+    return prep, finishing, stage
+
+
+def joint_strengths(bundle, frame):
+    prep, finish, stage = bundle
+    transformed = prep.transform(frame)
+    return finish.booster_.predict(transformed, num_threads=2), stage.booster_.predict(transformed, num_threads=2)
+
+
+def joint_race_prediction(bundle, frame, trials=500):
+    finishing, stage = joint_strengths(bundle, frame)
+    p, points = np.zeros(len(frame)), np.zeros(len(frame))
+    for (year, round_no), indices in frame.groupby(["season", "round"], sort=False).indices.items():
+        field = frame.iloc[indices]
+        rng = np.random.default_rng(int(year) * 100 + int(round_no))
+        present = np.ones((trials, len(field)), dtype=bool)
+        finalists = field.cup_finalist.to_numpy() if "cup_finalist" in field else None
+        race = sample_cup_race(year, round_no, field.event.iloc[0], finishing[indices], stage[indices], present,
+                               field.cup_eligible.to_numpy(), rng, finalists=finalists)
+        p[indices] = ((race.finishes > 0) & (race.finishes <= 3)).mean(axis=0)
+        points[indices] = race.points.mean(axis=0)
+    return p, points
+
+
+def forecast_values(bundles, frame, weights, anchor=None, *, coherent=True, for_season=False):
+    values = {method: family_predict(bundle, frame, for_season=for_season)
+              for method, bundle in bundles.items() if method != JOINT}
+    if JOINT in bundles:
+        values[JOINT] = joint_race_prediction(bundles[JOINT], frame)
+    values[BASELINE] = (frame.form_baseline.to_numpy(), frame.points_baseline.to_numpy())
+    if "surface_form_podium" in frame:
+        values[SURFACE_FORM] = (frame.surface_form_podium.to_numpy(), frame.surface_form_points.to_numpy())
+    if {"lightgbm", "mlp"}.issubset(values):
+        values["hybrid"] = tuple(w * a + (1 - w) * b for w, a, b in
+                                 zip(weights, values["lightgbm"], values["mlp"], strict=True))
+    if anchor is not None:
+        values[ANCHORED] = tuple(weight * values[model][i] + (1 - weight) * values[BASELINE][i]
+                                 for i, (model, weight) in enumerate(anchor))
+    if not coherent:
+        return values
+    return {method: (reconcile_podium(frame, probability), points)
+            for method, (probability, points) in values.items()}
+
+
+def point_error(expected, actual):
+    return float(np.abs(np.asarray(expected) - np.asarray(actual)).mean())
+
+
+def hit_rate(frame, probability, points):
+    ranks = frame.assign(probability=probability, prediction=points).sort_values(
+        ["season", "round", "probability", "prediction", "driver_id"], ascending=[True, True, False, False, True])
+    return float(ranks.groupby(["season", "round"], sort=False).head(3).podium.mean())
+
+
+def choose_weights(validation):
+    # Score only predictions made by a model fitted on earlier seasons.
+    candidates = (0.25, 0.5, 0.75, 0.9, 1.0)
+    classifier = min(candidates, key=lambda w: (
+        np.square(validation.podium - reconcile_podium(
+            validation, w * validation.lightgbm_p + (1 - w) * validation.mlp_p)).mean(), abs(w - 0.5)))
+    regressor = min(candidates, key=lambda w: (
+        point_error(w * validation.lightgbm_pts + (1 - w) * validation.mlp_pts, validation.points), abs(w - 0.5)))
+    return classifier, regressor
+
+
+def choose_anchor(validation):
+    candidates = [(method, weight) for method in METHODS[:3] for weight in (0.15, 0.35, 0.6)]
+    classifier = min(candidates, key=lambda item: np.square(
+        validation.podium - reconcile_podium(validation, item[1] * validation[f"{item[0]}_p"]
+                                            + (1 - item[1]) * validation[f"{BASELINE}_p"])).mean())
+    regressor = min(candidates, key=lambda item: point_error(
+        item[1] * validation[f"{item[0]}_pts"] + (1 - item[1]) * validation[f"{BASELINE}_pts"], validation.points))
+    return classifier, regressor
