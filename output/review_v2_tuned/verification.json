@@ -1,0 +1,106 @@
+{
+  "cli_checks": [
+    {
+      "mode": "race",
+      "series": "f1",
+      "year": 2026,
+      "drivers": 22,
+      "podium": [
+        "recent_form"
+      ],
+      "points": [
+        "lightgbm_residual_l1"
+      ]
+    },
+    {
+      "mode": "race-grid",
+      "series": "f1",
+      "year": 2026,
+      "drivers": 22,
+      "podium": [
+        "grid_logit"
+      ],
+      "points": [
+        "grid_rank"
+      ]
+    },
+    {
+      "mode": "race",
+      "series": "wrc",
+      "year": 2026,
+      "drivers": 11,
+      "podium": [
+        "wrc_surface_form"
+      ],
+      "points": [
+        "form_blend"
+      ]
+    },
+    {
+      "mode": "race",
+      "series": "formula_e",
+      "year": 2026,
+      "drivers": 20,
+      "podium": [
+        "recent_form"
+      ],
+      "points": [
+        "lightgbm_l1"
+      ]
+    },
+    {
+      "mode": "race-grid",
+      "series": "formula_e",
+      "year": 2026,
+      "drivers": 20,
+      "podium": [
+        "grid_logit"
+      ],
+      "points": [
+        "grid_rank"
+      ]
+    },
+    {
+      "mode": "race",
+      "series": "nascar",
+      "year": 2026,
+      "drivers": 45,
+      "podium": [
+        "recent_form"
+      ],
+      "points": [
+        "lightgbm_l1"
+      ]
+    },
+    {
+      "mode": "race-grid",
+      "series": "nascar",
+      "year": 2026,
+      "drivers": 45,
+      "podium": [
+        "grid_logit"
+      ],
+      "points": [
+        "grid_rank"
+      ]
+    },
+    {
+      "mode": "season",
+      "series": "nascar",
+      "year": 2026,
+      "rows": 56,
+      "same_as_review_v2": true
+    },
+    {
+      "mode": "race",
+      "series": "formula_e",
+      "year": 2027,
+      "drivers": 22,
+      "points": [
+        "lightgbm_l1"
+      ]
+    }
+  ],
+  "race_points_cutoffs_verified": true,
+  "grid_model_weights_match_review_v2": true
+}

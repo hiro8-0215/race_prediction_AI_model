@@ -6,9 +6,10 @@ import joblib
 import numpy as np
 import pandas as pd
 
+from addons import DEFAULT_ADDONS_DIR, add_grid_addon_features, attach_addons
 from grid_update import GRID_SERIES, field_grid, grid_coverage, grid_forecasts
 from interval_calibration import adjust_bands
-from model_training import ANCHORED, BASELINE, METHODS, PIT_BOOST, SURFACE_FORM, feature_rows, forecast_values
+from model_training import ANCHORED, BASELINE, LINEAR, METHODS, PIT_BOOST, SURFACE_FORM, feature_rows, forecast_values
 from nascar_race import JOINT
 from podium import reconcile_podium
 from published_inputs import DEFAULT_INPUTS, event_revisions, grid_at, load_publications, roster_at
@@ -169,17 +170,23 @@ def race_predictions(artifact, method, future, history, grid=None, rating=None):
         result = estimates(artifact, method, feature_rows(entries, historical))
         if grid is not None:
             selection = grid["selection"]
-            features = field_grid(entries, rating_features(entries, historical))
-            estimates_by_method = grid_forecasts(grid["model"], entries, features)
+            base_features = field_grid(entries, rating_features(entries, historical))
+            base_est = grid_forecasts(grid["model"], entries, base_features)
+            addon_est = None
+            if grid.get("addon_model") is not None:
+                addon_features = add_grid_addon_features(entries, historical, base_features)
+                addon_est = grid_forecasts(grid["addon_model"], entries, addon_features)
             if selection["use_grid_podium"]:
                 choice = selection.get("podium_method", selection["method"])
-                probability, points = estimates_by_method[choice]
+                source_est = addon_est if (selection.get("podium_use_addons") and addon_est is not None) else base_est
+                probability, points = source_est[choice]
                 result["probability"] = probability
                 result["podium_model"] = choice
                 result["podium_tiebreak"] = points
             if selection["use_grid_points"]:
                 choice = selection.get("points_method", selection["method"])
-                result["predicted_points"] = estimates_by_method[choice][1]
+                source_est = addon_est if (selection.get("points_use_addons") and addon_est is not None) else base_est
+                result["predicted_points"] = source_est[choice][1]
                 result["points_model"] = choice
         if rating is not None:
             choices = rating["choices"]
@@ -216,7 +223,9 @@ def main():
     parser.add_argument("--rating-models", type=Path,
                         help="Optional pre-race rating artifacts from improve_model.py.")
     parser.add_argument("--intervals", type=Path)
-    parser.add_argument("--method", choices=("selected", BASELINE, *METHODS, ANCHORED, RANKER, SURFACE_FORM, JOINT, PIT_BOOST), default="selected")
+    parser.add_argument("--method", choices=("selected", BASELINE, *METHODS, LINEAR, ANCHORED, RANKER, SURFACE_FORM, JOINT, PIT_BOOST), default="selected")
+    parser.add_argument("--addons", type=Path, default=DEFAULT_ADDONS_DIR)
+    parser.add_argument("--no-addons", action="store_true")
     parser.add_argument("--output", type=Path, default=Path("output/prediction.csv"))
     parser.add_argument("--trials", type=int, default=250)
     args = parser.parse_args()
@@ -252,6 +261,10 @@ def main():
     default_history = Path("data/races_with_history.csv" if wider else "data/races.csv")
     history = read_results(args.history or default_history)
     history = history[history.series == s]
+    if not args.no_addons and args.addons.exists():
+        history = attach_addons(history, args.addons)
+        if args.mode != "season":
+            future = attach_addons(future, args.addons)
     publications = load_publications(args.published_inputs)
     if args.require_published_field and args.mode == "season":
         parser.error("Use --require-published-field with a race mode.")

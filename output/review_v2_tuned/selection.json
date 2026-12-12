@@ -1,0 +1,56 @@
+{
+  "points": [
+    {
+      "series": "f1",
+      "reference": "recent_form",
+      "method": "lightgbm_residual_l1",
+      "promoted": true,
+      "selection_through": 2025,
+      "replay_season": 2026
+    },
+    {
+      "series": "wrc",
+      "reference": "form_blend",
+      "method": "form_blend",
+      "promoted": false,
+      "selection_through": 2025,
+      "replay_season": 2026
+    },
+    {
+      "series": "formula_e",
+      "reference": "recent_form",
+      "method": "lightgbm_l1",
+      "promoted": true,
+      "selection_through": 2025,
+      "replay_season": 2026
+    },
+    {
+      "series": "nascar",
+      "reference": "random_forest",
+      "method": "lightgbm_l1",
+      "promoted": true,
+      "selection_through": 2025,
+      "replay_season": 2026
+    }
+  ],
+  "grid_podium": [
+    {
+      "series": "f1",
+      "reference": "grid_order",
+      "method": "grid_logit",
+      "selection_through": 2025
+    },
+    {
+      "series": "formula_e",
+      "reference": "grid_order",
+      "method": "grid_logit",
+      "selection_through": 2025
+    },
+    {
+      "series": "nascar",
+      "reference": "prerace_selected",
+      "method": "grid_logit",
+      "selection_through": 2025
+    }
+  ]
+}

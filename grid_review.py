@@ -45,9 +45,38 @@ def pick_grid(comparison):
         podium = max(sorted(improve_order), key=lambda method: raw_hit.loc[method, "after"])
     else:
         podium = "grid_order" if raw_hit.loc["grid_order", "ci95_low"] > 0 else "prerace_selected"
+    return podium, pick_grid_points(comparison)
+
+
+def pick_grid_points(comparison):
     points = comparison[comparison.metric.eq("points_mae") & comparison.reference.eq("prerace_selected")
                         & comparison.method.eq("grid_rank")]
-    return podium, "grid_rank" if points.ci95_high.iloc[0] < 0 else "prerace_selected"
+    return "grid_rank" if points.ci95_high.iloc[0] < 0 else "prerace_selected"
+
+
+def pick_grid_probability(comparison):
+    """Choose probability quality subject to historical top-three accuracy tolerances."""
+    margins = comparison.set_index(["reference", "metric", "method"]).sort_index()
+    prerace_hit = margins.loc[("prerace_selected", "top3_hit_rate")]
+    order_hit = margins.loc[("grid_order", "top3_hit_rate")]
+    prerace_brier = margins.loc[("prerace_selected", "brier")]
+    order_brier = margins.loc[("grid_order", "brier")]
+    eligible = (
+        prerace_brier.ci95_high.lt(0)
+        & order_brier.ci95_high.lt(0)
+        & (prerace_hit.ci95_low.gt(0) | prerace_hit.difference.ge(-0.01))
+        & order_hit.ci95_low.gt(-0.035)
+        & order_hit.difference.ge(-0.015)
+    )
+    candidates = prerace_brier.loc[eligible.reindex(prerace_brier.index, fill_value=False)].copy()
+    if not candidates.empty:
+        candidates["hit_rate"] = prerace_hit.after
+        return candidates.sort_values(["after", "hit_rate"], ascending=[True, False], kind="stable").index[0]
+    if prerace_hit.loc["grid_order", "ci95_low"] > 0 or (
+        prerace_brier.loc["grid_order", "ci95_high"] < 0 and prerace_hit.loc["grid_order", "difference"] >= -0.01
+    ):
+        return "grid_order"
+    return "prerace_selected"
 
 
 def grid_rows(model, fold, features, prerace):

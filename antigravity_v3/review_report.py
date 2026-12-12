@@ -7,6 +7,7 @@ from pathlib import Path
 import joblib
 import pandas as pd
 
+from addons import DEFAULT_ADDONS_DIR, attach_addons
 from grid_review import prerace_rows
 from model_training import BASELINE, PIT_BOOST
 from podium import reconcile_podium
@@ -174,10 +175,14 @@ def main():
     parser.add_argument("--root", type=Path, default=Path("output/review_v3"))
     parser.add_argument("--previous", type=Path, default=Path("output"))
     parser.add_argument("--data", type=Path, default=Path("data/races.csv"))
+    parser.add_argument("--addons", type=Path, default=DEFAULT_ADDONS_DIR)
+    parser.add_argument("--no-addons", action="store_true")
     args = parser.parse_args()
     root = args.root
     publications = load_publications()
     data = event_revisions(read_results(args.data), publications)
+    if not args.no_addons and args.addons.exists():
+        data = attach_addons(data, args.addons)
     old_race = read_csv(args.previous / "race_predictions.csv")
     old_season = read_csv(args.previous / "season_predictions.csv")
     settings = json.loads((args.previous / "selection.json").read_text(encoding="utf-8"))

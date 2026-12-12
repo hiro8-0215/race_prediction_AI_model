@@ -33,7 +33,7 @@
     "season": 2021,
     "race_choices": {
       "podium": "form_blend",
-      "points": "lightgbm"
+      "points": "hybrid"
     },
     "season_choice": "recent_form",
     "season_choices": {
@@ -42,8 +42,8 @@
       "rank": "recent_form"
     },
     "weights": [
-      0.9,
-      0.9
+      0.75,
+      0.5
     ],
     "anchor": [
       [
@@ -51,7 +51,7 @@
         0.6
       ],
       [
-        "lightgbm",
+        "mlp",
         0.6
       ]
     ],
@@ -63,26 +63,26 @@
     "series": "nascar",
     "season": 2022,
     "race_choices": {
-      "podium": "form_blend",
-      "points": "lightgbm"
+      "podium": "linear",
+      "points": "hybrid"
     },
-    "season_choice": "recent_form",
+    "season_choice": "lightgbm",
     "season_choices": {
-      "earned_points": "recent_form",
-      "championship_points": "recent_form",
-      "rank": "recent_form"
+      "earned_points": "lightgbm",
+      "championship_points": "hybrid",
+      "rank": "mlp"
     },
     "weights": [
-      0.9,
-      0.9
+      0.75,
+      0.5
     ],
     "anchor": [
       [
-        "random_forest",
+        "linear",
         0.6
       ],
       [
-        "lightgbm",
+        "mlp",
         0.6
       ]
     ],
@@ -95,18 +95,18 @@
     "series": "nascar",
     "season": 2023,
     "race_choices": {
-      "podium": "form_blend",
-      "points": "lightgbm"
+      "podium": "linear",
+      "points": "hybrid"
     },
-    "season_choice": "hybrid",
+    "season_choice": "linear",
     "season_choices": {
-      "earned_points": "hybrid",
-      "championship_points": "mlp",
-      "rank": "recent_form"
+      "earned_points": "linear",
+      "championship_points": "nascar_joint",
+      "rank": "nascar_joint"
     },
     "weights": [
       0.75,
-      1.0
+      0.75
     ],
     "anchor": [
       [
@@ -114,7 +114,7 @@
         0.6
       ],
       [
-        "lightgbm",
+        "random_forest",
         0.6
       ]
     ],
@@ -128,18 +128,18 @@
     "series": "nascar",
     "season": 2024,
     "race_choices": {
-      "podium": "form_blend",
-      "points": "lightgbm"
+      "podium": "linear",
+      "points": "hybrid"
     },
-    "season_choice": "hybrid",
+    "season_choice": "linear",
     "season_choices": {
-      "earned_points": "hybrid",
-      "championship_points": "mlp",
+      "earned_points": "linear",
+      "championship_points": "nascar_joint",
       "rank": "nascar_joint"
     },
     "weights": [
       0.75,
-      1.0
+      0.75
     ],
     "anchor": [
       [
@@ -162,18 +162,18 @@
     "series": "nascar",
     "season": 2025,
     "race_choices": {
-      "podium": "form_blend",
+      "podium": "linear",
       "points": "lightgbm"
     },
-    "season_choice": "hybrid",
+    "season_choice": "linear",
     "season_choices": {
-      "earned_points": "hybrid",
-      "championship_points": "mlp",
+      "earned_points": "linear",
+      "championship_points": "nascar_joint",
       "rank": "nascar_joint"
     },
     "weights": [
       0.75,
-      1.0
+      0.75
     ],
     "anchor": [
       [

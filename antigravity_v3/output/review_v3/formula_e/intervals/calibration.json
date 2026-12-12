@@ -1,7 +1,7 @@
 [
   {
     "series": "formula_e",
-    "method": "form_blend",
+    "method": "linear",
     "calibrated_through": 2025,
     "artifact_version": 3,
     "residual_validation_years": [
@@ -12,7 +12,7 @@
       2024,
       2025
     ],
-    "padding_per_sqrt_round": 5.201395960667448,
+    "padding_per_sqrt_round": 5.464370354505341,
     "nominal_coverage": 0.8
   }
 ]

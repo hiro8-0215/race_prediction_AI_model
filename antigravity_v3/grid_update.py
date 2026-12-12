@@ -41,7 +41,8 @@ def field_grid(entries, base):
 
 
 def grid_forecasts(bundle, entries, features):
-    values = features[list(GRID_COLUMNS)].to_numpy(dtype=float)
+    columns = list(bundle.get("columns", GRID_COLUMNS))
+    values = features[columns].to_numpy(dtype=float)
     prior = features.points_recent.to_numpy()
     with threadpool_limits(limits=2):
         logistic = bundle["logistic"].decision_function(values)

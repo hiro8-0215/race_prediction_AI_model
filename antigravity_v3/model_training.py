@@ -1,18 +1,22 @@
 import numpy as np
 import pandas as pd
 from lightgbm import LGBMClassifier, LGBMRegressor
+from scipy.special import expit
 from sklearn.compose import ColumnTransformer
 from sklearn.ensemble import RandomForestClassifier, RandomForestRegressor
 from sklearn.impute import SimpleImputer
+from sklearn.linear_model import HuberRegressor, LogisticRegression, Ridge
 from sklearn.neural_network import MLPClassifier, MLPRegressor
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import FunctionTransformer, OneHotEncoder, StandardScaler
 from threadpoolctl import threadpool_limits
 
+from addons import PRERACE_ADDON_FEATURES, add_prerace_addon_features
 from nascar_race import JOINT, sample_cup_race
 from podium import reconcile_podium
 
 METHODS = ("random_forest", "lightgbm", "mlp", "hybrid")
+LINEAR = "linear"
 BASELINE = "recent_form"
 ANCHORED = "form_blend"
 SURFACE_FORM = "wrc_surface_form"
@@ -20,6 +24,7 @@ PIT_BOOST = "lightgbm_pit_boost"
 CATEGORIES = ("driver_id", "team", "vehicle_make", "vehicle_model", "vehicle_generation", "circuit",
               "course_type", "surface", "scoring_format", "playoff_phase")
 EVENT_VALUES = ("distance_km", "course_length_km", "turns_per_km", "has_sprint", "pit_boost")
+CORE_ELO_FEATURES = ("core_elo_fast", "core_elo_slow", "core_elo_terrain", "core_elo_edge")
 FEATURES = [*CATEGORIES, *EVENT_VALUES, "starts", "days_since_race", "season_starts",
             "season_points", "season_podium", "career_quality", "recent_points", "recent_podium", "recent_quality",
             "recent_win", "last_quality", "long_points", "long_podium", "long_quality",
@@ -28,6 +33,7 @@ FEATURES = [*CATEGORIES, *EVENT_VALUES, "starts", "days_since_race", "season_sta
             "circuit_quality", "team_points", "team_quality", "team_podium", "opponent_quality", "field_quality_rank",
             "field_points_rank", "field_podium_rank",
             "field_points_edge", "field_quality_edge", "team_points_edge",
+            *CORE_ELO_FEATURES, *PRERACE_ADDON_FEATURES,
             "form_baseline", "points_baseline"]
 SCALES = {"f1": 33, "wrc": 35, "formula_e": 29, "nascar": 80}
 
@@ -78,7 +84,52 @@ def surface_form(target, history):
         target[f"surface_form_{signal}"] = np.where(target.surface.eq("(unknown)"), overall, pooled)
 
 
-def feature_rows(entries, history):
+def _compute_core_elo(entries, history):
+    """Common Tier-0 Elo computed strictly from past finishing order (event_date < cutoff)."""
+    terrain_col = "surface" if entries.series.iloc[0] == "wrc" else "course_type"
+    source = history.sort_values(["event_date", "season", "round", "driver_id"])
+    races = iter(source.groupby(["event_date", "season", "round"], sort=False))
+    current = next(races, None)
+    tables = ({}, {}, {})
+
+    def read(tbl, key, date, half_life):
+        val, then = tbl.get(key, (0.0, date))
+        return val * np.exp2(-(date - then).days / half_life)
+
+    def update(race):
+        date = race.event_date.iloc[0]
+        codes = race.driver_id.to_numpy()
+        finish = race.finish.to_numpy(dtype=float)
+        terr = str(race[terrain_col].iloc[0]) if terrain_col in race and pd.notna(race[terrain_col].iloc[0]) else "unknown"
+        place = np.where(np.isfinite(finish) & (finish > 0), finish, len(race) + 1)
+        observed = (place[:, None] < place[None, :]) + 0.5 * (place[:, None] == place[None, :])
+        for tbl, keys, rate, life in zip(tables, (codes, codes, [(c, terr) for c in codes]),
+                                         (1.05, 0.44, 0.85), (155.0, 430.0, 380.0), strict=True):
+            prior = np.array([read(tbl, key, date, life) for key in keys])
+            diff = observed - expit(prior[:, None] - prior[None, :])
+            updated = prior + rate * diff.sum(axis=1) / max(len(race) - 1, 1)
+            for key, value in zip(keys, updated, strict=True):
+                tbl[key] = (float(value), date)
+
+    out = pd.DataFrame(index=entries.index, columns=["core_elo_fast", "core_elo_slow", "core_elo_terrain"], dtype=float)
+    for cutoff, grp in entries.groupby("cutoff_date", sort=True):
+        while current is not None and current[0][0] < cutoff:
+            update(current[1])
+            current = next(races, None)
+        terr_series = grp[terrain_col].astype("string").fillna("unknown") if terrain_col in grp else pd.Series("unknown", index=grp.index)
+        vals = [
+            (read(tables[0], did, cutoff, 155.0),
+             read(tables[1], did, cutoff, 430.0),
+             read(tables[2], (did, str(terr)), cutoff, 380.0))
+            for did, terr in zip(grp.driver_id, terr_series, strict=True)
+        ]
+        out.loc[grp.index, ["core_elo_fast", "core_elo_slow", "core_elo_terrain"]] = vals
+    grp_key = [entries.season, entries["round"]]
+    out["core_elo_edge"] = out["core_elo_fast"] - out["core_elo_fast"].groupby(grp_key).transform("mean")
+    return out
+
+
+def feature_rows(entries, history, *, precomputed_elo=None):
     """The caller supplies only results published before the forecast cutoff."""
     target = entries.copy()
     for column in (*CATEGORIES, *EVENT_VALUES):
@@ -145,6 +196,14 @@ def feature_rows(entries, history):
     field_prior = 3 / target.field_size
     target["form_baseline"] = target.recent_podium.fillna(target.team_podium).fillna(field_prior)
     target["points_baseline"] = target.recent_points.fillna(target.team_points).fillna(prior.points.mean()).fillna(0)
+    if precomputed_elo is not None:
+        for col in CORE_ELO_FEATURES:
+            target[col] = precomputed_elo.loc[target.index, col].to_numpy()
+    else:
+        elo = _compute_core_elo(target, prior)
+        for col in CORE_ELO_FEATURES:
+            target[col] = elo[col].to_numpy()
+    add_prerace_addon_features(target, prior)
     if target.series.iloc[0] == "wrc":
         surface_form(target, prior)
     if target.series.iloc[0] == "nascar":
@@ -156,21 +215,24 @@ def feature_rows(entries, history):
 
 
 def build_features(results):
-    return pd.concat([feature_rows(group, results[results.event_date < cutoff])
+    elo = _compute_core_elo(results, results)
+    return pd.concat([feature_rows(group, results[results.event_date < cutoff], precomputed_elo=elo)
                       for (_, cutoff), group in results.groupby(["season", "cutoff_date"], sort=True)],
                      ignore_index=True)
 
 
 def make_preprocessor(frame, method, *, use_pit_boost=False):
     categories = [column for column in CATEGORIES if frame[column].nunique() > 1]
-    numeric = [column for column in FEATURES if column not in CATEGORIES and frame[column].notna().any()]
+    numeric = [column for column in FEATURES if column not in CATEGORIES and column in frame and frame[column].notna().any()]
     if not use_pit_boost and "pit_boost" in numeric:
         numeric.remove("pit_boost")
-    if method == "mlp":
+    if method in ("mlp", LINEAR):
         numeric_pipe = make_pipeline(SimpleImputer(strategy="median"), StandardScaler(),
                                      FunctionTransformer(np.clip, kw_args={"a_min": -4.0, "a_max": 4.0}))
     else:
         numeric_pipe = SimpleImputer(strategy="median", add_indicator=True)
+    if method == LINEAR:
+        return ColumnTransformer([("numeric", numeric_pipe, numeric)])
     return ColumnTransformer([("category", OneHotEncoder(handle_unknown="ignore", min_frequency=3), categories),
                               ("numeric", numeric_pipe, numeric)])
 
@@ -196,9 +258,15 @@ def fit_family(frame, method, seed=21):
                         learning_rate_init=0.002, early_stopping=True, validation_fraction=0.15,
                         n_iter_no_change=14, random_state=seed)
         classification, regression = MLPClassifier(**settings), MLPRegressor(**settings)
+    elif method == LINEAR:
+        classification = LogisticRegression(C=0.15, max_iter=500)
+        regression = HuberRegressor(alpha=25.0, max_iter=400)
+        regression_mean = Ridge(alpha=50.0)
     else:
         raise ValueError(f"Unsupported family {method}.")
     matrix = prep.fit_transform(frame)
+    if method == LINEAR and hasattr(matrix, "toarray"):
+        matrix = matrix.toarray()
     with threadpool_limits(limits=2):
         classification.fit(matrix, frame.podium)
         regression.fit(matrix, residual_points)
@@ -218,6 +286,8 @@ def family_predict(bundle, frame, *, for_season=False):
         mean_regressor, residual_mode = None, False
     active_regressor = mean_regressor if (for_season and mean_regressor is not None) else regressor
     matrix = prep.transform(frame)
+    if isinstance(classifier, LogisticRegression) and hasattr(matrix, "toarray"):
+        matrix = matrix.toarray()
     with threadpool_limits(limits=2):
         # Keeping the same ndarray/sparse representation used for fitting also serves unknown categories.
         if isinstance(classifier, LGBMClassifier):
@@ -308,7 +378,8 @@ def choose_weights(validation):
 
 
 def choose_anchor(validation):
-    candidates = [(method, weight) for method in METHODS[:3] for weight in (0.15, 0.35, 0.6)]
+    base_models = [m for m in (*METHODS[:3], LINEAR) if f"{m}_p" in validation]
+    candidates = [(method, weight) for method in base_models for weight in (0.15, 0.35, 0.6)]
     classifier = min(candidates, key=lambda item: np.square(
         validation.podium - reconcile_podium(validation, item[1] * validation[f"{item[0]}_p"]
                                             + (1 - item[1]) * validation[f"{BASELINE}_p"])).mean())

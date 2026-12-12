@@ -1,0 +1,196 @@
+[
+  {
+    "series": "f1",
+    "season": 2020,
+    "race_choices": {
+      "podium": "recent_form",
+      "points": "recent_form"
+    },
+    "season_choice": "recent_form",
+    "season_choices": {
+      "earned_points": "recent_form",
+      "championship_points": "recent_form",
+      "rank": "recent_form"
+    },
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "anchor": [
+      [
+        "random_forest",
+        0.35
+      ],
+      [
+        "lightgbm",
+        0.35
+      ]
+    ],
+    "residual_validation_years": []
+  },
+  {
+    "series": "f1",
+    "season": 2021,
+    "race_choices": {
+      "podium": "form_blend",
+      "points": "recent_form"
+    },
+    "season_choice": "recent_form",
+    "season_choices": {
+      "earned_points": "recent_form",
+      "championship_points": "recent_form",
+      "rank": "recent_form"
+    },
+    "weights": [
+      1.0,
+      1.0
+    ],
+    "anchor": [
+      [
+        "lightgbm",
+        0.6
+      ],
+      [
+        "mlp",
+        0.15
+      ]
+    ],
+    "residual_validation_years": [
+      2020
+    ]
+  },
+  {
+    "series": "f1",
+    "season": 2022,
+    "race_choices": {
+      "podium": "form_blend",
+      "points": "recent_form"
+    },
+    "season_choice": "form_blend",
+    "season_choices": {
+      "earned_points": "form_blend",
+      "championship_points": "recent_form",
+      "rank": "mlp"
+    },
+    "weights": [
+      0.9,
+      1.0
+    ],
+    "anchor": [
+      [
+        "linear",
+        0.6
+      ],
+      [
+        "lightgbm",
+        0.6
+      ]
+    ],
+    "residual_validation_years": [
+      2020,
+      2021
+    ]
+  },
+  {
+    "series": "f1",
+    "season": 2023,
+    "race_choices": {
+      "podium": "linear",
+      "points": "lightgbm"
+    },
+    "season_choice": "recent_form",
+    "season_choices": {
+      "earned_points": "recent_form",
+      "championship_points": "recent_form",
+      "rank": "random_forest"
+    },
+    "weights": [
+      0.9,
+      1.0
+    ],
+    "anchor": [
+      [
+        "linear",
+        0.6
+      ],
+      [
+        "lightgbm",
+        0.6
+      ]
+    ],
+    "residual_validation_years": [
+      2020,
+      2021,
+      2022
+    ]
+  },
+  {
+    "series": "f1",
+    "season": 2024,
+    "race_choices": {
+      "podium": "linear",
+      "points": "lightgbm"
+    },
+    "season_choice": "recent_form",
+    "season_choices": {
+      "earned_points": "recent_form",
+      "championship_points": "recent_form",
+      "rank": "recent_form"
+    },
+    "weights": [
+      0.75,
+      1.0
+    ],
+    "anchor": [
+      [
+        "linear",
+        0.6
+      ],
+      [
+        "lightgbm",
+        0.6
+      ]
+    ],
+    "residual_validation_years": [
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  },
+  {
+    "series": "f1",
+    "season": 2025,
+    "race_choices": {
+      "podium": "linear",
+      "points": "lightgbm"
+    },
+    "season_choice": "recent_form",
+    "season_choices": {
+      "earned_points": "recent_form",
+      "championship_points": "recent_form",
+      "rank": "recent_form"
+    },
+    "weights": [
+      0.75,
+      1.0
+    ],
+    "anchor": [
+      [
+        "linear",
+        0.6
+      ],
+      [
+        "lightgbm",
+        0.6
+      ]
+    ],
+    "residual_validation_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
+  }
+]

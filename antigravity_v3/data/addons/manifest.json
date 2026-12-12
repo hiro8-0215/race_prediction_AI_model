@@ -1,0 +1,52 @@
+{
+  "f1": {
+    "file": "f1_addons.csv",
+    "rows": 3545,
+    "coverage_pct": {
+      "hist_dnf": 100.0,
+      "weekend_qualifying_pos": 98.5,
+      "weekend_quali_pct": 98.5,
+      "weekend_grid_penalty": 100.0,
+      "weekend_quali_gap_pct": 98.8,
+      "weekend_q3_reached": 99.7,
+      "weekend_fp_best_pct": 100.0,
+      "weekend_fp_mean_pct": 100.0,
+      "weekend_fp_gap_pct": 99.8
+    }
+  },
+  "wrc": {
+    "file": "wrc_addons.csv",
+    "rows": 1027,
+    "coverage_pct": {
+      "hist_dnf": 100.0,
+      "prerace_road_order": 100.0,
+      "prerace_road_order_pct": 100.0,
+      "prerace_gravel_sweep": 100.0,
+      "prerace_tarmac_clean": 100.0
+    }
+  },
+  "nascar": {
+    "file": "nascar_addons.csv",
+    "rows": 10930,
+    "coverage_pct": {
+      "hist_laps_led_share": 100.0,
+      "hist_dnf": 99.7,
+      "weekend_qualifying_pos": 87.3,
+      "weekend_quali_pct": 87.3,
+      "weekend_grid_penalty": 100.0,
+      "weekend_quali_gap_pct": 67.4,
+      "weekend_fp_best_pct": 67.0,
+      "hist_stage_points": 87.0
+    }
+  },
+  "formula_e": {
+    "file": "formula_e_addons.csv",
+    "rows": 2654,
+    "coverage_pct": {
+      "hist_dnf": 100.0,
+      "hist_racecraft_gain": 99.8,
+      "weekend_qualifying_pos": 99.8,
+      "weekend_quali_pct": 99.8
+    }
+  }
+}

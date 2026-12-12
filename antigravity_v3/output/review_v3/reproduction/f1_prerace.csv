@@ -1,23 +1,23 @@
 ﻿series,season,round,event,meeting,event_date,cutoff_date,driver_id,driver,predicted_top3,probability,predicted_points,podium_model,points_model
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,max-verstappen,Max Verstappen,True,0.7824796853693351,23.112957853204517,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,lando-norris,Lando Norris,True,0.6103482572788421,16.2979520618876,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,oscar-piastri,Oscar Piastri,True,0.4544645907169008,12.255891934275676,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,george-russell,George Russell,False,0.3476413362130269,13.933893307590493,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,charles-leclerc,Charles Leclerc,False,0.26825632693089163,10.033486405692818,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,kimi-antonelli,Kimi Antonelli,False,0.21513830122395072,10.676258655464343,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,carlos-sainz-jr,Carlos Sainz Jr.,False,0.09314980768589423,2.672904360632701,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,lewis-hamilton,Lewis Hamilton,False,0.045627530187322976,5.313016621114417,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,sergio-perez,Sergio Pérez,False,0.03717974879937227,0.2391463654971382,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,isack-hadjar,Isack Hadjar,False,0.022640096717176574,1.5885317486205377,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,arvid-lindblad,Arvid Lindblad,False,0.01995025146270127,0.3092162366464608,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,nico-hulkenberg,Nico Hülkenberg,False,0.015205218451274276,0.6122196763209495,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,gabriel-bortoleto,Gabriel Bortoleto,False,0.01486512365083429,0.0,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,esteban-ocon,Esteban Ocon,False,0.013474655900440691,0.0,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,fernando-alonso,Fernando Alonso,False,0.01221266660875454,1.5661110817868409,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,valtteri-bottas,Valtteri Bottas,False,0.011926933843892427,0.0,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,oliver-bearman,Oliver Bearman,False,0.008204503396156483,1.4571783736452883,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,lance-stroll,Lance Stroll,False,0.007207897987927936,0.0,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,liam-lawson,Liam Lawson,False,0.006618578249861962,0.11340778424686881,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,alexander-albon,Alexander Albon,False,0.006577296699754297,0.0,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,pierre-gasly,Pierre Gasly,False,0.0037638650989246995,0.0,form_blend,lightgbm
-f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,franco-colapinto,Franco Colapinto,False,0.003067327526751192,0.0,form_blend,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,lando-norris,Lando Norris,True,0.586224906569051,19.339604974876877,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,oscar-piastri,Oscar Piastri,True,0.5720518259252726,13.076328481063179,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,george-russell,George Russell,True,0.47791906904461345,13.042661274252358,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,max-verstappen,Max Verstappen,False,0.37228607476493203,23.340729911241578,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,charles-leclerc,Charles Leclerc,False,0.25782497081524114,10.147223411930465,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,isack-hadjar,Isack Hadjar,False,0.13663153250887117,1.3961078751276492,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,kimi-antonelli,Kimi Antonelli,False,0.10415959229187195,9.596442078582701,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,fernando-alonso,Fernando Alonso,False,0.09149137398782052,1.6739453791057188,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,carlos-sainz-jr,Carlos Sainz Jr.,False,0.0836552507801855,3.0230176694709354,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,lewis-hamilton,Lewis Hamilton,False,0.06239101589457893,4.1813434516350245,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,nico-hulkenberg,Nico Hülkenberg,False,0.03843025117362086,2.1124009736942493,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,oliver-bearman,Oliver Bearman,False,0.03588014616275737,1.3046230947407458,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,arvid-lindblad,Arvid Lindblad,False,0.034975644150888135,0.8634750187066036,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,liam-lawson,Liam Lawson,False,0.027254073619558263,0.17058637822255251,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,sergio-perez,Sergio Pérez,False,0.02425476683511082,0.020483888795730598,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,esteban-ocon,Esteban Ocon,False,0.021855908278807103,0.28383094673638354,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,gabriel-bortoleto,Gabriel Bortoleto,False,0.019532192145996156,0.014327774219488804,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,valtteri-bottas,Valtteri Bottas,False,0.015807599153843284,0.0,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,alexander-albon,Alexander Albon,False,0.013122937829523368,0.07109848138143476,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,lance-stroll,Lance Stroll,False,0.011241208876233135,0.0,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,pierre-gasly,Pierre Gasly,False,0.010191834788645134,0.0,linear,lightgbm
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,franco-colapinto,Franco Colapinto,False,0.0028178244025586336,0.0,linear,lightgbm

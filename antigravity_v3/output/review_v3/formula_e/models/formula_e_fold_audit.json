@@ -42,16 +42,16 @@
       "rank": "recent_form"
     },
     "weights": [
-      0.5,
+      0.75,
       1.0
     ],
     "anchor": [
       [
         "mlp",
-        0.6
+        0.35
       ],
       [
-        "lightgbm",
+        "linear",
         0.6
       ]
     ],
@@ -63,14 +63,14 @@
     "series": "formula_e",
     "season": 2022,
     "race_choices": {
-      "podium": "hybrid",
-      "points": "lightgbm"
+      "podium": "form_blend",
+      "points": "linear"
     },
-    "season_choice": "recent_form",
+    "season_choice": "random_forest",
     "season_choices": {
-      "earned_points": "recent_form",
-      "championship_points": "recent_form",
-      "rank": "recent_form"
+      "earned_points": "random_forest",
+      "championship_points": "random_forest",
+      "rank": "form_blend"
     },
     "weights": [
       0.25,
@@ -82,7 +82,7 @@
         0.6
       ],
       [
-        "lightgbm",
+        "linear",
         0.6
       ]
     ],
@@ -95,23 +95,23 @@
     "series": "formula_e",
     "season": 2023,
     "race_choices": {
-      "podium": "recent_form",
+      "podium": "form_blend",
       "points": "lightgbm"
     },
-    "season_choice": "random_forest",
+    "season_choice": "form_blend",
     "season_choices": {
-      "earned_points": "random_forest",
-      "championship_points": "random_forest",
-      "rank": "mlp"
+      "earned_points": "form_blend",
+      "championship_points": "linear",
+      "rank": "form_blend"
     },
     "weights": [
-      0.75,
+      0.5,
       1.0
     ],
     "anchor": [
       [
-        "random_forest",
-        0.6
+        "mlp",
+        0.35
       ],
       [
         "lightgbm",
@@ -128,14 +128,14 @@
     "series": "formula_e",
     "season": 2024,
     "race_choices": {
-      "podium": "recent_form",
+      "podium": "form_blend",
       "points": "lightgbm"
     },
-    "season_choice": "form_blend",
+    "season_choice": "linear",
     "season_choices": {
-      "earned_points": "form_blend",
-      "championship_points": "random_forest",
-      "rank": "mlp"
+      "earned_points": "linear",
+      "championship_points": "linear",
+      "rank": "form_blend"
     },
     "weights": [
       0.75,
@@ -147,7 +147,7 @@
         0.35
       ],
       [
-        "lightgbm",
+        "linear",
         0.6
       ]
     ],
@@ -162,22 +162,22 @@
     "series": "formula_e",
     "season": 2025,
     "race_choices": {
-      "podium": "recent_form",
+      "podium": "form_blend",
       "points": "lightgbm"
     },
-    "season_choice": "form_blend",
+    "season_choice": "linear",
     "season_choices": {
-      "earned_points": "form_blend",
-      "championship_points": "random_forest",
-      "rank": "mlp"
+      "earned_points": "linear",
+      "championship_points": "linear",
+      "rank": "form_blend"
     },
     "weights": [
-      0.9,
+      0.75,
       1.0
     ],
     "anchor": [
       [
-        "random_forest",
+        "mlp",
         0.6
       ],
       [

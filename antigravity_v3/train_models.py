@@ -8,8 +8,9 @@ import numpy as np
 import pandas as pd
 from sklearn.exceptions import ConvergenceWarning
 
-from model_training import (ANCHORED, BASELINE, METHODS, PIT_BOOST, SURFACE_FORM, build_features, choose_anchor, choose_weights, fit_family,
-                            fit_nascar_joint, forecast_values, hit_rate, point_error)
+from addons import DEFAULT_ADDONS_DIR, attach_addons
+from model_training import (ANCHORED, BASELINE, LINEAR, METHODS, PIT_BOOST, SURFACE_FORM, build_features, choose_anchor,
+                            choose_weights, fit_family, fit_nascar_joint, forecast_values, hit_rate, point_error)
 from nascar_race import JOINT
 from published_inputs import DEFAULT_INPUTS, event_revisions, load_publications
 from race_model import read_results
@@ -18,7 +19,7 @@ from season_projection import score_series
 
 
 ARTIFACT_VERSION = 3
-CANDIDATES = (*METHODS, ANCHORED, BASELINE)
+CANDIDATES = (*METHODS, LINEAR, ANCHORED, BASELINE)
 INITIAL_WEIGHTS = (0.5, 0.5)
 INITIAL_ANCHOR = (("random_forest", 0.35), ("lightgbm", 0.35))
 
@@ -76,7 +77,7 @@ def prediction_rows(frame, name, probability, points):
 
 
 def fit_models(train):
-    models = {name: fit_family(train, name) for name in METHODS[:3]}
+    models = {name: fit_family(train, name) for name in (*METHODS[:3], LINEAR)}
     if "stage_points" in train and train.stage_points.notna().any():
         models[JOINT] = fit_nascar_joint(train)
     if train.series.iloc[0] == "formula_e" and train.pit_boost.nunique() > 1:
@@ -97,8 +98,12 @@ def choose_race_methods(rows):
         if (comparisons[name].loc["top3_hit_rate", "ci95_low"] > 0)
         or (
             comparisons[name].loc["brier", "ci95_high"] < 0
-            and comparisons[name].loc["top3_hit_rate", "ci95_low"] > -0.05
-            and comparisons[name].loc["top3_hit_rate", "difference"] >= -0.025
+            and (
+                (comparisons[name].loc["top3_hit_rate", "ci95_low"] > -0.05
+                 and comparisons[name].loc["top3_hit_rate", "difference"] >= -0.025)
+                or (comparisons[name].loc["brier", "ci95_high"] < -0.003
+                    and comparisons[name].loc["top3_hit_rate", "ci95_high"] >= 0)
+            )
         )
     ]
     points = [name for name in comparisons if comparisons[name].loc["points_mae", "ci95_high"] < 0]
@@ -127,9 +132,11 @@ def choose_season_methods(rows):
         ratios = [scores[metric] / scores.season.map(base[metric]).clip(lower=0.01) for metric in metrics]
         groups = scores.assign(relative_loss=sum(ratios) / len(ratios)).groupby("method").relative_loss
         mean = groups.mean()
-        supported = mean[mean.add(groups.sem()).lt(1)]
+        sem = groups.sem().fillna(0.0)
+        supported = mean[mean.add(sem).lt(1)]
         if not supported.empty:
-            choices[target] = supported.idxmin()
+            conservative = (mean + 0.5 * sem).loc[supported.index]
+            choices[target] = conservative.idxmin()
     return choices
 
 
@@ -201,18 +208,22 @@ def fit_series(results, year, folder, publications=None):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Train and validate Random Forest, LightGBM, MLP, and their blend")
+    parser = argparse.ArgumentParser(description="Train and validate Random Forest, LightGBM, MLP, Linear, and their blends")
     parser.add_argument("--data", type=Path, default=Path("data/races.csv"))
     parser.add_argument("--test-season", type=int, default=2026)
     parser.add_argument("--output", type=Path, default=Path("output"))
     parser.add_argument("--nascar-stages", type=Path, default=Path("data/nascar_stages.csv"))
     parser.add_argument("--published-inputs", type=Path, default=DEFAULT_INPUTS)
+    parser.add_argument("--addons", type=Path, default=DEFAULT_ADDONS_DIR)
+    parser.add_argument("--no-addons", action="store_true")
     parser.add_argument("--series", nargs="+", choices=("f1", "wrc", "formula_e", "nascar"),
                         default=("f1", "wrc", "formula_e", "nascar"))
     args = parser.parse_args()
     results = read_results(args.data)
     publications = load_publications(args.published_inputs)
     results = event_revisions(results, publications)
+    if not args.no_addons and args.addons.exists():
+        results = attach_addons(results, args.addons)
     if "nascar" in args.series and args.nascar_stages.exists():
         stages = pd.read_csv(args.nascar_stages, dtype={"driver_id": str}).assign(series="nascar")
         results = results.merge(stages, on=["series", "season", "round", "driver_id"], how="left", validate="one_to_one")

@@ -8,7 +8,8 @@ import pandas as pd
 
 from grid_update import GRID_SERIES, field_grid, grid_coverage, grid_forecasts
 from interval_calibration import adjust_bands
-from model_training import ANCHORED, BASELINE, METHODS, PIT_BOOST, SURFACE_FORM, feature_rows, forecast_values
+from model_training import (ANCHORED, BASELINE, METHODS, PIT_BOOST, SURFACE_FORM, WRC_RACE_POINTS_FORM,
+                            feature_rows, forecast_values, race_point_values)
 from nascar_race import JOINT
 from podium import reconcile_podium
 from published_inputs import DEFAULT_INPUTS, event_revisions, grid_at, load_publications, roster_at
@@ -19,6 +20,7 @@ from season_projection import event_plan, simulate_for_method
 
 
 REVIEW_ROOT = Path("output/review_v2")
+TUNED_ROOT = Path("output/review_v2_tuned")
 
 
 def read_future(path, fields):
@@ -160,13 +162,18 @@ def season_prediction(artifact, method, data, future, trials, interval_config=No
                         championship_points_model=choices["championship_points"], rank_model=choices["rank"])
 
 
-def race_predictions(artifact, method, future, history, grid=None, rating=None):
+def race_predictions(artifact, method, future, history, grid=None, rating=None, *, race_points=None):
     validate_race_context(future)
     forecasts = []
     for cutoff, rows in future.groupby("cutoff_date", sort=True):
         historical = history[history.event_date < cutoff.normalize()]
         entries = apply_latest_entry_details(rows, historical)
-        result = estimates(artifact, method, feature_rows(entries, historical))
+        wrc_form = race_points is not None and race_points["method"] == WRC_RACE_POINTS_FORM
+        featured = feature_rows(entries, historical, wrc_form=wrc_form)
+        result = estimates(artifact, method, featured)
+        if race_points is not None:
+            result["predicted_points"] = race_point_values(race_points["model"], featured)
+            result["points_model"] = race_points["method"]
         if grid is not None:
             selection = grid["selection"]
             features = field_grid(entries, rating_features(entries, historical))
@@ -273,7 +280,15 @@ def main():
         except ValueError as error:
             parser.error(str(error))
     else:
-        grid = rating = None
+        grid = rating = race_points = None
+        if args.method == "selected" and args.models is None and args.rating_models is None and models == default_models:
+            points_folder = "release" if year > 2026 else "validation_models"
+            points_path = TUNED_ROOT / points_folder / f"{s}.joblib"
+            if points_path.exists():
+                race_points = joblib.load(points_path)
+                if (race_points["series"] != s or race_points["reference"] != artifact["points_method"]
+                        or race_points["trained_before"] > year):
+                    parser.error("The race points update does not match the selected model or prediction season.")
         if args.mode == "race-grid":
             if s not in GRID_SERIES or args.method != "selected" or args.rating_models is not None:
                 parser.error("Grid updates support selected methods for F1, Formula E, and NASCAR Cup.")
@@ -285,7 +300,11 @@ def main():
                     or known_slots.duplicated(["season", "round", "grid_position"]).any()
                     or grid_coverage(future).lt(0.8).any()):
                 parser.error("Each race requires distinct positive integer slots for at least 80% of entries.")
-            default_grid = REVIEW_ROOT / "grid" / ("deployment" if year > 2026 else "validation_models")
+            grid_folder = "deployment" if year > 2026 else "validation_models"
+            default_grid = REVIEW_ROOT / "grid" / grid_folder
+            tuned_grid = TUNED_ROOT / "grid" / grid_folder
+            if args.models is None and (tuned_grid / f"{s}.joblib").exists():
+                default_grid = tuned_grid
             path = (args.grid_models or default_grid) / f"{s}.joblib"
             if not path.exists():
                 parser.error("No validated grid artifact for this series in the selected grid models folder.")
@@ -301,7 +320,8 @@ def main():
             rating = joblib.load(path)
             if int(future.season.iloc[0]) < rating["choices"]["trained_before"]:
                 parser.error("The rating bundle was trained on the requested season.")
-        result = race_predictions(artifact, args.method, event_revisions(future, publications), history, grid, rating)
+        result = race_predictions(artifact, args.method, event_revisions(future, publications), history, grid, rating,
+                                  race_points=race_points)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     result.to_csv(args.output, index=False, encoding="utf-8-sig")
     print(f"{len(result)} predictions saved to {args.output}")

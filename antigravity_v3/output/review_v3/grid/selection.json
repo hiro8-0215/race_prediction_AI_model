@@ -8,6 +8,9 @@
     "enabled": true,
     "use_grid_podium": true,
     "use_grid_points": true,
+    "use_addons": false,
+    "podium_use_addons": false,
+    "points_use_addons": false,
     "selection_races": 131,
     "selection_through": 2025
   },
@@ -20,6 +23,9 @@
     "enabled": true,
     "use_grid_podium": true,
     "use_grid_points": true,
+    "use_addons": false,
+    "podium_use_addons": false,
+    "points_use_addons": false,
     "selection_races": 90,
     "selection_through": 2025
   },
@@ -32,6 +38,9 @@
     "enabled": true,
     "use_grid_podium": true,
     "use_grid_points": true,
+    "use_addons": true,
+    "podium_use_addons": true,
+    "points_use_addons": false,
     "selection_races": 216,
     "selection_through": 2025
   }

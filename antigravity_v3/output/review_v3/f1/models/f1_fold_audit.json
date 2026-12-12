@@ -32,7 +32,7 @@
     "series": "f1",
     "season": 2021,
     "race_choices": {
-      "podium": "form_blend",
+      "podium": "lightgbm",
       "points": "recent_form"
     },
     "season_choice": "recent_form",
@@ -63,22 +63,22 @@
     "series": "f1",
     "season": 2022,
     "race_choices": {
-      "podium": "form_blend",
-      "points": "recent_form"
+      "podium": "random_forest",
+      "points": "lightgbm"
     },
     "season_choice": "recent_form",
     "season_choices": {
       "earned_points": "recent_form",
       "championship_points": "recent_form",
-      "rank": "recent_form"
+      "rank": "random_forest"
     },
     "weights": [
-      0.9,
-      1.0
+      1.0,
+      0.9
     ],
     "anchor": [
       [
-        "random_forest",
+        "linear",
         0.6
       ],
       [
@@ -95,22 +95,22 @@
     "series": "f1",
     "season": 2023,
     "race_choices": {
-      "podium": "lightgbm",
+      "podium": "linear",
       "points": "lightgbm"
     },
     "season_choice": "recent_form",
     "season_choices": {
       "earned_points": "recent_form",
       "championship_points": "recent_form",
-      "rank": "form_blend"
+      "rank": "random_forest"
     },
     "weights": [
-      0.9,
+      1.0,
       1.0
     ],
     "anchor": [
       [
-        "random_forest",
+        "linear",
         0.6
       ],
       [
@@ -128,14 +128,14 @@
     "series": "f1",
     "season": 2024,
     "race_choices": {
-      "podium": "form_blend",
+      "podium": "linear",
       "points": "lightgbm"
     },
     "season_choice": "recent_form",
     "season_choices": {
       "earned_points": "recent_form",
       "championship_points": "recent_form",
-      "rank": "form_blend"
+      "rank": "random_forest"
     },
     "weights": [
       0.75,
@@ -143,7 +143,7 @@
     ],
     "anchor": [
       [
-        "lightgbm",
+        "linear",
         0.6
       ],
       [
@@ -162,14 +162,14 @@
     "series": "f1",
     "season": 2025,
     "race_choices": {
-      "podium": "form_blend",
+      "podium": "linear",
       "points": "lightgbm"
     },
     "season_choice": "recent_form",
     "season_choices": {
       "earned_points": "recent_form",
       "championship_points": "recent_form",
-      "rank": "recent_form"
+      "rank": "form_blend"
     },
     "weights": [
       0.75,
@@ -177,7 +177,7 @@
     ],
     "anchor": [
       [
-        "lightgbm",
+        "linear",
         0.6
       ],
       [

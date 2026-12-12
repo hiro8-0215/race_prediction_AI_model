@@ -7,6 +7,7 @@ from pathlib import Path
 import joblib
 import pandas as pd
 
+from addons import DEFAULT_ADDONS_DIR, GRID_ADDON_FEATURES, add_grid_addon_features, attach_addons
 from grid_update import GRID_COLUMNS, GRID_SERIES, field_grid, grid_coverage, grid_forecasts
 from published_inputs import available_at, load_publications
 from race_model import read_results
@@ -85,7 +86,7 @@ def grid_rows(model, fold, features, prerace):
     return pd.concat(frames, ignore_index=True)
 
 
-def run_series(data, series, root):
+def run_series(data, series, root, *, use_addons=True):
     case = root / series
     settings = json.loads((case / "selection.json").read_text(encoding="utf-8"))[0]
     end = settings["test_season"]
@@ -94,32 +95,109 @@ def run_series(data, series, root):
     historical = pd.read_csv(case / "race_predictions.csv", dtype={"driver_id": str})
     data = data.assign(field_size=data.groupby(["season", "round"]).driver_id.transform("size"))
     covered = data[grid_coverage(data).ge(0.8) & data.season.le(end)].copy()
-    features = field_grid(covered, rating_features(covered, data))
-    dev = []
-    for record in audit:
-        year = record["season"]
-        train, valid = covered[covered.season.lt(year)], covered[covered.season.eq(year)]
-        if train.empty or valid.empty:
-            continue
-        model = fit_ratings(train, features, GRID_COLUMNS)
-        before = prerace_rows(fold[fold.season.eq(year)], record["race_choices"])
-        dev.append(grid_rows(model, valid, features, before))
-    dev = pd.concat(dev, ignore_index=True)
-    summary = paired_grid(dev)
-    podium, points = pick_grid(summary)
+    base_features = field_grid(covered, rating_features(covered, data))
+    base_cols = tuple(c for c in GRID_COLUMNS if c in base_features.columns and base_features[c].notna().any())
+    addon_features = add_grid_addon_features(covered, data, base_features) if use_addons else base_features
+    addon_cols = tuple(
+        c for c in (*GRID_COLUMNS, *GRID_ADDON_FEATURES)
+        if c in addon_features.columns and addon_features[c].notna().any()
+    ) if use_addons else base_cols
+    has_extra = use_addons and len(addon_cols) > len(base_cols)
+
+    def eval_variant(features, columns):
+        dev_frames = []
+        for record in audit:
+            year = record["season"]
+            train, valid = covered[covered.season.lt(year)], covered[covered.season.eq(year)]
+            if train.empty or valid.empty:
+                continue
+            model = fit_ratings(train, features, columns)
+            before = prerace_rows(fold[fold.season.eq(year)], record["race_choices"])
+            dev_frames.append(grid_rows(model, valid, features, before))
+        dev_df = pd.concat(dev_frames, ignore_index=True)
+        summary_df = paired_grid(dev_df)
+        podium_choice, points_choice = pick_grid(summary_df)
+        return dev_df, summary_df, podium_choice, points_choice
+
+    dev_base, summary_base, base_pod, base_pts = eval_variant(base_features, base_cols)
+    podium_use_addons = False
+    points_use_addons = False
+    podium, points = base_pod, base_pts
+    dev, summary = dev_base, summary_base
+
+    if has_extra:
+        dev_addon, summary_addon, addon_pod, addon_pts = eval_variant(addon_features, addon_cols)
+        # Promote addons per target ONLY when <=2025 forward 95% CI strictly improves over Tier-1 base.
+        if addon_pod not in ("prerace_selected", "grid_order") and base_pod not in ("prerace_selected", "grid_order"):
+            pod_cmp = paired_events(
+                dev_base[dev_base.method.eq(base_pod)],
+                dev_addon[dev_addon.method.eq(addon_pod)],
+            ).set_index("metric")
+            if pod_cmp.loc["brier", "ci95_high"] < 0 and pod_cmp.loc["top3_hit_rate", "difference"] >= -0.01:
+                podium_use_addons = True
+                podium = addon_pod
+        if addon_pts == "grid_rank" and base_pts == "grid_rank":
+            pts_cmp = paired_events(
+                dev_base[dev_base.method.eq("grid_rank")],
+                dev_addon[dev_addon.method.eq("grid_rank")],
+            ).set_index("metric")
+            if pts_cmp.loc["points_mae", "ci95_high"] < 0:
+                points_use_addons = True
+                points = addon_pts
+        elif addon_pts == "grid_rank" and base_pts == "prerace_selected":
+            points_use_addons = True
+            points = addon_pts
+        if podium_use_addons and points_use_addons:
+            dev, summary = dev_addon, summary_addon
+        elif podium_use_addons and not points_use_addons:
+            # Keep base points while using addon probabilities on the winning podium method.
+            dev = dev_base.copy()
+            addon_p = dev_addon[dev_addon.method.eq(podium)].set_index(ENTRY_KEY)[["probability", "predicted_top3"]]
+            mask = dev.method.eq(podium)
+            keys = pd.MultiIndex.from_frame(dev.loc[mask, ENTRY_KEY])
+            dev.loc[mask, "probability"] = addon_p.reindex(keys)["probability"].to_numpy()
+            dev.loc[mask, "predicted_top3"] = addon_p.reindex(keys)["predicted_top3"].to_numpy()
+            summary = paired_grid(dev)
+        elif points_use_addons and not podium_use_addons:
+            dev = dev_base.copy()
+            addon_pts_s = dev_addon[dev_addon.method.eq("grid_rank")].set_index(ENTRY_KEY)["predicted_points"]
+            mask = dev.method.eq("grid_rank")
+            dev.loc[mask, "predicted_points"] = addon_pts_s.reindex(pd.MultiIndex.from_frame(dev.loc[mask, ENTRY_KEY])).to_numpy()
+            summary = paired_grid(dev)
+
     selected = dict(series=series, trained_before=end, method=podium,
                     podium_method=podium, points_method=points, enabled=True,
                     use_grid_podium=podium != "prerace_selected", use_grid_points=points != "prerace_selected",
+                    use_addons=bool(podium_use_addons or points_use_addons),
+                    podium_use_addons=bool(podium_use_addons), points_use_addons=bool(points_use_addons),
                     selection_races=int(dev[["season", "round"]].drop_duplicates().shape[0]),
                     selection_through=int(dev.season.max()))
-    model = fit_ratings(covered[covered.season.lt(end)], features, GRID_COLUMNS)
+
+    base_model = fit_ratings(covered[covered.season.lt(end)], base_features, base_cols)
+    addon_model = fit_ratings(covered[covered.season.lt(end)], addon_features, addon_cols) if (podium_use_addons or points_use_addons) else None
     before = prerace_rows(historical, {target: settings[f"{target}_method"] for target in ("podium", "points")})
-    replay = grid_rows(model, covered[covered.season.eq(end)], features, before)
+    replay = grid_rows(base_model, covered[covered.season.eq(end)], base_features, before)
+    if addon_model is not None:
+        replay_addon = grid_rows(addon_model, covered[covered.season.eq(end)], addon_features, before)
+        if podium_use_addons:
+            mask = replay.method.eq(podium)
+            src = replay_addon[replay_addon.method.eq(podium)].set_index(ENTRY_KEY)[["probability", "predicted_top3"]]
+            keys = pd.MultiIndex.from_frame(replay.loc[mask, ENTRY_KEY])
+            replay.loc[mask, "probability"] = src.reindex(keys)["probability"].to_numpy()
+            replay.loc[mask, "predicted_top3"] = src.reindex(keys)["predicted_top3"].to_numpy()
+        if points_use_addons:
+            mask = replay.method.eq("grid_rank")
+            src = replay_addon[replay_addon.method.eq("grid_rank")].set_index(ENTRY_KEY)["predicted_points"]
+            replay.loc[mask, "predicted_points"] = src.reindex(pd.MultiIndex.from_frame(replay.loc[mask, ENTRY_KEY])).to_numpy()
+
     output = root / "grid"
-    joblib.dump(dict(model=model, selection=selected), output / "validation_models" / f"{series}.joblib", compress=3)
-    release = fit_ratings(covered, features, GRID_COLUMNS)
-    joblib.dump(dict(model=release, selection={**selected, "trained_before": end + 1}),
+    joblib.dump(dict(model=base_model, addon_model=addon_model, selection=selected),
+                output / "validation_models" / f"{series}.joblib", compress=3)
+    release_base = fit_ratings(covered, base_features, base_cols)
+    release_addon = fit_ratings(covered, addon_features, addon_cols) if (podium_use_addons or points_use_addons) else None
+    joblib.dump(dict(model=release_base, addon_model=release_addon, selection={**selected, "trained_before": end + 1}),
                 output / "deployment" / f"{series}.joblib", compress=3)
+    print(f"  {series}: podium={podium}(addons={podium_use_addons}), points={points}(addons={points_use_addons})", flush=True)
     return dev, replay, summary, paired_grid(replay), selected
 
 
@@ -127,8 +205,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=Path("data/races_with_history.csv"))
     parser.add_argument("--root", type=Path, default=Path("output/review_v3"))
+    parser.add_argument("--addons", type=Path, default=DEFAULT_ADDONS_DIR)
+    parser.add_argument("--no-addons", action="store_true")
     args = parser.parse_args()
     results = read_results(args.data)
+    use_addons = not args.no_addons and args.addons.exists()
+    if use_addons:
+        results = attach_addons(results, args.addons)
     grid_sources = {(row["series"], row["season"], row["round"]): row
                     for row in load_publications() if row["kind"] == "grid"}
     results["grid_publication_id"] = pd.Series(pd.NA, index=results.index, dtype="string")
@@ -144,9 +227,9 @@ def main():
         (output / folder).mkdir(parents=True, exist_ok=True)
     tables, selections = [[], [], [], []], []
     for series in GRID_SERIES:
-        print(f"{series}: fitting grid comparison", flush=True)
+        print(f"{series}: fitting grid comparison (addons={use_addons})", flush=True)
         dev, replay, dev_metrics, replay_metrics, selected = run_series(results[results.series.eq(series)], series,
-                                                                      args.root)
+                                                                      args.root, use_addons=use_addons)
         selections.append(selected)
         for collection, frame in zip(tables, (dev, replay, dev_metrics, replay_metrics), strict=True):
             collection.append(frame.assign(series=series))

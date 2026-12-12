@@ -1,7 +1,7 @@
 [
   {
     "series": "nascar",
-    "method": "hybrid",
+    "method": "linear",
     "calibrated_through": 2025,
     "artifact_version": 3,
     "residual_validation_years": [
@@ -12,7 +12,7 @@
       2024,
       2025
     ],
-    "padding_per_sqrt_round": 2.3282134890081494,
+    "padding_per_sqrt_round": 2.2368333061750207,
     "nominal_coverage": 0.8
   }
 ]

@@ -6,6 +6,7 @@ import pandas as pd
 from sklearn.exceptions import ConvergenceWarning
 import warnings
 
+from addons import DEFAULT_ADDONS_DIR, attach_addons
 from model_training import build_features
 from published_inputs import event_revisions, load_publications
 from race_model import SERIES, read_results
@@ -21,11 +22,15 @@ def main():
     parser.add_argument("--through", type=int, default=2026)
     parser.add_argument("--series", nargs="+", choices=SERIES, default=SERIES)
     parser.add_argument("--nascar-stages", type=Path, default=Path("data/nascar_stages.csv"))
+    parser.add_argument("--addons", type=Path, default=DEFAULT_ADDONS_DIR)
+    parser.add_argument("--no-addons", action="store_true")
     args = parser.parse_args()
     if args.validated.resolve() == args.output.resolve():
         parser.error("Keep deployment artifacts and held-out validation artifacts in different folders.")
     results = read_results(args.data)
     results = event_revisions(results, load_publications())
+    if not args.no_addons and args.addons.exists():
+        results = attach_addons(results, args.addons)
     if args.nascar_stages.exists():
         stages = pd.read_csv(args.nascar_stages, dtype={"driver_id": str}).assign(series="nascar")
         results = results.merge(stages, on=["series", "season", "round", "driver_id"], how="left", validate="one_to_one")

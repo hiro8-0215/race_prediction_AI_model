@@ -6,6 +6,7 @@ import joblib
 import numpy as np
 import pandas as pd
 
+from addons import DEFAULT_ADDONS_DIR, attach_addons
 from race_model import read_results
 from season_projection import score_series
 
@@ -64,11 +65,15 @@ def main():
     parser.add_argument("--reference", type=Path, default=Path("output/review_v3"))
     parser.add_argument("--output", type=Path, default=Path("output/review_v3/intervals"))
     parser.add_argument("--trials", type=int, default=250)
+    parser.add_argument("--addons", type=Path, default=DEFAULT_ADDONS_DIR)
+    parser.add_argument("--no-addons", action="store_true")
     args = parser.parse_args()
     if args.trials < 20:
         parser.error("Use at least 20 simulations per fold.")
     args.output.mkdir(parents=True, exist_ok=True)
     history = read_results(args.data)
+    if not args.no_addons and args.addons.exists():
+        history = attach_addons(history, args.addons)
     settings = json.loads((args.reference / "selection.json").read_text(encoding="utf-8"))
     summaries, changes, recalibrated, forward = [], [], [], []
     for config in settings:

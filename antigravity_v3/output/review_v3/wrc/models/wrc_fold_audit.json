@@ -32,7 +32,7 @@
     "series": "wrc",
     "season": 2021,
     "race_choices": {
-      "podium": "mlp",
+      "podium": "recent_form",
       "points": "recent_form"
     },
     "season_choice": "recent_form",
@@ -42,12 +42,12 @@
       "rank": "recent_form"
     },
     "weights": [
-      0.25,
+      0.5,
       0.9
     ],
     "anchor": [
       [
-        "mlp",
+        "linear",
         0.6
       ],
       [
@@ -64,16 +64,16 @@
     "season": 2022,
     "race_choices": {
       "podium": "wrc_surface_form",
-      "points": "recent_form"
+      "points": "form_blend"
     },
-    "season_choice": "recent_form",
+    "season_choice": "linear",
     "season_choices": {
-      "earned_points": "recent_form",
-      "championship_points": "recent_form",
-      "rank": "recent_form"
+      "earned_points": "linear",
+      "championship_points": "linear",
+      "rank": "wrc_surface_form"
     },
     "weights": [
-      0.25,
+      0.5,
       0.9
     ],
     "anchor": [
@@ -95,13 +95,13 @@
     "series": "wrc",
     "season": 2023,
     "race_choices": {
-      "podium": "hybrid",
-      "points": "recent_form"
+      "podium": "form_blend",
+      "points": "form_blend"
     },
     "season_choice": "form_blend",
     "season_choices": {
       "earned_points": "form_blend",
-      "championship_points": "form_blend",
+      "championship_points": "linear",
       "rank": "wrc_surface_form"
     },
     "weights": [
@@ -143,7 +143,7 @@
     ],
     "anchor": [
       [
-        "mlp",
+        "linear",
         0.6
       ],
       [
@@ -172,12 +172,12 @@
       "rank": "wrc_surface_form"
     },
     "weights": [
-      0.25,
+      0.5,
       0.9
     ],
     "anchor": [
       [
-        "mlp",
+        "linear",
         0.6
       ],
       [

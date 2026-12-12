@@ -4,16 +4,16 @@
     "latest_training_season": 2025,
     "test_season": 2026,
     "training_races": 252,
-    "podium_method": "random_forest",
+    "podium_method": "linear",
     "points_method": "lightgbm",
-    "season_method": "hybrid",
+    "season_method": "linear",
     "season_methods": {
-      "earned_points": "hybrid",
-      "championship_points": "mlp",
+      "earned_points": "linear",
+      "championship_points": "nascar_joint",
       "rank": "nascar_joint"
     },
     "hybrid_lightgbm_podium_weight": 0.75,
-    "hybrid_lightgbm_points_weight": 1.0,
+    "hybrid_lightgbm_points_weight": 0.9,
     "form_blend_podium": [
       "random_forest",
       0.6

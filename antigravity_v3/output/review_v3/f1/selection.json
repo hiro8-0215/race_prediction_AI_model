@@ -4,18 +4,18 @@
     "latest_training_season": 2025,
     "test_season": 2026,
     "training_races": 152,
-    "podium_method": "form_blend",
+    "podium_method": "linear",
     "points_method": "lightgbm",
     "season_method": "recent_form",
     "season_methods": {
       "earned_points": "recent_form",
       "championship_points": "recent_form",
-      "rank": "recent_form"
+      "rank": "form_blend"
     },
-    "hybrid_lightgbm_podium_weight": 0.5,
+    "hybrid_lightgbm_podium_weight": 0.75,
     "hybrid_lightgbm_points_weight": 1.0,
     "form_blend_podium": [
-      "lightgbm",
+      "linear",
       0.6
     ],
     "form_blend_points": [

@@ -17,6 +17,10 @@ BASELINE = "recent_form"
 ANCHORED = "form_blend"
 SURFACE_FORM = "wrc_surface_form"
 PIT_BOOST = "lightgbm_pit_boost"
+RACE_POINTS_L1 = ("lightgbm_l1", "lightgbm_residual_l1")
+RACE_POINTS_RESIDUAL_L2 = "lightgbm_residual_l2"
+WRC_RACE_POINTS_FORM = "lightgbm_residual_l1_wrc_form"
+WRC_FORM_FEATURES = ("exp_points", "exp_podium", "exp_quality", "field_points_edge", "field_quality_edge", "team_points_edge")
 CATEGORIES = ("driver_id", "team", "vehicle_make", "vehicle_model", "vehicle_generation", "circuit",
               "course_type", "surface", "scoring_format", "playoff_phase")
 EVENT_VALUES = ("distance_km", "course_length_km", "turns_per_km", "has_sprint", "pit_boost")
@@ -55,7 +59,21 @@ def surface_form(target, history):
         target[f"surface_form_{signal}"] = np.where(target.surface.eq("(unknown)"), overall, pooled)
 
 
-def feature_rows(entries, history):
+def add_wrc_form(target, long, cutoff):
+    age = (cutoff - long.event_date).dt.days.clip(lower=0)
+    rank = long.groupby("driver_id", sort=False).cumcount(ascending=False)
+    weights = np.exp2(-rank / 4.0 - age / 240.0)
+    totals = weights.groupby(long.driver_id, sort=False).sum()
+    for signal in ("points", "podium", "quality"):
+        weighted = (long[signal] * weights).groupby(long.driver_id, sort=False).sum()
+        target[f"exp_{signal}"] = target.driver_id.map(weighted / totals)
+    field_mean = target.groupby(["season", "round"]).recent_points.transform("mean")
+    target["field_points_edge"] = target.recent_points - field_mean
+    target["field_quality_edge"] = target.recent_quality - target.opponent_quality
+    target["team_points_edge"] = target.recent_points - target.team_points
+
+
+def feature_rows(entries, history, *, wrc_form=False):
     """The caller supplies only results published before the forecast cutoff."""
     target = entries.copy()
     for column in (*CATEGORIES, *EVENT_VALUES):
@@ -105,6 +123,8 @@ def feature_rows(entries, history):
     target["points_baseline"] = target.recent_points.fillna(target.team_points).fillna(prior.points.mean()).fillna(0)
     if target.series.iloc[0] == "wrc":
         surface_form(target, prior)
+        if wrc_form:
+            add_wrc_form(target, long, target.cutoff_date.iloc[0])
     if target.series.iloc[0] == "nascar":
         prior_in_season = this_season.groupby("driver_id").points.max()
         target["cup_eligible"] = target.driver_id.map(prior_in_season).fillna(1).gt(0)
@@ -113,15 +133,16 @@ def feature_rows(entries, history):
     return target
 
 
-def build_features(results):
-    return pd.concat([feature_rows(group, results[results.event_date < cutoff])
+def build_features(results, *, wrc_form=False):
+    return pd.concat([feature_rows(group, results[results.event_date < cutoff], wrc_form=wrc_form)
                       for (_, cutoff), group in results.groupby(["season", "cutoff_date"], sort=True)],
                      ignore_index=True)
 
 
-def make_preprocessor(frame, method, *, use_pit_boost=False):
+def make_preprocessor(frame, method, *, use_pit_boost=False, extra_numeric=()):
     categories = [column for column in CATEGORIES if frame[column].nunique() > 1]
     numeric = [column for column in FEATURES if column not in CATEGORIES and frame[column].notna().any()]
+    numeric.extend(column for column in extra_numeric if frame[column].notna().any())
     if not use_pit_boost and "pit_boost" in numeric:
         numeric.remove("pit_boost")
     if method == "mlp":
@@ -133,6 +154,38 @@ def make_preprocessor(frame, method, *, use_pit_boost=False):
                               ("numeric", numeric_pipe, numeric)])
 
 
+def lightgbm_settings(seed):
+    return dict(n_estimators=150, learning_rate=0.035, num_leaves=15, min_child_samples=18,
+                feature_fraction=0.85, reg_lambda=1.0, random_state=seed, n_jobs=2, verbosity=-1)
+
+
+def fit_race_points(frame, methods, seed=21):
+    prep = make_preprocessor(frame, "lightgbm")
+    matrix = prep.fit_transform(frame)
+    scale = SCALES[frame.series.iloc[0]]
+    bundles = {}
+    with threadpool_limits(limits=2):
+        for method in methods:
+            model_prep, model_matrix = prep, matrix
+            if method == WRC_RACE_POINTS_FORM:
+                model_prep = make_preprocessor(frame, "lightgbm", extra_numeric=WRC_FORM_FEATURES)
+                model_matrix = model_prep.fit_transform(frame)
+            residual = method in (RACE_POINTS_L1[1], RACE_POINTS_RESIDUAL_L2, WRC_RACE_POINTS_FORM)
+            baseline = frame.points_baseline.to_numpy() if residual else 0
+            target = (frame.points.to_numpy() - baseline) / scale
+            objective = "regression" if method == RACE_POINTS_RESIDUAL_L2 else "regression_l1"
+            regressor = LGBMRegressor(objective=objective, **lightgbm_settings(seed)).fit(model_matrix, target)
+            bundles[method] = (model_prep, regressor, scale, residual)
+    return bundles
+
+
+def race_point_values(bundle, frame):
+    prep, regressor, scale, residual = bundle
+    baseline = frame.points_baseline.to_numpy() if residual else 0
+    prediction = regressor.booster_.predict(prep.transform(frame), num_threads=2)
+    return np.clip(baseline + prediction * scale, 0, scale)
+
+
 def fit_family(frame, method, seed=21):
     prep = make_preprocessor(frame, method, use_pit_boost=method == PIT_BOOST)
     scale = SCALES[frame.series.iloc[0]]
@@ -141,8 +194,7 @@ def fit_family(frame, method, seed=21):
         settings = dict(n_estimators=140, min_samples_leaf=5, max_features=0.75, random_state=seed, n_jobs=2)
         classification, regression = RandomForestClassifier(**settings), RandomForestRegressor(**settings)
     elif method in ("lightgbm", PIT_BOOST):
-        settings = dict(n_estimators=150, learning_rate=0.035, num_leaves=15, min_child_samples=18,
-                        feature_fraction=0.85, reg_lambda=1.0, random_state=seed, n_jobs=2, verbosity=-1)
+        settings = lightgbm_settings(seed)
         classification, regression = LGBMClassifier(**settings), LGBMRegressor(**settings)
     elif method == "mlp":
         settings = dict(hidden_layer_sizes=(32, 16), alpha=0.12, batch_size=128, max_iter=130,
