@@ -1,0 +1,278 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-12T19:00:00+09:00",
+  "purpose": "AI-to-AI handoff summarizing empirical findings from integrating isolated series-specific features (Tier 2 addons) vs. common-core modeling upgrades (v3 -> v4) across 4 motorsport series (F1, WRC, Formula E, NASCAR Cup).",
+  "research_question": "Under a strict cutoff/leak-free evaluation protocol across F1, WRC, Formula E, and NASCAR Cup, which predictive signals generalize universally across all 4 disciplines (Tier 0/1) vs. which series-specific signals (Tier 2) add statistically verified predictive value?",
+  "executive_conclusion": {
+    "core_thesis": "Series-specific addon features (Tier 2) do NOT unconditionally improve forecast accuracy. They yield reproducible gains ONLY when two conditions hold simultaneously: (1) orthogonality — the feature carries pace/performance information not already encoded in past finishing order, Elo, or starting grid position; and (2) event-time availability — the feature is observed for the target race weekend before cutoff rather than merely summarizing past weekends.",
+    "key_contrast": "Before adding more domain-specific features, fixing structural modeling bottlenecks on pure common-core data (P5 high-cardinality ID removal + MLP stabilization, P2 full-order Plackett-Luce, P3 4-series hierarchical pooling) produced substantially larger and more consistent out-of-sample gains than bulk-injecting past-weekend series-specific addons.",
+    "governance_rule": "Never bulk-inject Tier 2 features into pre-race models. Keep Tier 0/1 and Tier 2 physically isolated and admit Tier 2 per target ONLY through a forward-validated 95% CI promotion gate (strictly on seasons <= 2025, or prospective 2027+ races)."
+  },
+  "data_and_tier_architecture": {
+    "tier_0_common_core": {
+      "source": "data/races.csv",
+      "description": "4-series common historical finishing order, points, event context, time-decayed finishing-order Elo (core_elo_fast/slow/terrain/edge), exponential-decay form, and 14 within-race standardized scale-invariant relative features (SHARED_RELATIVE_FEATURES)."
+    },
+    "tier_1_common_grid": {
+      "source": "data/races_with_history.csv",
+      "description": "Published post-qualifying starting grid position (grid_position) for F1, Formula E, and NASCAR Cup."
+    },
+    "tier_2_isolated_addons": {
+      "source_dir": "antigravity_v3/data/addons/ and antigravity_v4/data/addons/",
+      "isolation_mechanism": "Stored as separate CSVs outside core data and left-joined strictly at train/predict time via addons.py. Pre-race mode uses strictly event_date < cutoff_date aggregates (except WRC pre-race road order derived from prior standings). Current-weekend qualifying/practice features are unlocked ONLY in post-qualifying grid mode.",
+      "series_features": {
+        "f1": ["qualifying_pos", "grid_penalty_drop", "pole_gap_pct", "reached_q3", "fp1_to_fp3_pos_and_gap", "dnf_flag"],
+        "wrc": ["pre_race_day1_road_order_from_standings", "gravel_sweeping_penalty", "tarmac_front_advantage", "dnf_flag"],
+        "nascar": ["laps_led_pct", "stage_points", "completed_flag", "qualifying_pos", "grid_penalty_drop", "qualifying_gap", "practice_pos"],
+        "formula_e": ["historical_grid_strength", "racecraft_grid_to_finish_gain", "dnf_flag"]
+      }
+    }
+  },
+  "evaluation_protocol": {
+    "primary_decision_split": "Expanding-window forward validation on <= 2025 (especially 2022-2025 OOF: F1=92, WRC=53, FE=64, NASCAR=144 races; full 2020-2025: F1=131, WRC=72, FE=90, NASCAR=216 races).",
+    "locked_final_check_split": "2026 season (F1=23, WRC=13, FE=17, NASCAR=36 races) used ONCE as locked out-of-sample confirmation with zero post-hoc model or hyperparameter adjustments.",
+    "sampling_noise_caveat_2026": {
+      "note": "Single-season top-3 hit rate has large standard errors; Brier, log_loss, Spearman, NDCG@3, and multi-season OOF must dominate design decisions.",
+      "approx_hit_rate_se_pp": {
+        "f1": 4.1,
+        "wrc": 7.4,
+        "formula_e": 5.2,
+        "nascar": 3.9
+      }
+    },
+    "metrics": [
+      "top3_hit_rate (higher better)",
+      "brier (lower better, proper scoring rule)",
+      "log_loss (lower better, proper scoring rule)",
+      "points_mae (lower better)",
+      "spearman (higher better, full finishing order with DNFs at n+1)",
+      "ndcg3 (higher better, graded podium gains [3, 2, 1])"
+    ]
+  },
+  "v3_tier0_vs_tier2_ablation_findings": {
+    "source_file": "antigravity_v3/output/review_v3/ablation_comparison.csv",
+    "prerace_bulk_tier2_selected_by_target": {
+      "f1": {
+        "forward_le2025_n131": {
+          "brier_tier0": 0.0819,
+          "brier_tier2": 0.0804,
+          "brier_diff": -0.0016,
+          "brier_ci95": [-0.0030, -0.0001],
+          "top3_hit_tier0": 0.6056,
+          "top3_hit_tier2": 0.5903,
+          "points_mae_tier0": 3.3666,
+          "points_mae_tier2": 3.3510
+        },
+        "replay_2026_n23": {
+          "brier_tier0": 0.0793,
+          "brier_tier2": 0.0826,
+          "brier_diff": 0.0033,
+          "brier_ci95": [0.0005, 0.0062],
+          "top3_hit_tier0": 0.5362,
+          "top3_hit_tier2": 0.4928,
+          "points_mae_tier0": 2.9666,
+          "points_mae_tier2": 3.0588,
+          "points_mae_ci95": [0.0376, 0.1599]
+        },
+        "interpretation": "Significant Brier gain in stable <=2025 seasons across all 4 model families, but significant degradation in 2026 (regulation/team shift) due to collinearity with past-finish Elo and added variance."
+      },
+      "wrc": {
+        "forward_le2025_n72": {
+          "brier_tier0": 0.1725,
+          "brier_tier2": 0.1727,
+          "top3_hit_tier0": 0.4907,
+          "top3_hit_tier2": 0.5139,
+          "points_mae_tier0": 6.1337,
+          "points_mae_tier2": 6.1394
+        },
+        "replay_2026_n13": {
+          "brier_tier0": 0.1914,
+          "brier_tier2": 0.2060,
+          "brier_diff": 0.0146,
+          "brier_ci95": [0.0020, 0.0262],
+          "top3_hit_tier0": 0.4103,
+          "top3_hit_tier2": 0.3846,
+          "points_mae_tier0": 6.3198,
+          "points_mae_tier2": 6.3968
+        },
+        "interpretation": "Standings-approximated road order alone did not significantly improve <=2025 Brier and degraded 2026 Brier; true official road order + weather/stage-pace data would be needed."
+      },
+      "formula_e": {
+        "forward_le2025_n90": {
+          "brier_tier0": 0.1105,
+          "brier_tier2": 0.1102,
+          "top3_hit_tier0": 0.2704,
+          "top3_hit_tier2": 0.2741,
+          "points_mae_tier0": 4.7328,
+          "points_mae_tier2": 4.7014
+        },
+        "replay_2026_n17": {
+          "brier_tier0": 0.1230,
+          "brier_tier2": 0.1224,
+          "top3_hit_tier0": 0.2549,
+          "top3_hit_tier2": 0.2157,
+          "points_mae_tier0": 5.0973,
+          "points_mae_tier2": 5.1128
+        },
+        "interpretation": "Marginal <=2025 MAE benefit, flat/noisy in 2026. Far smaller impact than fixing MLP/modeling structure in v4."
+      },
+      "nascar": {
+        "forward_le2025_n216": {
+          "brier_tier0": 0.0665,
+          "brier_tier2": 0.0662,
+          "top3_hit_tier0": 0.2562,
+          "top3_hit_tier2": 0.2670,
+          "points_mae_tier0": 8.7369,
+          "points_mae_tier2": 8.7553
+        },
+        "replay_2026_n36": {
+          "brier_tier0": 0.0659,
+          "brier_tier2": 0.0663,
+          "top3_hit_tier0": 0.2685,
+          "top3_hit_tier2": 0.2407,
+          "points_mae_tier0": 9.4767,
+          "points_mae_tier2": 9.4782
+        },
+        "interpretation": "Pre-race past-only addons were neutral/slightly negative in 2026."
+      }
+    },
+    "post_qualifying_grid_tier1_vs_tier2_gated": {
+      "nascar": {
+        "promoted_by_le2025_ci_gate": true,
+        "promoted_target": "podium (grid_logit)",
+        "forward_le2025_n216": {
+          "brier_tier1": 0.0659,
+          "brier_tier2": 0.0653,
+          "brier_diff": -0.00055,
+          "brier_ci95": [-0.00103, -0.00006],
+          "top3_hit_tier1": 0.2762,
+          "top3_hit_tier2": 0.2901
+        },
+        "replay_2026_n36": {
+          "brier_tier1": 0.0644,
+          "brier_tier2": 0.0639,
+          "brier_vs_legacy_grid_diff": -0.0021,
+          "brier_vs_legacy_grid_ci95": [-0.0041, -0.0001],
+          "log_loss_vs_legacy": [0.2299, 0.2200],
+          "spearman_vs_legacy": [0.4329, 0.4772],
+          "spearman_ci95": [0.0151, 0.0751]
+        },
+        "why_it_worked": "In 38-car pack racing with high caution/crash variance, finishing position is noisy. Laps-led rate, practice pace, and qualifying/penalty details capture true front-running speed orthogonal to past finishes."
+      },
+      "f1_and_formula_e": {
+        "promoted_by_le2025_ci_gate": false,
+        "why_not_promoted": "Tier 1 grid_position already encodes most of the weekend speed signal; current available addon columns did not pass the strict <=2025 95% CI improvement gate over Tier 1 grid_logit."
+      }
+    }
+  },
+  "v4_common_core_modeling_upgrades": {
+    "source_file": "antigravity_v4/output/review_v4/README.md",
+    "changes": [
+      "P1: Added log_loss, spearman, ndcg3; 3-seed averaging (21,42,84); strict <=2025 selection + single locked 2026 check.",
+      "P5: Removed high-cardinality ID One-Hot (driver_id, team, circuit, vehicle_model, vehicle_make) from trees/MLP; fixed broken Formula E MLP (early_stopping=False, hidden=(32,16), alpha=0.5).",
+      "P2: Added full-finishing-order Plackett-Luce (plackett_luce, grid_pl) with DNF right-censoring and unified Gumbel-Max podium+points sampling.",
+      "P3: Added 4-series hierarchical pooled Plackett-Luce (pooled_pl) fitting shared weights w_shared across all 4 series on season < validation_year, plus regularized series scale alpha_s and residuals delta_s."
+    ],
+    "selected_policies_locked_le2025": {
+      "f1": {"prerace_podium": "linear", "prerace_points": "lightgbm", "grid_podium": "grid_logit(Tier1)", "grid_points": "grid_rank(Tier1)", "season": {"earned_points": "recent_form", "championship_points": "recent_form", "rank": "recent_form"}},
+      "wrc": {"prerace_podium": "random_forest", "prerace_points": "hybrid", "grid_podium": null, "grid_points": null, "season": {"earned_points": "recent_form", "championship_points": "wrc_surface_form", "rank": "form_blend"}},
+      "formula_e": {"prerace_podium": "form_blend", "prerace_points": "pooled_pl", "grid_podium": "grid_logit(Tier1)", "grid_points": "grid_pl(Tier1)", "season": {"earned_points": "linear", "championship_points": "linear", "rank": "pooled_pl"}},
+      "nascar": {"prerace_podium": "linear", "prerace_points": "lightgbm", "grid_podium": "grid_logit(Tier2)", "grid_points": "grid_rank(Tier1)", "season": {"earned_points": "lightgbm", "championship_points": "lightgbm", "rank": "nascar_joint"}}
+    },
+    "oof_2022_2025_highlights_v3_tier0_to_v4": {
+      "formula_e_n64": {
+        "mlp": {"hit_pct": [15.1, 25.5], "brier": [0.1225, 0.1156], "log_loss": [0.4174, 0.3881], "spearman": [0.079, 0.241], "points_mae": [5.26, 5.15]},
+        "hybrid": {"hit_pct": [19.8, 31.2], "brier": [0.1157, 0.1093], "spearman": [0.240, 0.314]},
+        "form_blend": {"hit_pct": [30.7, 38.0], "brier": [0.1102, 0.1079], "log_loss": [0.3663, 0.3583], "ndcg3": 0.3324, "points_mae": [4.74, 4.54], "note": "Beats recent_form (35.4%) across ALL metrics"},
+        "pooled_pl": {"hit_pct": 30.7, "spearman": 0.3285, "note": "#1 Spearman across all 9 methods; beats single-series plackett_luce on every metric"}
+      },
+      "wrc_n53": {
+        "random_forest": {"hit_pct": [50.3, 52.2], "brier": [0.1756, 0.1734], "log_loss": [0.5109, 0.5060], "spearman": [0.453, 0.476], "points_mae": [6.23, 6.18]},
+        "lightgbm": {"hit_pct": [49.7, 51.6], "brier": [0.1797, 0.1748], "spearman": [0.431, 0.476], "points_mae": [6.19, 6.12]},
+        "plackett_luce": {"hit_pct": 54.7, "spearman": 0.4942, "ndcg3": 0.5206, "note": "#1 Hit%, Spearman, NDCG@3 across all methods"},
+        "pooled_pl": {"hit_pct": 54.1, "spearman": 0.4925, "ndcg3": 0.5108, "brier": 0.1795}
+      },
+      "f1_n92": {
+        "linear": {"hit_pct": 56.9, "brier": 0.0843, "log_loss": 0.2635, "spearman": 0.5990, "ndcg3": 0.6250},
+        "lightgbm": {"hit_pct": [53.3, 55.8], "brier": [0.0893, 0.0885], "points_mae": 3.29},
+        "plackett_luce_limitation": "Strong ranking (hit 55.8%, Spearman 0.593) but worse Brier (0.0965 vs linear 0.0843) because standard Plackett-Luce assumes uniform Gumbel(0,1) noise across ranks 1..20, under-sharpening F1 top-3 probabilities."
+      },
+      "nascar_n144": {
+        "mlp": {"brier": [0.0703, 0.0688], "log_loss": [0.2549, 0.2447], "spearman": [0.331, 0.387]},
+        "linear": {"hit_pct": [22.9, 24.3], "brier": 0.0687, "ndcg3": 0.2360, "points_mae": [9.34, 9.29]},
+        "hybrid": {"brier": 0.0687, "log_loss": 0.2442, "spearman": 0.3894},
+        "plackett_luce": {"spearman": 0.3879, "note": "#2 overall Spearman behind hybrid"}
+      }
+    },
+    "p3_hierarchical_pooling_research_findings": {
+      "shared_weights_top_signals": {
+        "rel_long_quality": 0.1394,
+        "rel_recent_points": 0.1330,
+        "rel_experience": 0.0823,
+        "rel_team_quality": 0.0591,
+        "rel_elo_fast": 0.0530,
+        "rel_team_edge": -0.0505,
+        "rel_circuit_quality": 0.0503,
+        "rel_elo_terrain": 0.0497
+      },
+      "series_predictability_scale_alpha_s": {
+        "f1": 1.413,
+        "wrc": 1.237,
+        "formula_e": 0.918,
+        "nascar": 0.797
+      },
+      "structural_insight": "The learned scale ordering F1 (1.413) > WRC (1.237) > FE (0.918) > NASCAR (0.797) directly connects to the ablation results: high-alpha disciplines (F1, WRC) are dominated by persistent machine/driver strength already captured by Tier 0/1 common features, whereas low-alpha high-parity disciplines (NASCAR) benefit most from orthogonal weekend/race-pace Tier 2 features."
+    },
+    "locked_2026_final_check_vs_legacy": {
+      "prerace": {
+        "f1_n23": {"hit_pct": [47.8, 53.6], "brier": [0.0890, 0.0801], "log_loss": [0.4510, 0.2391], "points_mae": [3.34, 3.00], "significant_metrics": ["log_loss", "points_mae"]},
+        "wrc_n13": {"hit_pct": [43.6, 38.5], "brier": [0.1974, 0.1932], "log_loss": [0.5639, 0.5422], "points_mae": [6.39, 6.73], "note": "Hit delta -5.1pp is within 13-race 95% CI (-15.4..+5.1pp)"},
+        "formula_e_n17": {"hit_pct": [31.4, 35.3], "brier": [0.1357, 0.1220], "log_loss": [0.8855, 0.4011], "points_mae": [5.64, 5.13], "significant_metrics": ["brier", "log_loss", "points_mae"]},
+        "nascar_n36": {"hit_pct": [31.5, 26.9], "brier": [0.0660, 0.0658], "spearman": [0.431, 0.448], "points_mae": [9.59, 9.48]}
+      },
+      "post_grid": {
+        "f1_n23": {"hit_pct": [65.2, 65.2], "brier": [0.0647, 0.0647], "points_mae": [2.73, 2.73]},
+        "formula_e_n17": {"hit_pct": [39.2, 39.2], "brier": [0.1192, 0.1192], "points_mae": [5.39, 4.89], "significant_metrics": ["points_mae (grid_pl, CI -0.79..-0.24)"]},
+        "nascar_n36": {"hit_pct": [31.5, 27.8], "brier": [0.0660, 0.0639], "log_loss": [0.2299, 0.2200], "spearman": [0.433, 0.477], "significant_metrics": ["brier", "log_loss", "spearman"]}
+      },
+      "season_projection_and_intervals": {
+        "f1": {"final_points_mae": [16.73, 16.85], "final_rank_mae": [1.60, 1.60], "interval_80_final_coverage": 0.800},
+        "wrc": {"final_points_mae": [18.73, 15.78], "published_final_points_mae": [19.72, 16.98], "final_rank_mae": [5.47, 5.53], "interval_80_final_coverage": 0.812},
+        "formula_e": {"final_points_mae": [20.35, 20.45], "published_final_points_mae": [20.35, 20.20], "final_rank_mae": [2.40, 2.90], "interval_80_final_coverage": 0.850},
+        "nascar": {"published_final_points_mae": [164.99, 133.22], "final_rank_mae": [3.20, 2.93], "interval_80_final_coverage": 0.719, "note": "Also improved <=2025 forward official points MAE from 333.93 to 251.05 (-82.88 pts)"}
+      }
+    }
+  },
+  "recommended_next_steps_for_future_addons_and_research": [
+    {
+      "priority": 1,
+      "target": "All 4 series (prospective 2027+)",
+      "action": "Capture timestamped official cutoff snapshots (rosters, grids, confirmed penalties, weather) and score on truly prospective races to separate feature value from historical cutoff uncertainty."
+    },
+    {
+      "priority": 2,
+      "target": "F1 and Formula E (post-qualifying grid)",
+      "action": "Add truly orthogonal current-weekend pace features: qualifying time gap to pole (%), explicit divergence between qualifying pace and penalized grid slot, and FP long-run race pace."
+    },
+    {
+      "priority": 3,
+      "target": "WRC (pre-race)",
+      "action": "Replace standings-approximated road order with official Day-1 road order + rain/surface weather interaction (which flips gravel sweeping penalty) + clean stage-time pace excluding mechanical retirements."
+    },
+    {
+      "priority": 4,
+      "target": "Plackett-Luce probability calibration (F1)",
+      "action": "Add post-hoc temperature scaling or position-weighted/top-heavy Plackett-Luce calibration so full-order ranking strength translates into optimal top-3 Brier/log_loss in high-alpha series like F1."
+    },
+    {
+      "priority": 5,
+      "target": "Regime-shift adaptation (P4)",
+      "action": "Test targeted team-prior shrinkage strictly at known technical regulation-change years (e.g., 2022, 2026) rather than blanket exponential sample_weight (which previously hurt rare-event Formula E podium OOF)."
+    }
+  ],
+  "verification_status": {
+    "unit_tests_passed": "14/14 (including analytical Plackett-Luce gradient check with DNF censoring, P1 metrics, P5 preprocessor, and contract/leak tests)",
+    "max_podium_mass_error": "< 1.5e-13 across all pre-race and grid predictions",
+    "leak_check": "All selection folds <= 2025; pooled_pl shared weights fit strictly on season < validation_year across all 4 series; deployment models trained_before = 2027"
+  }
+}

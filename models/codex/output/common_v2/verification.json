@@ -1,0 +1,30 @@
+{
+  "f1": {
+    "entries": 506,
+    "races": 23,
+    "mass_error": 3.552713678800501e-15,
+    "probability_error": 0.0,
+    "predicted_points_error": 0.0
+  },
+  "wrc": {
+    "entries": 137,
+    "races": 13,
+    "mass_error": 2.6645352591003757e-15,
+    "probability_error": 0.0,
+    "predicted_points_error": 0.0
+  },
+  "formula_e": {
+    "entries": 340,
+    "races": 17,
+    "mass_error": 3.1086244689504383e-15,
+    "probability_error": 0.0,
+    "predicted_points_error": 0.0
+  },
+  "nascar": {
+    "entries": 1363,
+    "races": 36,
+    "mass_error": 4.884981308350689e-15,
+    "probability_error": 0.0,
+    "predicted_points_error": 0.0
+  }
+}

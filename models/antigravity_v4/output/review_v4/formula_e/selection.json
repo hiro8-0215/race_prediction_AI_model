@@ -1,0 +1,26 @@
+[
+  {
+    "series": "formula_e",
+    "latest_training_season": 2025,
+    "test_season": 2026,
+    "training_races": 103,
+    "podium_method": "form_blend",
+    "points_method": "pooled_pl",
+    "season_method": "linear",
+    "season_methods": {
+      "earned_points": "linear",
+      "championship_points": "linear",
+      "rank": "pooled_pl"
+    },
+    "hybrid_lightgbm_podium_weight": 0.9,
+    "hybrid_lightgbm_points_weight": 1.0,
+    "form_blend_podium": [
+      "pooled_pl",
+      0.6
+    ],
+    "form_blend_points": [
+      "plackett_luce",
+      0.6
+    ]
+  }
+]

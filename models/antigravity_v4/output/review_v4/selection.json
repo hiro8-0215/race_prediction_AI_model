@@ -1,0 +1,98 @@
+[
+  {
+    "series": "f1",
+    "latest_training_season": 2025,
+    "test_season": 2026,
+    "training_races": 152,
+    "podium_method": "linear",
+    "points_method": "lightgbm",
+    "season_method": "recent_form",
+    "season_methods": {
+      "earned_points": "recent_form",
+      "championship_points": "recent_form",
+      "rank": "recent_form"
+    },
+    "hybrid_lightgbm_podium_weight": 0.25,
+    "hybrid_lightgbm_points_weight": 1.0,
+    "form_blend_podium": [
+      "linear",
+      0.6
+    ],
+    "form_blend_points": [
+      "lightgbm",
+      0.6
+    ]
+  },
+  {
+    "series": "wrc",
+    "latest_training_season": 2025,
+    "test_season": 2026,
+    "training_races": 85,
+    "podium_method": "random_forest",
+    "points_method": "hybrid",
+    "season_method": "recent_form",
+    "season_methods": {
+      "earned_points": "recent_form",
+      "championship_points": "wrc_surface_form",
+      "rank": "form_blend"
+    },
+    "hybrid_lightgbm_podium_weight": 0.9,
+    "hybrid_lightgbm_points_weight": 0.75,
+    "form_blend_podium": [
+      "linear",
+      0.6
+    ],
+    "form_blend_points": [
+      "mlp",
+      0.6
+    ]
+  },
+  {
+    "series": "formula_e",
+    "latest_training_season": 2025,
+    "test_season": 2026,
+    "training_races": 103,
+    "podium_method": "form_blend",
+    "points_method": "pooled_pl",
+    "season_method": "linear",
+    "season_methods": {
+      "earned_points": "linear",
+      "championship_points": "linear",
+      "rank": "pooled_pl"
+    },
+    "hybrid_lightgbm_podium_weight": 0.9,
+    "hybrid_lightgbm_points_weight": 1.0,
+    "form_blend_podium": [
+      "pooled_pl",
+      0.6
+    ],
+    "form_blend_points": [
+      "plackett_luce",
+      0.6
+    ]
+  },
+  {
+    "series": "nascar",
+    "latest_training_season": 2025,
+    "test_season": 2026,
+    "training_races": 252,
+    "podium_method": "linear",
+    "points_method": "lightgbm",
+    "season_method": "lightgbm",
+    "season_methods": {
+      "earned_points": "lightgbm",
+      "championship_points": "lightgbm",
+      "rank": "nascar_joint"
+    },
+    "hybrid_lightgbm_podium_weight": 0.25,
+    "hybrid_lightgbm_points_weight": 1.0,
+    "form_blend_podium": [
+      "random_forest",
+      0.6
+    ],
+    "form_blend_points": [
+      "random_forest",
+      0.6
+    ]
+  }
+]

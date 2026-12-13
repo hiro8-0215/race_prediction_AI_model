@@ -1,0 +1,29 @@
+{
+  "2023": {
+    "half_life": 0,
+    "temperature": 0.9,
+    "recent_weight": 0.2,
+    "correction_weight": 0.0,
+    "rank_key": "h0_t0.9_r0.2",
+    "selection_races": 87,
+    "cutoff": "2023-01-13T00:00:00"
+  },
+  "2024": {
+    "half_life": 0,
+    "temperature": 0.85,
+    "recent_weight": 0.2,
+    "correction_weight": 0.0,
+    "rank_key": "h0_t0.85_r0.2",
+    "selection_races": 174,
+    "cutoff": "2024-01-12T00:00:00"
+  },
+  "2025": {
+    "half_life": 0,
+    "temperature": 0.9,
+    "recent_weight": 0.2,
+    "correction_weight": 0.0,
+    "rank_key": "h0_t0.9_r0.2",
+    "selection_races": 262,
+    "cutoff": "2024-12-06T00:00:00"
+  }
+}

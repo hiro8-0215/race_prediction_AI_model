@@ -1,0 +1,13 @@
+{
+  "max_error": {
+    "probability": 1.1102230246251565e-16,
+    "predicted_points": 7.105427357601002e-15
+  },
+  "entries": 11507,
+  "races": 442,
+  "data": {
+    "policy.json": "3ee0677868c47eee751afc976bcca9f6b93decdfc44bce970639ee016732fa5b",
+    "races.csv": "c894c52a6bffd8c4459c32273281897995ce2c960274102571e0fe0f493b0f42",
+    "published_inputs.json": "8598069c978b10e2ae77fc6ddbb07dcb2ba8c67a09d1d7326ed46d7e1200b0e5"
+  }
+}

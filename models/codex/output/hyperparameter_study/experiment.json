@@ -1,0 +1,343 @@
+{
+  "seed": 21,
+  "replay_year": 2026,
+  "tree_defaults": {
+    "n_estimators": 150,
+    "learning_rate": 0.035,
+    "num_leaves": 15,
+    "min_child_samples": 18,
+    "feature_fraction": 0.85,
+    "reg_lambda": 1.0,
+    "random_state": 21,
+    "n_jobs": 2,
+    "verbosity": -1
+  },
+  "tree_overrides": {
+    "lgbm_default": {},
+    "lgbm_rate_0.025": {
+      "learning_rate": 0.025
+    },
+    "lgbm_rate_0.03": {
+      "learning_rate": 0.03
+    },
+    "lgbm_rate_0.04": {
+      "learning_rate": 0.04
+    },
+    "lgbm_rate_0.05": {
+      "learning_rate": 0.05
+    },
+    "lgbm_trees_120": {
+      "n_estimators": 120
+    },
+    "lgbm_trees_180": {
+      "n_estimators": 180
+    },
+    "lgbm_trees_225": {
+      "n_estimators": 225
+    },
+    "lgbm_trees_300": {
+      "n_estimators": 300
+    },
+    "lgbm_trees_600": {
+      "n_estimators": 600
+    },
+    "lgbm_leaves_7": {
+      "num_leaves": 7
+    },
+    "lgbm_leaves_12": {
+      "num_leaves": 12
+    },
+    "lgbm_leaves_20": {
+      "num_leaves": 20
+    },
+    "lgbm_leaves_31": {
+      "num_leaves": 31
+    },
+    "lgbm_leaves_63": {
+      "num_leaves": 63
+    },
+    "lgbm_min_child_12": {
+      "min_child_samples": 12
+    },
+    "lgbm_min_child_26": {
+      "min_child_samples": 26
+    },
+    "lgbm_lambda_0.5": {
+      "reg_lambda": 0.5
+    },
+    "lgbm_lambda_2.0": {
+      "reg_lambda": 2.0
+    },
+    "lgbm_slow_300": {
+      "learning_rate": 0.02,
+      "n_estimators": 300
+    },
+    "lgbm_slow_600": {
+      "learning_rate": 0.012,
+      "n_estimators": 600
+    }
+  },
+  "mlp_defaults": {
+    "hidden_layer_sizes": [
+      32,
+      16
+    ],
+    "alpha": 0.12,
+    "batch_size": 128,
+    "max_iter": 130,
+    "learning_rate_init": 0.002,
+    "n_iter_no_change": 14
+  },
+  "mlp_overrides": {
+    "mlp_default": {},
+    "mlp_rate_0.001": {
+      "learning_rate_init": 0.001
+    },
+    "mlp_rate_0.0015": {
+      "learning_rate_init": 0.0015
+    },
+    "mlp_rate_0.0025": {
+      "learning_rate_init": 0.0025
+    },
+    "mlp_rate_0.003": {
+      "learning_rate_init": 0.003
+    },
+    "mlp_epochs_65": {
+      "max_iter": 65
+    },
+    "mlp_epochs_100": {
+      "max_iter": 100
+    },
+    "mlp_epochs_160": {
+      "max_iter": 160
+    },
+    "mlp_epochs_260": {
+      "max_iter": 260
+    },
+    "mlp_alpha_0.06": {
+      "alpha": 0.06
+    },
+    "mlp_alpha_0.24": {
+      "alpha": 0.24
+    },
+    "mlp_batch_64": {
+      "batch_size": 64
+    },
+    "mlp_width_64_32": {
+      "hidden_layer_sizes": [
+        64,
+        32
+      ]
+    },
+    "mlp_width_128_64_32": {
+      "hidden_layer_sizes": [
+        128,
+        64,
+        32
+      ]
+    },
+    "mlp_slow_260": {
+      "learning_rate_init": 0.001,
+      "max_iter": 260
+    }
+  },
+  "archived_controls": [
+    {
+      "series": "f1",
+      "season": 2020,
+      "tree_points": 3.552713678800501e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "f1",
+      "season": 2021,
+      "tree_points": 3.552713678800501e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "f1",
+      "season": 2022,
+      "tree_points": 3.552713678800501e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "f1",
+      "season": 2023,
+      "tree_points": 3.552713678800501e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "f1",
+      "season": 2024,
+      "tree_points": 3.552713678800501e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "f1",
+      "season": 2025,
+      "tree_points": 3.552713678800501e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "f1",
+      "season": 2026,
+      "tree_points": 3.552713678800501e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "wrc",
+      "season": 2020,
+      "tree_points": 3.552713678800501e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "wrc",
+      "season": 2021,
+      "tree_points": 1.7763568394002505e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "wrc",
+      "season": 2022,
+      "tree_points": 3.552713678800501e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "wrc",
+      "season": 2023,
+      "tree_points": 3.552713678800501e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "wrc",
+      "season": 2024,
+      "tree_points": 3.552713678800501e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "wrc",
+      "season": 2025,
+      "tree_points": 3.552713678800501e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "wrc",
+      "season": 2026,
+      "tree_points": 3.552713678800501e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "formula_e",
+      "season": 2020,
+      "tree_points": 1.7763568394002505e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "formula_e",
+      "season": 2021,
+      "tree_points": 1.7763568394002505e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "formula_e",
+      "season": 2022,
+      "tree_points": 8.881784197001252e-16,
+      "mlp_points": 1.7763568394002505e-15,
+      "mlp_probability": 9.75781955236954e-17
+    },
+    {
+      "series": "formula_e",
+      "season": 2023,
+      "tree_points": 1.7763568394002505e-15,
+      "mlp_points": 1.7763568394002505e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "formula_e",
+      "season": 2024,
+      "tree_points": 1.7763568394002505e-15,
+      "mlp_points": 3.552713678800501e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "formula_e",
+      "season": 2025,
+      "tree_points": 1.7763568394002505e-15,
+      "mlp_points": 1.7763568394002505e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "formula_e",
+      "season": 2026,
+      "tree_points": 8.881784197001252e-16,
+      "mlp_points": 1.7763568394002505e-15,
+      "mlp_probability": 9.80118763926896e-17
+    },
+    {
+      "series": "nascar",
+      "season": 2020,
+      "tree_points": 7.105427357601002e-15,
+      "mlp_points": 7.105427357601002e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "nascar",
+      "season": 2021,
+      "tree_points": 7.105427357601002e-15,
+      "mlp_points": 7.105427357601002e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "nascar",
+      "season": 2022,
+      "tree_points": 7.105427357601002e-15,
+      "mlp_points": 7.105427357601002e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "nascar",
+      "season": 2023,
+      "tree_points": 7.105427357601002e-15,
+      "mlp_points": 7.105427357601002e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "nascar",
+      "season": 2024,
+      "tree_points": 7.105427357601002e-15,
+      "mlp_points": 7.105427357601002e-15,
+      "mlp_probability": 3.885780586188048e-16
+    },
+    {
+      "series": "nascar",
+      "season": 2025,
+      "tree_points": 7.105427357601002e-15,
+      "mlp_points": 7.105427357601002e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    },
+    {
+      "series": "nascar",
+      "season": 2026,
+      "tree_points": 7.105427357601002e-15,
+      "mlp_points": 7.105427357601002e-15,
+      "mlp_probability": 1.1102230246251565e-16
+    }
+  ],
+  "seconds": 830.5725323999941
+}

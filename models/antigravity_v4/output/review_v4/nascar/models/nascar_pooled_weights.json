@@ -1,0 +1,37 @@
+{
+  "series": "nascar",
+  "trained_before": 2026,
+  "shared_weights": {
+    "rel_elo_fast": 0.05299632084284163,
+    "rel_elo_slow": -0.04228562016999099,
+    "rel_elo_terrain": 0.04970602066774711,
+    "rel_recent_quality": 0.009951385459420379,
+    "rel_long_quality": 0.1393702932634353,
+    "rel_exp_quality": -0.019948647500831605,
+    "rel_recent_podium": -0.008882978134117512,
+    "rel_recent_points": 0.13301309756127977,
+    "rel_team_quality": 0.05914298973214766,
+    "rel_team_edge": -0.05049483385571623,
+    "rel_circuit_quality": 0.050308360556645636,
+    "rel_track_quality": 0.026449674206718628,
+    "rel_experience": 0.08234992555922088,
+    "rel_absence": -0.0020012660775472857
+  },
+  "series_scale_alpha": 0.7967450388166236,
+  "series_residuals": {
+    "rel_elo_fast": -0.06861444484126891,
+    "rel_elo_slow": 0.0547298944376842,
+    "rel_elo_terrain": 0.01714612816292825,
+    "rel_recent_quality": 0.073891633476662,
+    "rel_long_quality": -0.15287167229448073,
+    "rel_exp_quality": 0.02967738059425573,
+    "rel_recent_podium": 0.011533935156759916,
+    "rel_recent_points": 0.006732639401935995,
+    "rel_team_quality": 0.012337322365830981,
+    "rel_team_edge": -0.02698433336948202,
+    "rel_circuit_quality": 0.005321540177728921,
+    "rel_track_quality": 0.07402939534645385,
+    "rel_experience": 0.01078597019869565,
+    "rel_absence": -0.0220201707765065
+  }
+}

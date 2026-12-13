@@ -1,0 +1,404 @@
+series,season,team,vehicle_make,brand
+f1,2019,toro-rosso,honda,honda
+f1,2019,alfa-romeo,ferrari,ferrari
+f1,2019,mclaren,renault,renault
+f1,2019,ferrari,ferrari,ferrari
+f1,2019,renault,renault,renault
+f1,2019,williams,mercedes,mercedes
+f1,2019,haas,ferrari,ferrari
+f1,2019,racing-point,bwt-mercedes,mercedes
+f1,2019,mercedes,mercedes,mercedes
+f1,2019,red-bull,honda,honda
+f1,2020,red-bull,honda,honda
+f1,2020,alfa-romeo,ferrari,ferrari
+f1,2020,mclaren,renault,renault
+f1,2020,ferrari,ferrari,ferrari
+f1,2020,renault,renault,renault
+f1,2020,alphatauri,honda,honda
+f1,2020,williams,mercedes,mercedes
+f1,2020,haas,ferrari,ferrari
+f1,2020,racing-point,bwt-mercedes,mercedes
+f1,2020,mercedes,mercedes,mercedes
+f1,2021,alfa-romeo,ferrari,ferrari
+f1,2021,ferrari,ferrari,ferrari
+f1,2021,mclaren,mercedes,mercedes
+f1,2021,alpine,renault,renault
+f1,2021,williams,mercedes,mercedes
+f1,2021,aston-martin,mercedes,mercedes
+f1,2021,mercedes,mercedes,mercedes
+f1,2021,red-bull,honda,honda
+f1,2021,haas,ferrari,ferrari
+f1,2021,alphatauri,honda,honda
+f1,2022,williams,mercedes,mercedes
+f1,2022,ferrari,ferrari,ferrari
+f1,2022,mclaren,mercedes,mercedes
+f1,2022,alpine,renault,renault
+f1,2022,mercedes,mercedes,mercedes
+f1,2022,alfa-romeo,ferrari,ferrari
+f1,2022,haas,ferrari,ferrari
+f1,2022,aston-martin,mercedes,mercedes
+f1,2022,red-bull,rbpt,honda-rbpt
+f1,2022,alphatauri,rbpt,honda-rbpt
+f1,2023,williams,mercedes,mercedes
+f1,2023,ferrari,ferrari,ferrari
+f1,2023,alpine,renault,renault
+f1,2023,aston-martin,mercedes,mercedes
+f1,2023,mercedes,mercedes,mercedes
+f1,2023,alfa-romeo,ferrari,ferrari
+f1,2023,haas,ferrari,ferrari
+f1,2023,mclaren,mercedes,mercedes
+f1,2023,red-bull,honda-rbpt,honda-rbpt
+f1,2023,alphatauri,honda-rbpt,honda-rbpt
+f1,2024,williams,mercedes,mercedes
+f1,2024,ferrari,ferrari,ferrari
+f1,2024,rb,honda-rbpt,honda-rbpt
+f1,2024,alpine,renault,renault
+f1,2024,aston-martin,mercedes,mercedes
+f1,2024,mercedes,mercedes,mercedes
+f1,2024,kick-sauber,ferrari,ferrari
+f1,2024,haas,ferrari,ferrari
+f1,2024,mclaren,mercedes,mercedes
+f1,2024,red-bull,honda-rbpt,honda-rbpt
+f1,2025,williams,mercedes,mercedes
+f1,2025,ferrari,ferrari,ferrari
+f1,2025,haas,ferrari,ferrari
+f1,2025,aston-martin,mercedes,mercedes
+f1,2025,kick-sauber,ferrari,ferrari
+f1,2025,mercedes,mercedes,mercedes
+f1,2025,racing-bulls,honda-rbpt,honda-rbpt
+f1,2025,alpine,renault,renault
+f1,2025,mclaren,mercedes,mercedes
+f1,2025,red-bull,honda-rbpt,honda-rbpt
+f1,2026,williams,mercedes,mercedes
+f1,2026,racing-bulls,red-bull-ford,red-bull-ford
+f1,2026,ferrari,ferrari,ferrari
+f1,2026,haas,ferrari,ferrari
+f1,2026,aston-martin,honda,honda
+f1,2026,alpine,mercedes,mercedes
+f1,2026,audi,audi,audi
+f1,2026,mercedes,mercedes,mercedes
+f1,2026,red-bull,red-bull-ford,red-bull-ford
+f1,2026,mclaren,mercedes,mercedes
+f1,2026,cadillac,ferrari,ferrari
+formula_e,2019,bmw-i-andretti-motorsport,,bmw
+formula_e,2019,ds-techeetah-formula-e-team,,stellantis
+formula_e,2019,audi-sport-abt-schaeffler,,audi
+formula_e,2019,venturi-formula-e-team,,venturi
+formula_e,2019,mahindra-racing,,mahindra
+formula_e,2019,hwa-racelab,,venturi
+formula_e,2019,geox-dragon,,penske
+formula_e,2019,__unreported__,,
+formula_e,2019,panasonic-jaguar-racing,,jaguar
+formula_e,2019,nissan-e-dams,,nissan
+formula_e,2019,nio-formula-e-team,,nio
+formula_e,2019,envision-virgin-racing,,audi
+formula_e,2020,bmw-i-andretti-motorsport,,bmw
+formula_e,2020,tag-heuer-porsche-formula-e-team,,porsche
+formula_e,2020,__unreported__,,
+formula_e,2020,geox-dragon,,penske
+formula_e,2020,audi-sport-abt-schaeffler,,audi
+formula_e,2020,rokit-venturi-racing,,mercedes
+formula_e,2020,panasonic-jaguar-racing,,jaguar
+formula_e,2020,ds-techeetah,,stellantis
+formula_e,2020,mahindra-racing,,mahindra
+formula_e,2020,nio-333-fe-team,,nio
+formula_e,2020,mercedes-benz-eq-formula-e-team,,mercedes
+formula_e,2020,nissan-e-dams,,nissan
+formula_e,2020,envision-virgin-racing,,audi
+formula_e,2021,mahindra-racing,,mahindra
+formula_e,2021,tag-heuer-porsche-formula-e-team,,porsche
+formula_e,2021,ds-techeetah,,stellantis
+formula_e,2021,rokit-venturi-racing,,mercedes
+formula_e,2021,bmw-i-andretti-motorsport,,bmw
+formula_e,2021,audi-sport-abt-schaeffler,,audi
+formula_e,2021,jaguar-racing,,jaguar
+formula_e,2021,envision-virgin-racing,,audi
+formula_e,2021,dragon-penske-autosport,,penske
+formula_e,2021,mercedes-eq-formula-e-team,,mercedes
+formula_e,2021,nissan-e-dams,,nissan
+formula_e,2021,nio-333-fe-team,,nio
+formula_e,2022,mahindra-racing,,mahindra
+formula_e,2022,tag-heuer-porsche-formula-e-team,,porsche
+formula_e,2022,ds-techeetah,,stellantis
+formula_e,2022,dragon-penske-autosport,,penske
+formula_e,2022,nio-333-fe-team,,nio
+formula_e,2022,rokit-venturi-racing,,mercedes
+formula_e,2022,avalanche-andretti-formula-e,,bmw
+formula_e,2022,nissan-e-dams,,nissan
+formula_e,2022,jaguar-tcs-racing,,jaguar
+formula_e,2022,envision-racing,,audi
+formula_e,2022,mercedes-eq-formula-e-team,,mercedes
+formula_e,2023,avalanche-andretti-formula-e,,porsche
+formula_e,2023,tag-heuer-porsche-formula-e-team,,porsche
+formula_e,2023,nio-333-racing,,nio
+formula_e,2023,maserati-msg-racing,,stellantis
+formula_e,2023,neom-mclaren-formula-e-team,,nissan
+formula_e,2023,ds-penske,,stellantis
+formula_e,2023,mahindra-racing,,mahindra
+formula_e,2023,jaguar-tcs-racing,,jaguar
+formula_e,2023,envision-racing,,jaguar
+formula_e,2023,abt-cupra-formula-e-team,,mahindra
+formula_e,2023,nissan-formula-e-team,,nissan
+formula_e,2023,__unreported__,,
+formula_e,2024,tag-heuer-porsche-formula-e-team,,porsche
+formula_e,2024,ert-formula-e-team,,nio
+formula_e,2024,mahindra-racing,,mahindra
+formula_e,2024,andretti-formula-e,,porsche
+formula_e,2024,neom-mclaren-formula-e-team,,nissan
+formula_e,2024,ds-penske,,stellantis
+formula_e,2024,maserati-msg-racing,,stellantis
+formula_e,2024,abt-cupra-formula-e-team,,mahindra
+formula_e,2024,jaguar-tcs-racing,,jaguar
+formula_e,2024,nissan-formula-e-team,,nissan
+formula_e,2024,envision-racing,,jaguar
+formula_e,2024,__unreported__,,
+formula_e,2025,tag-heuer-porsche-formula-e-team,,porsche
+formula_e,2025,cupra-kiro,,porsche
+formula_e,2025,mahindra-racing,,mahindra
+formula_e,2025,andretti-formula-e,,porsche
+formula_e,2025,maserati-msg-racing,,stellantis
+formula_e,2025,ds-penske,,stellantis
+formula_e,2025,lola-yamaha-abt-formula-e-team,,lola
+formula_e,2025,jaguar-tcs-racing,,jaguar
+formula_e,2025,nissan-formula-e-team,,nissan
+formula_e,2025,envision-racing,,jaguar
+formula_e,2025,neom-mclaren-formula-e-team,,nissan
+formula_e,2026,jaguar-tcs-racing,,jaguar
+formula_e,2026,cupra-kiro,,porsche
+formula_e,2026,mahindra-racing,,mahindra
+formula_e,2026,andretti-formula-e,,porsche
+formula_e,2026,citroen-racing,,stellantis
+formula_e,2026,envision-racing,,jaguar
+formula_e,2026,lola-yamaha-abt-formula-e-team,,lola
+formula_e,2026,ds-penske,,stellantis
+formula_e,2026,porsche-formula-e-team,,porsche
+formula_e,2026,nissan-formula-e-team,,nissan
+nascar,2019,beard motorsports,Chevrolet,Chevrolet
+nascar,2019,joe gibbs racing,Toyota,Toyota
+nascar,2019,stewart-haas racing,Ford,Ford
+nascar,2019,hendrick motorsports,Chevrolet,Chevrolet
+nascar,2019,team penske,Ford,Ford
+nascar,2019,spire motorsports,Chevrolet,Chevrolet
+nascar,2019,germain racing,Chevrolet,Chevrolet
+nascar,2019,wood brothers racing,Ford,Ford
+nascar,2019,roush fenway racing,Ford,Ford
+nascar,2019,front row motorsports,Ford,Ford
+nascar,2019,starcom racing,Chevrolet,Chevrolet
+nascar,2019,richard childress racing,Chevrolet,Chevrolet
+nascar,2019,gaunt brothers racing,Toyota,Toyota
+nascar,2019,leavine family racing,Toyota,Toyota
+nascar,2019,tommy baldwin racing,Chevrolet,Chevrolet
+nascar,2019,petty ware racing,Ford,Ford
+nascar,2019,jtg daugherty racing,Chevrolet,Chevrolet
+nascar,2019,premium motorsports,Chevrolet,Chevrolet
+nascar,2019,motorsports business management,Toyota,Toyota
+nascar,2019,richard petty motorsports,Chevrolet,Chevrolet
+nascar,2019,chip ganassi racing,Chevrolet,Chevrolet
+nascar,2019,go fas racing,Ford,Ford
+nascar,2019,rick ware racing,Chevrolet,Chevrolet
+nascar,2019,rick ware racing,Ford,Ford
+nascar,2019,xci racing,Toyota,Toyota
+nascar,2019,motorsports business management,Chevrolet,Chevrolet
+nascar,2019,petty ware racing,Chevrolet,Chevrolet
+nascar,2020,beard motorsports,Chevrolet,Chevrolet
+nascar,2020,joe gibbs racing,Toyota,Toyota
+nascar,2020,stewart-haas racing,Ford,Ford
+nascar,2020,hendrick motorsports,Chevrolet,Chevrolet
+nascar,2020,team penske,Ford,Ford
+nascar,2020,roush fenway racing,Ford,Ford
+nascar,2020,rick ware racing,Ford,Ford
+nascar,2020,premium motorsports,Chevrolet,Chevrolet
+nascar,2020,front row motorsports,Ford,Ford
+nascar,2020,richard childress racing,Chevrolet,Chevrolet
+nascar,2020,jtg daugherty racing,Chevrolet,Chevrolet
+nascar,2020,wood brothers racing,Ford,Ford
+nascar,2020,motorsports business management,Ford,Ford
+nascar,2020,spire motorsports,Chevrolet,Chevrolet
+nascar,2020,petty ware racing,Chevrolet,Chevrolet
+nascar,2020,germain racing,Chevrolet,Chevrolet
+nascar,2020,richard petty motorsports,Chevrolet,Chevrolet
+nascar,2020,chip ganassi racing,Chevrolet,Chevrolet
+nascar,2020,go fas racing,Ford,Ford
+nascar,2020,gaunt brothers racing,Toyota,Toyota
+nascar,2020,leavine family racing,Toyota,Toyota
+nascar,2020,kaulig racing,Chevrolet,Chevrolet
+nascar,2020,starcom racing,Chevrolet,Chevrolet
+nascar,2020,motorsports business management,Toyota,Toyota
+nascar,2020,rick ware racing,Chevrolet,Chevrolet
+nascar,2020,b.j. mcleod motorsports,Chevrolet,Chevrolet
+nascar,2020,petty ware racing,Ford,Ford
+nascar,2020,tommy baldwin racing,Chevrolet,Chevrolet
+nascar,2020,b.j. mcleod motorsports,Ford,Ford
+nascar,2020,team keller racing,Chevrolet,Chevrolet
+nascar,2021,joe gibbs racing,Toyota,Toyota
+nascar,2021,stewart-haas racing,Ford,Ford
+nascar,2021,team penske,Ford,Ford
+nascar,2021,spire motorsports,Chevrolet,Chevrolet
+nascar,2021,roush fenway racing,Ford,Ford
+nascar,2021,front row motorsports,Ford,Ford
+nascar,2021,richard childress racing,Chevrolet,Chevrolet
+nascar,2021,jtg daugherty racing,Chevrolet,Chevrolet
+nascar,2021,wood brothers racing,Ford,Ford
+nascar,2021,live fast motorsports,Ford,Ford
+nascar,2021,motorsports business management,Ford,Ford
+nascar,2021,chip ganassi racing,Chevrolet,Chevrolet
+nascar,2021,rick ware racing,Ford,Ford
+nascar,2021,gaunt brothers racing,Toyota,Toyota
+nascar,2021,23xi racing,Toyota,Toyota
+nascar,2021,hendrick motorsports,Chevrolet,Chevrolet
+nascar,2021,richard petty motorsports,Chevrolet,Chevrolet
+nascar,2021,trackhouse racing,Chevrolet,Chevrolet
+nascar,2021,petty ware racing,Chevrolet,Chevrolet
+nascar,2021,kaulig racing,Chevrolet,Chevrolet
+nascar,2021,beard motorsports,Chevrolet,Chevrolet
+nascar,2021,starcom racing,Chevrolet,Chevrolet
+nascar,2021,rick ware racing,Chevrolet,Chevrolet
+nascar,2021,motorsports business management,Toyota,Toyota
+nascar,2021,b.j. mcleod motorsports,Ford,Ford
+nascar,2022,joe gibbs racing,Toyota,Toyota
+nascar,2022,stewart-haas racing,Ford,Ford
+nascar,2022,roush fenway keselowski racing,Ford,Ford
+nascar,2022,ny racing team,Chevrolet,Chevrolet
+nascar,2022,rick ware racing,Ford,Ford
+nascar,2022,motorsports business management,Ford,Ford
+nascar,2022,spire motorsports,Chevrolet,Chevrolet
+nascar,2022,team hezeberg,Ford,Ford
+nascar,2022,front row motorsports,Ford,Ford
+nascar,2022,team penske,Ford,Ford
+nascar,2022,richard childress racing,Chevrolet,Chevrolet
+nascar,2022,jtg daugherty racing,Chevrolet,Chevrolet
+nascar,2022,live fast motorsports,Ford,Ford
+nascar,2022,trackhouse racing,Chevrolet,Chevrolet
+nascar,2022,petty gms motorsports,Chevrolet,Chevrolet
+nascar,2022,23xi racing,Toyota,Toyota
+nascar,2022,hendrick motorsports,Chevrolet,Chevrolet
+nascar,2022,kaulig racing,Chevrolet,Chevrolet
+nascar,2022,tmt racing,Chevrolet,Chevrolet
+nascar,2022,wood brothers racing,Ford,Ford
+nascar,2022,beard motorsports,Chevrolet,Chevrolet
+nascar,2022,team hezeberg,Toyota,Toyota
+nascar,2022,rfk racing,Ford,Ford
+nascar,2022,petty gms,Chevrolet,Chevrolet
+nascar,2023,joe gibbs racing,Toyota,Toyota
+nascar,2023,stewart-haas racing,Ford,Ford
+nascar,2023,legacy motor club,Chevrolet,Chevrolet
+nascar,2023,rfk racing,Ford,Ford
+nascar,2023,kaulig racing,Chevrolet,Chevrolet
+nascar,2023,front row motorsports,Ford,Ford
+nascar,2023,team penske,Ford,Ford
+nascar,2023,richard childress racing,Chevrolet,Chevrolet
+nascar,2023,jtg daugherty racing,Chevrolet,Chevrolet
+nascar,2023,live fast motorsports,Chevrolet,Chevrolet
+nascar,2023,trackhouse racing,Chevrolet,Chevrolet
+nascar,2023,spire motorsports,Chevrolet,Chevrolet
+nascar,2023,23xi racing,Toyota,Toyota
+nascar,2023,hendrick motorsports,Chevrolet,Chevrolet
+nascar,2023,rick ware racing,Ford,Ford
+nascar,2023,beard motorsports,Chevrolet,Chevrolet
+nascar,2023,wood brothers racing,Ford,Ford
+nascar,2023,tmt racing,Chevrolet,Chevrolet
+nascar,2024,joe gibbs racing,Toyota,Toyota
+nascar,2024,legacy motor club,Toyota,Toyota
+nascar,2024,rfk racing,Ford,Ford
+nascar,2024,ny racing team,Chevrolet,Chevrolet
+nascar,2024,kaulig racing,Chevrolet,Chevrolet
+nascar,2024,front row motorsports,Ford,Ford
+nascar,2024,team penske,Ford,Ford
+nascar,2024,richard childress racing,Chevrolet,Chevrolet
+nascar,2024,jtg daugherty racing,Chevrolet,Chevrolet
+nascar,2024,live fast motorsports,Chevrolet,Chevrolet
+nascar,2024,trackhouse racing,Chevrolet,Chevrolet
+nascar,2024,23xi racing,Toyota,Toyota
+nascar,2024,hendrick motorsports,Chevrolet,Chevrolet
+nascar,2024,stewart-haas racing,Ford,Ford
+nascar,2024,spire motorsports,Chevrolet,Chevrolet
+nascar,2024,rick ware racing,Ford,Ford
+nascar,2024,wood brothers racing,Ford,Ford
+nascar,2024,beard motorsports,Chevrolet,Chevrolet
+nascar,2024,power source,Ford,Ford
+nascar,2024,team amerivet,Chevrolet,Chevrolet
+nascar,2025,joe gibbs racing,Toyota,Toyota
+nascar,2025,legacy motor club,Toyota,Toyota
+nascar,2025,rfk racing,Ford,Ford
+nascar,2025,tricon garage,Toyota,Toyota
+nascar,2025,jr motorsports,Chevrolet,Chevrolet
+nascar,2025,ny racing team,Chevrolet,Chevrolet
+nascar,2025,kaulig racing,Chevrolet,Chevrolet
+nascar,2025,spire motorsports,Chevrolet,Chevrolet
+nascar,2025,team penske,Ford,Ford
+nascar,2025,richard childress racing,Chevrolet,Chevrolet
+nascar,2025,hyak motorsports,Chevrolet,Chevrolet
+nascar,2025,live fast motorsports,Chevrolet,Chevrolet
+nascar,2025,trackhouse racing,Chevrolet,Chevrolet
+nascar,2025,23xi racing,Toyota,Toyota
+nascar,2025,hendrick motorsports,Chevrolet,Chevrolet
+nascar,2025,rick ware racing,Ford,Ford
+nascar,2025,haas factory team,Ford,Ford
+nascar,2025,wood brothers racing,Ford,Ford
+nascar,2025,front row motorsports,Ford,Ford
+nascar,2025,beard motorsports,Chevrolet,Chevrolet
+nascar,2025,power source,Ford,Ford
+nascar,2025,garage 66,Ford,Ford
+nascar,2025,team amerivet,Chevrolet,Chevrolet
+nascar,2026,joe gibbs racing,Toyota,Toyota
+nascar,2026,legacy motor club,Toyota,Toyota
+nascar,2026,rfk racing,Ford,Ford
+nascar,2026,garage 66,Ford,Ford
+nascar,2026,jr motorsports,Chevrolet,Chevrolet
+nascar,2026,ny racing team,Chevrolet,Chevrolet
+nascar,2026,kaulig racing,Chevrolet,Chevrolet
+nascar,2026,spire motorsports,Chevrolet,Chevrolet
+nascar,2026,team penske,Ford,Ford
+nascar,2026,richard childress racing,Chevrolet,Chevrolet
+nascar,2026,hyak motorsports,Chevrolet,Chevrolet
+nascar,2026,live fast motorsports,Chevrolet,Chevrolet
+nascar,2026,trackhouse racing,Chevrolet,Chevrolet
+nascar,2026,23xi racing,Toyota,Toyota
+nascar,2026,hendrick motorsports,Chevrolet,Chevrolet
+nascar,2026,haas factory team,Chevrolet,Chevrolet
+nascar,2026,wood brothers racing,Ford,Ford
+nascar,2026,rick ware racing,Chevrolet,Chevrolet
+nascar,2026,front row motorsports,Ford,Ford
+nascar,2026,beard motorsports,Chevrolet,Chevrolet
+wrc,2019,hyundai-shell-mobis-wrt,hyundai,hyundai
+wrc,2019,m-sport-ford-wrt,ford,ford
+wrc,2019,citroen-total-wrt,citroen,citroen
+wrc,2019,toyota-gazoo-racing-wrt,toyota,toyota
+wrc,2019,janne-tuohino,ford,ford
+wrc,2019,grx-team,toyota,toyota
+wrc,2019,tommi-makinen-racing,toyota,toyota
+wrc,2019,janpro,ford,ford
+wrc,2020,m-sport-ford-wrt,ford,ford
+wrc,2020,toyota-gazoo-racing-wrt,toyota,toyota
+wrc,2020,hyundai-shell-mobis-wrt,hyundai,hyundai
+wrc,2020,latvala-motorsport,toyota,toyota
+wrc,2020,ot-racing,ford,ford
+wrc,2020,janpro,ford,ford
+wrc,2020,hyundai-2c-competition,hyundai,hyundai
+wrc,2020,sainteloc-junior-team,citroen,citroen
+wrc,2021,hyundai-shell-mobis-wrt,hyundai,hyundai
+wrc,2021,toyota-gazoo-racing-wrt,toyota,toyota
+wrc,2021,m-sport-ford-wrt,ford,ford
+wrc,2021,hyundai-2c-competition,hyundai,hyundai
+wrc,2021,janpro,ford,ford
+wrc,2021,armando-pereira,ford,ford
+wrc,2021,niko-pulic,ford,ford
+wrc,2021,rte-motorsport,toyota,toyota
+wrc,2022,m-sport-ford-wrt,ford,ford
+wrc,2022,toyota-gazoo-racing-wrt,toyota,toyota
+wrc,2022,hyundai-shell-mobis-wrt,hyundai,hyundai
+wrc,2022,toyota-gazoo-racing-wrt-ng,toyota,toyota
+wrc,2023,hyundai-shell-mobis-wrt,hyundai,hyundai
+wrc,2023,toyota-gazoo-racing-wrt,toyota,toyota
+wrc,2023,m-sport-ford-wrt,ford,ford
+wrc,2024,m-sport-ford-wrt,ford,ford
+wrc,2024,hyundai-shell-mobis-wrt,hyundai,hyundai
+wrc,2024,toyota-gazoo-racing-wrt,toyota,toyota
+wrc,2025,hyundai-shell-mobis-wrt,hyundai,hyundai
+wrc,2025,toyota-gazoo-racing-wrt,toyota,toyota
+wrc,2025,m-sport-ford-wrt,ford,ford
+wrc,2025,toyota-gazoo-racing-wrt2,toyota,toyota
+wrc,2026,hyundai-shell-mobis-wrt,hyundai,hyundai
+wrc,2026,toyota-gazoo-racing-wrt,toyota,toyota
+wrc,2026,m-sport-ford-wrt,ford,ford
+wrc,2026,toyota-gazoo-racing-wrt2,toyota,toyota

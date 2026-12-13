@@ -1,0 +1,429 @@
+{
+  "original": {
+    "fields": "f38f1c33a3f5d0a2c5ba9097acc7514a61657b3c4bb15390ff05d83fda799059",
+    "plans": "00ad2438318dfb132473e2401632c9a1144dcc8768fb6f23a82dc0b1deb1dbc8"
+  },
+  "groups": [
+    "driver",
+    "team",
+    "vehicle",
+    "venue",
+    "rules"
+  ],
+  "dependencies": {
+    "pace": [
+      "driver"
+    ],
+    "form": [
+      "driver"
+    ],
+    "long": [
+      "driver"
+    ],
+    "team_form": [
+      "team"
+    ],
+    "team_long": [
+      "team"
+    ],
+    "edge": [
+      "driver",
+      "team"
+    ],
+    "teammate": [
+      "driver",
+      "team"
+    ],
+    "venue": [
+      "driver",
+      "venue"
+    ],
+    "terrain": [
+      "driver",
+      "venue"
+    ],
+    "elo": [
+      "driver"
+    ],
+    "fast_elo": [
+      "driver"
+    ],
+    "recent_pts": [
+      "driver"
+    ],
+    "long_pts": [
+      "driver"
+    ],
+    "team_pts": [
+      "team"
+    ],
+    "podiums": [
+      "driver"
+    ],
+    "wins": [
+      "driver"
+    ],
+    "reliability": [
+      "driver"
+    ],
+    "experience": [
+      "driver"
+    ],
+    "absence": [
+      "driver"
+    ],
+    "current": [
+      "driver"
+    ],
+    "team_current": [
+      "team"
+    ],
+    "ewm_pts": [
+      "driver"
+    ],
+    "ewm_pace": [
+      "driver"
+    ],
+    "ewm_team": [
+      "team"
+    ],
+    "surface_pts": [
+      "driver",
+      "venue"
+    ],
+    "scored": [
+      "driver"
+    ],
+    "long_scored": [
+      "driver"
+    ],
+    "season_scored": [
+      "driver"
+    ],
+    "loyalty": [
+      "driver",
+      "team"
+    ],
+    "raw_pts": [
+      "driver"
+    ],
+    "raw_team": [
+      "team"
+    ],
+    "raw_long": [
+      "driver"
+    ],
+    "recent_podium": [
+      "driver"
+    ],
+    "starts_now": [
+      "driver"
+    ],
+    "score_now": [
+      "driver"
+    ],
+    "starts_365": [
+      "driver"
+    ],
+    "score_365": [
+      "driver"
+    ],
+    "career_best": [
+      "driver"
+    ],
+    "course_score": [
+      "driver",
+      "venue"
+    ],
+    "circuit_score": [
+      "driver",
+      "venue"
+    ],
+    "median_score": [
+      "driver"
+    ],
+    "top_half": [
+      "driver"
+    ],
+    "scoring_streak": [
+      "driver"
+    ],
+    "size": [],
+    "typical_points": [],
+    "point_pool": [],
+    "round_index": [],
+    "spread": [
+      "driver"
+    ],
+    "progress": [],
+    "rel_pace": [
+      "driver"
+    ],
+    "rel_form": [
+      "driver"
+    ],
+    "rel_long": [
+      "driver"
+    ],
+    "rel_team_form": [
+      "team"
+    ],
+    "rel_team_long": [
+      "team"
+    ],
+    "rel_edge": [
+      "driver",
+      "team"
+    ],
+    "rel_teammate": [
+      "driver",
+      "team"
+    ],
+    "rel_venue": [
+      "driver",
+      "venue"
+    ],
+    "rel_terrain": [
+      "driver",
+      "venue"
+    ],
+    "rel_elo": [
+      "driver"
+    ],
+    "rel_fast_elo": [
+      "driver"
+    ],
+    "rel_recent_pts": [
+      "driver"
+    ],
+    "rel_long_pts": [
+      "driver"
+    ],
+    "rel_team_pts": [
+      "team"
+    ],
+    "rel_podiums": [
+      "driver"
+    ],
+    "rel_wins": [
+      "driver"
+    ],
+    "rel_reliability": [
+      "driver"
+    ],
+    "rel_experience": [
+      "driver"
+    ],
+    "rel_absence": [
+      "driver"
+    ],
+    "rel_current": [
+      "driver"
+    ],
+    "rel_team_current": [
+      "team"
+    ],
+    "rel_ewm_pts": [
+      "driver"
+    ],
+    "rel_ewm_pace": [
+      "driver"
+    ],
+    "rel_ewm_team": [
+      "team"
+    ],
+    "rel_surface_pts": [
+      "driver",
+      "venue"
+    ],
+    "rel_scored": [
+      "driver"
+    ],
+    "rel_long_scored": [
+      "driver"
+    ],
+    "rel_season_scored": [
+      "driver"
+    ],
+    "rel_loyalty": [
+      "driver",
+      "team"
+    ],
+    "rel_raw_pts": [
+      "driver"
+    ],
+    "rel_raw_team": [
+      "team"
+    ],
+    "rel_raw_long": [
+      "driver"
+    ],
+    "rel_recent_podium": [
+      "driver"
+    ],
+    "venue_visits": [
+      "venue"
+    ],
+    "terrain_share": [
+      "venue"
+    ],
+    "vehicle_recency": [
+      "vehicle"
+    ],
+    "vehicle_experience_delta": [
+      "driver",
+      "vehicle"
+    ],
+    "vehicle_form_delta": [
+      "driver",
+      "vehicle"
+    ],
+    "vehicle_score_delta": [
+      "driver",
+      "vehicle"
+    ],
+    "rules_recency": [
+      "rules"
+    ],
+    "rules_experience_delta": [
+      "driver",
+      "rules"
+    ],
+    "rules_form_delta": [
+      "driver",
+      "rules"
+    ],
+    "rules_score_delta": [
+      "driver",
+      "rules"
+    ],
+    "min_rim_in": [
+      "vehicle"
+    ],
+    "max_rim_in": [
+      "vehicle"
+    ],
+    "max_driven_wheels": [
+      "vehicle"
+    ],
+    "hybrid_era": [
+      "vehicle"
+    ],
+    "electric_only": [
+      "vehicle"
+    ],
+    "main_first": [
+      "rules"
+    ],
+    "main_gap": [
+      "rules"
+    ],
+    "intermediate_main": [
+      "rules"
+    ],
+    "qualifying_max": [
+      "rules"
+    ],
+    "fastest_lap": [
+      "rules"
+    ],
+    "power_stage": [
+      "rules"
+    ],
+    "other_segment_max": [
+      "rules"
+    ],
+    "has_length": [
+      "venue"
+    ],
+    "log_length_ratio": [
+      "venue"
+    ],
+    "length_form": [
+      "driver",
+      "venue"
+    ],
+    "length_points": [
+      "driver",
+      "venue"
+    ],
+    "spec_form": [
+      "driver",
+      "vehicle"
+    ],
+    "spec_points": [
+      "driver",
+      "vehicle"
+    ],
+    "driver_premium": [
+      "driver",
+      "rules"
+    ],
+    "team_premium": [
+      "rules",
+      "team"
+    ],
+    "route_known": [
+      "venue"
+    ],
+    "turn_density": [
+      "venue"
+    ],
+    "long_line": [
+      "venue"
+    ],
+    "bend_skill": [
+      "driver",
+      "venue"
+    ],
+    "line_skill": [
+      "driver",
+      "venue"
+    ],
+    "team_pace": [
+      "team"
+    ],
+    "team_depth": [
+      "team"
+    ],
+    "team_recent": [
+      "team"
+    ],
+    "make_pace": [
+      "vehicle"
+    ],
+    "make_depth": [
+      "vehicle"
+    ],
+    "make_recent": [
+      "vehicle"
+    ],
+    "team_shift": [
+      "team",
+      "vehicle"
+    ],
+    "shift_known": [
+      "team",
+      "vehicle"
+    ]
+  },
+  "cross": [
+    "make_turns",
+    "make_straights",
+    "make_profile",
+    "make_profile_depth"
+  ],
+  "tests": [
+    "5 single",
+    "10 pair excess",
+    "joint v full"
+  ],
+  "metrics": [
+    "points_mae",
+    "brier"
+  ],
+  "resampling": "3 consecutive meeting circular blocks within season",
+  "seed": 20261213,
+  "evaluation": "2022-2026 retrospective",
+  "training": "pooled expanding; all columns"
+}

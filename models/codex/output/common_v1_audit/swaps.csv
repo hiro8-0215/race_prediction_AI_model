@@ -1,0 +1,9 @@
+period,series,swaps,lost,gained
+dev,f1,78,33,37
+dev,formula_e,89,30,24
+dev,nascar,224,44,48
+dev,wrc,41,19,22
+replay,f1,23,11,6
+replay,formula_e,20,6,5
+replay,nascar,51,11,10
+replay,wrc,13,4,5

@@ -1,0 +1,957 @@
+{
+  "schema_version": "1.1",
+  "language": "ja",
+  "title": "レース予測モデルの再レビュー",
+  "scope": {
+    "repository": "race_prediction_AI_model",
+    "reviewed_path": ".",
+    "baseline_report": "output/model_review.json",
+    "reviewed_artifacts": [
+      "output/review_v2",
+      "output/review_v2_tuned"
+    ],
+    "series": [
+      "f1",
+      "wrc",
+      "formula_e",
+      "nascar"
+    ],
+    "forward_validation_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "replay_year": 2026,
+    "release_trained_through": 2026
+  },
+  "summary": [
+    "レビュー後の調整で、開催前の大会得点MAEは2026年リプレイのF1、フォーミュラE、NASCARで改善。WRCは既存ブレンドを継続。",
+    "グリッド確定後のBrier改善は2026年のF1とNASCARの比較で確認。各シリーズの表彰台的中率差の95%区間は0を含む。",
+    "優先課題は現行の採用方式を事前予測として固定できるようにすることと、シーズン出力の首位・優勝確率を明確にすること。"
+  ],
+  "architecture": [
+    {
+      "component": "prerace_podium",
+      "description": "シリーズ別に過去成績、チーム、コース、車両条件を特徴量化。現行の選択方式はF1・フォーミュラE・NASCARが直近6出走、WRCが路面別補正。表彰台周辺確率は大会内で3枠に整合させる。",
+      "references": [
+        {
+          "path": "model_training.py",
+          "line": 76
+        },
+        {
+          "path": "predict.py",
+          "line": 165
+        }
+      ]
+    },
+    {
+      "component": "prerace_race_points",
+      "description": "単戦MAE向けにL1のLightGBMを比較し、F1は直近成績からの残差、フォーミュラEとNASCARは得点を直接予測する方式を採用。WRCは直近成績と学習モデルの既存ブレンド。",
+      "references": [
+        {
+          "path": "model_training.py",
+          "line": 162
+        },
+        {
+          "path": "tune_race_models.py",
+          "line": 87
+        },
+        {
+          "path": "predict.py",
+          "line": 283
+        }
+      ]
+    },
+    {
+      "component": "post_grid",
+      "description": "F1・フォーミュラE・NASCARではスタート位置とレーティングから、表彰台をgrid_logit、大会得点をgrid_rankで更新。表彰台と得点は別に評価する。",
+      "references": [
+        {
+          "path": "grid_review.py",
+          "line": 57
+        },
+        {
+          "path": "predict.py",
+          "line": 177
+        }
+      ]
+    },
+    {
+      "component": "season",
+      "description": "出走見込み、着順と得点の試行、および公表済みの選手権状態を用いる。累積獲得点、公式選手権得点、順位はそれぞれ別方式を選べる。NASCARは決勝とステージの同時シミュレーションを順位に採用。",
+      "references": [
+        {
+          "path": "season_projection.py",
+          "line": 147
+        },
+        {
+          "path": "season_projection.py",
+          "line": 184
+        },
+        {
+          "path": "predict.py",
+          "line": 127
+        }
+      ]
+    }
+  ],
+  "previous_review_followup": [
+    {
+      "id": "mixed_race_cutoffs",
+      "status": "verified_fixed",
+      "evidence": "同じレースの締切や大会属性が食い違う入力を両決勝CLIで拒否する回帰テストが通過。",
+      "references": [
+        {
+          "path": "predict.py",
+          "line": 46
+        },
+        {
+          "path": "tests/test_prediction_contract.py",
+          "line": 30
+        }
+      ]
+    },
+    {
+      "id": "nascar_confirmed_championship_state",
+      "status": "verified_fixed_for_published_records",
+      "evidence": "公式Chaseシード16人と2選手の各25点減点が反映され、二重適用防止をテスト。",
+      "references": [
+        {
+          "path": "season_projection.py",
+          "line": 105
+        },
+        {
+          "path": "tests/test_published_state.py",
+          "line": 11
+        },
+        {
+          "path": "output/review_v2/verification.json"
+        }
+      ]
+    },
+    {
+      "id": "incoherent_podium_probabilities",
+      "status": "verified_fixed",
+      "evidence": "CLIは大会内で確率を再調整する。保存済みの前進検証における確率合計3からの最大誤差は約1.48e-13。",
+      "references": [
+        {
+          "path": "predict.py",
+          "line": 203
+        },
+        {
+          "path": "output/review_v2/verification.json"
+        }
+      ]
+    },
+    {
+      "id": "interval_calibration_mismatch",
+      "status": "fold_procedure_corrected",
+      "evidence": "保存された学習外の前進検証から区間を補正する。NASCARの2026年期末被覆率は64.9%から75.4%に改善した。",
+      "references": [
+        {
+          "path": "interval_calibration.py",
+          "line": 81
+        },
+        {
+          "path": "output/review_v2/nascar/intervals/comparison.csv"
+        }
+      ]
+    },
+    {
+      "id": "replay_used_for_promotion",
+      "status": "selection_corrected_data_coverage_partial",
+      "evidence": "現行採用方式は2025年以前の検証で決まる。2026年はリプレイ。公表時刻の確認範囲には限界がある。",
+      "references": [
+        {
+          "path": "tune_race_models.py",
+          "line": 94
+        },
+        {
+          "path": "tune_race_models.py",
+          "line": 124
+        },
+        {
+          "path": "output/review_v2/historical_input_provenance.csv"
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "prospective_does_not_freeze_tuned_policy",
+      "priority": "P1",
+      "title": "事前予測で現行の既定得点モデルを固定できない",
+      "mechanism": "prospective.pyは基礎モデルを読み、単戦得点の調整成果物を渡さずに予測する。既定のpredict.pyは単戦得点の調整成果物を読み込む。",
+      "evidence": {
+        "series": "formula_e",
+        "season": 2027,
+        "round": 1,
+        "entrants": 22,
+        "label_saved": "recent_form",
+        "label_current_default": "lightgbm_l1",
+        "max_absolute_points_difference": 8.140339101850554,
+        "mean_absolute_points_difference": 3.5043366474891324,
+        "max_absolute_podium_probability_difference": 0,
+        "saved_forecast_reproduced_exactly_with_original_artifact": true,
+        "local_evaluation_status": "pending_results"
+      },
+      "proposal": "固定予測と既定CLIでモデル解決を共有し、単戦得点の調整モデルもマニフェストとハッシュに含める。",
+      "acceptance": "同じ入力・履歴・モデルの組み合わせで、固定予測と既定CLIのモデル名と予測値が全件一致する。",
+      "references": [
+        {
+          "path": "prospective.py",
+          "line": 43
+        },
+        {
+          "path": "prospective.py",
+          "line": 58
+        },
+        {
+          "path": "predict.py",
+          "line": 283
+        },
+        {
+          "path": "output/review_v2/prospective/formula_e_2027_r1/manifest.json"
+        }
+      ]
+    },
+    {
+      "id": "title_probability_is_round_lead_probability",
+      "priority": "P2",
+      "title": "途中ラウンドのtitle_probabilityはその時点の首位確率",
+      "mechanism": "試行ごとの順位が1位となる割合を各ラウンド別に出力する。前半の行にある値は最終的な選手権優勝確率と異なる。",
+      "evidence": {
+        "series": "nascar",
+        "season": 2026,
+        "method": "nascar_joint",
+        "driver_id": "1361",
+        "round_lead_probability": [
+          {
+            "round": 19,
+            "probability": 0.604
+          },
+          {
+            "round": 36,
+            "probability": 0.348
+          }
+        ]
+      },
+      "proposal": "各ラウンド後の首位確率にlead_probabilityなどの名称を付け、選手権の優勝確率は最終戦を含む試行の最終順位から計算して別に出す。部分日程を入力したときの出力仕様も明記する。",
+      "references": [
+        {
+          "path": "season_projection.py",
+          "line": 255
+        },
+        {
+          "path": "predict.py",
+          "line": 143
+        },
+        {
+          "path": "output/review_v2/nascar/season_replay_predictions.csv"
+        }
+      ]
+    },
+    {
+      "id": "fixed_points_limits_below_observed_scores",
+      "priority": "P2",
+      "title": "得点の予測上限が保存済み実績を下回る大会がある",
+      "mechanism": "固定のシリーズ別スケールを学習時の単位変換と推論時の上限に兼用している。",
+      "evidence": {
+        "f1": {
+          "limit": 33,
+          "highest_recorded_points": 34,
+          "rows_above_limit": 3
+        },
+        "formula_e": {
+          "limit": 29,
+          "highest_recorded_points": 30,
+          "rows_above_limit": 1
+        }
+      },
+      "proposal": "学習のスケールと予測範囲を分け、上限を使う場合は開催年・大会と公表済みの採点条件から決める。",
+      "scope_note": "学習データで上限を超える事例を確認。現行2026年MAEへの影響は未計測。",
+      "references": [
+        {
+          "path": "model_training.py",
+          "line": 33
+        },
+        {
+          "path": "model_training.py",
+          "line": 182
+        },
+        {
+          "path": "data/races.csv"
+        }
+      ]
+    },
+    {
+      "id": "limited_timed_grid_and_meeting_dependence",
+      "priority": "P2",
+      "title": "グリッドの公表時刻が確認できる大会が少ない",
+      "evidence": {
+        "replay_grid_races": 76,
+        "races_with_documented_grid_publication": 5,
+        "formula_e": {
+          "replay_races": 17,
+          "meetings": 11,
+          "brier_delta_grid_logit_vs_grid_order": -0.001295819558659307,
+          "meeting_bootstrap_ci95": [
+            -0.0051514469476422985,
+            0.002913597780464638
+          ]
+        }
+      },
+      "proposal": "公表時点が確認できる出走表・スタート位置を増やし、締切が確認できた大会の結果も別に採点する。ダブルヘッダーを同じ開催週末として再標本化する。",
+      "references": [
+        {
+          "path": "grid_review.py",
+          "line": 82
+        },
+        {
+          "path": "review_metrics.py",
+          "line": 32
+        },
+        {
+          "path": "output/review_v2/grid/replay_predictions.csv"
+        },
+        {
+          "path": "output/review_v2/historical_input_provenance.csv"
+        }
+      ]
+    }
+  ],
+  "evaluation": {
+    "rate_unit": "fraction_0_to_1",
+    "points_unit": "points",
+    "paired_metrics_note": "大会ごとの値を平均しており、全ドライバー行を一括平均した集計表と差が出る場合がある。差はcurrent−previous。",
+    "season_note": "2026年各シリーズの期末比較は1シーズン。区間の空欄はnull。",
+    "by_series": {
+      "f1": {
+        "current_methods": {
+          "prerace_podium": "recent_form",
+          "prerace_points": "lightgbm_residual_l1",
+          "season": {
+            "earned_points": "recent_form",
+            "championship_points": "recent_form",
+            "rank": "recent_form"
+          },
+          "grid_podium": "grid_logit",
+          "grid_points": "grid_rank"
+        },
+        "prerace_points_tuning": {
+          "previous_method": "recent_form",
+          "promoted": true,
+          "forward_2020_2025": {
+            "races": 131,
+            "previous": 3.494075155380823,
+            "current": 3.394534179193407,
+            "difference": -0.09954097618741597,
+            "ci95": [
+              -0.14317461382560048,
+              -0.054986945175647894
+            ]
+          },
+          "replay_2026": {
+            "races": 23,
+            "previous": 3.3431324110671943,
+            "current": 3.0155942505771867,
+            "difference": -0.3275381604900076,
+            "ci95": [
+              -0.4068152198695561,
+              -0.24982394002820035
+            ]
+          }
+        },
+        "prerace_podium_replay_against_recent_form": {
+          "top3_hit_rate": {
+            "races": 23,
+            "previous": 0.4782608695652174,
+            "current": 0.4782608695652174,
+            "difference": 0,
+            "ci95": [
+              0,
+              0
+            ]
+          },
+          "brier": {
+            "races": 23,
+            "previous": 0.08903545367288658,
+            "current": 0.08903545367288658,
+            "difference": 0,
+            "ci95": [
+              0,
+              0
+            ]
+          }
+        },
+        "grid_against_review_v2": {
+          "forward": {
+            "comparison_method": "grid_order",
+            "metrics": {
+              "top3_hit_rate": {
+                "races": 131,
+                "previous": 0.6819338422391859,
+                "current": 0.6793893129770993,
+                "difference": -0.0025445292620865922,
+                "ci95": [
+                  -0.03307888040712468,
+                  0.027989821882951658
+                ]
+              },
+              "brier": {
+                "races": 131,
+                "previous": 0.08144973669058049,
+                "current": 0.0663240763325272,
+                "difference": -0.015125660358053294,
+                "ci95": [
+                  -0.019114736711694374,
+                  -0.011173047511093857
+                ]
+              }
+            }
+          },
+          "replay": {
+            "comparison_method": "grid_order",
+            "metrics": {
+              "top3_hit_rate": {
+                "races": 23,
+                "previous": 0.5942028985507246,
+                "current": 0.6521739130434782,
+                "difference": 0.05797101449275355,
+                "ci95": [
+                  -0.01449275362318841,
+                  0.13043478260869568
+                ]
+              },
+              "brier": {
+                "races": 23,
+                "previous": 0.07677588269403167,
+                "current": 0.06465815409149125,
+                "difference": -0.012117728602540415,
+                "ci95": [
+                  -0.017816061264100957,
+                  -0.006185668386422464
+                ]
+              }
+            }
+          }
+        },
+        "season_selected_against_pre_review_policy": {
+          "final_points_mae": {
+            "comparison_method": "recent_form",
+            "races": 1,
+            "previous": 16.728200141398645,
+            "current": 16.849258889759966,
+            "difference": 0.12105874836132102,
+            "ci95": [
+              null,
+              null
+            ]
+          },
+          "final_rank_mae": {
+            "comparison_method": "recent_form",
+            "races": 1,
+            "previous": 1.6,
+            "current": 1.6,
+            "difference": 0,
+            "ci95": [
+              null,
+              null
+            ]
+          },
+          "published_final_points_mae": {
+            "comparison_method": "recent_form",
+            "races": 1,
+            "previous": 16.728200141398652,
+            "current": 16.849258889759962,
+            "difference": 0.12105874836131036,
+            "ci95": [
+              null,
+              null
+            ]
+          }
+        },
+        "final_cumulative_earned_points_interval_2026": {
+          "nominal_coverage": 0.8,
+          "drivers": 25,
+          "raw_final_coverage": 0.44,
+          "adjusted_final_coverage": 0.8,
+          "raw_final_mean_width": 19.47880848670595,
+          "adjusted_final_mean_width": 37.57474520650983
+        }
+      },
+      "wrc": {
+        "current_methods": {
+          "prerace_podium": "wrc_surface_form",
+          "prerace_points": "form_blend",
+          "season": {
+            "earned_points": "recent_form",
+            "championship_points": "recent_form",
+            "rank": "recent_form"
+          },
+          "grid_podium": null,
+          "grid_points": null
+        },
+        "prerace_points_tuning": {
+          "previous_method": "form_blend",
+          "promoted": false,
+          "forward_2020_2025": {
+            "races": 72,
+            "previous": 6.2193217076630924,
+            "current": 6.2193217076630924,
+            "difference": 0,
+            "ci95": [
+              0,
+              0
+            ]
+          },
+          "replay_2026": {
+            "races": 13,
+            "previous": 6.3907542088194855,
+            "current": 6.3907542088194855,
+            "difference": 0,
+            "ci95": [
+              0,
+              0
+            ]
+          }
+        },
+        "prerace_podium_replay_against_recent_form": {
+          "top3_hit_rate": {
+            "races": 13,
+            "previous": 0.5128205128205128,
+            "current": 0.38461538461538464,
+            "difference": -0.12820512820512814,
+            "ci95": [
+              -0.28205128205128205,
+              0.000641025641016321
+            ]
+          },
+          "brier": {
+            "races": 13,
+            "previous": 0.18884938073183832,
+            "current": 0.18788460095053858,
+            "difference": -0.0009647797812997461,
+            "ci95": [
+              -0.018493130168179467,
+              0.01899777298840252
+            ]
+          }
+        },
+        "grid_against_review_v2": {},
+        "season_selected_against_pre_review_policy": {
+          "final_points_mae": {
+            "comparison_method": "form_blend",
+            "races": 1,
+            "previous": 18.732363262343064,
+            "current": 15.783455990756712,
+            "difference": -2.948907271586352,
+            "ci95": [
+              null,
+              null
+            ]
+          },
+          "final_rank_mae": {
+            "comparison_method": "form_blend",
+            "races": 1,
+            "previous": 5.466666666666667,
+            "current": 5.333333333333333,
+            "difference": -0.13333333333333375,
+            "ci95": [
+              null,
+              null
+            ]
+          },
+          "published_final_points_mae": {
+            "comparison_method": "form_blend",
+            "races": 1,
+            "previous": 19.71756957017969,
+            "current": 16.835686390140488,
+            "difference": -2.8818831800392033,
+            "ci95": [
+              null,
+              null
+            ]
+          }
+        },
+        "final_cumulative_earned_points_interval_2026": {
+          "nominal_coverage": 0.8,
+          "drivers": 16,
+          "raw_final_coverage": 0.6875,
+          "adjusted_final_coverage": 0.8125,
+          "raw_final_mean_width": 28.27512125162221,
+          "adjusted_final_mean_width": 47.437601318013776
+        }
+      },
+      "formula_e": {
+        "current_methods": {
+          "prerace_podium": "recent_form",
+          "prerace_points": "lightgbm_l1",
+          "season": {
+            "earned_points": "random_forest",
+            "championship_points": "random_forest",
+            "rank": "lightgbm"
+          },
+          "grid_podium": "grid_logit",
+          "grid_points": "grid_rank"
+        },
+        "prerace_points_tuning": {
+          "previous_method": "recent_form",
+          "promoted": true,
+          "forward_2020_2025": {
+            "races": 90,
+            "previous": 5.090947316953537,
+            "current": 4.6992302980105904,
+            "difference": -0.39171701894294664,
+            "ci95": [
+              -0.5320020373306571,
+              -0.2550692898557431
+            ]
+          },
+          "replay_2026": {
+            "races": 17,
+            "previous": 5.640955882352942,
+            "current": 5.029110937593658,
+            "difference": -0.6118449447592837,
+            "ci95": [
+              -0.893743039448843,
+              -0.2989636371233739
+            ]
+          }
+        },
+        "prerace_podium_replay_against_recent_form": {
+          "top3_hit_rate": {
+            "races": 17,
+            "previous": 0.3137254901960784,
+            "current": 0.3137254901960784,
+            "difference": 0,
+            "ci95": [
+              0,
+              0
+            ]
+          },
+          "brier": {
+            "races": 17,
+            "previous": 0.13558427893308697,
+            "current": 0.13558427893308697,
+            "difference": 0,
+            "ci95": [
+              0,
+              0
+            ]
+          }
+        },
+        "grid_against_review_v2": {
+          "forward": {
+            "comparison_method": "grid_order",
+            "metrics": {
+              "top3_hit_rate": {
+                "races": 90,
+                "previous": 0.5148148148148147,
+                "current": 0.5148148148148148,
+                "difference": 1.1102230246251565e-16,
+                "ci95": [
+                  -0.03333333333333333,
+                  0.03333333333333333
+                ]
+              },
+              "brier": {
+                "races": 90,
+                "previous": 0.08932289750789642,
+                "current": 0.08543538696212119,
+                "difference": -0.0038875105457752274,
+                "ci95": [
+                  -0.007778498698377659,
+                  -0.000040250372730232884
+                ]
+              }
+            }
+          },
+          "replay": {
+            "comparison_method": "grid_order",
+            "metrics": {
+              "top3_hit_rate": {
+                "races": 17,
+                "previous": 0.35294117647058826,
+                "current": 0.39215686274509803,
+                "difference": 0.039215686274509776,
+                "ci95": [
+                  0,
+                  0.0980392156862745
+                ]
+              },
+              "brier": {
+                "races": 17,
+                "previous": 0.12050098056274429,
+                "current": 0.11920516100408497,
+                "difference": -0.0012958195586593169,
+                "ci95": [
+                  -0.007119737198512066,
+                  0.004228173368426031
+                ]
+              }
+            }
+          }
+        },
+        "season_selected_against_pre_review_policy": {
+          "final_points_mae": {
+            "comparison_method": "lightgbm",
+            "races": 1,
+            "previous": 20.347485370341843,
+            "current": 20.718569620760245,
+            "difference": 0.3710842504184022,
+            "ci95": [
+              null,
+              null
+            ]
+          },
+          "final_rank_mae": {
+            "comparison_method": "lightgbm",
+            "races": 1,
+            "previous": 2.4,
+            "current": 2.6,
+            "difference": 0.20000000000000018,
+            "ci95": [
+              null,
+              null
+            ]
+          },
+          "published_final_points_mae": {
+            "comparison_method": "lightgbm",
+            "races": 1,
+            "previous": 20.347485370341843,
+            "current": 20.718569620760242,
+            "difference": 0.37108425041839865,
+            "ci95": [
+              null,
+              null
+            ]
+          }
+        },
+        "final_cumulative_earned_points_interval_2026": {
+          "nominal_coverage": 0.8,
+          "drivers": 20,
+          "raw_final_coverage": 0.45,
+          "adjusted_final_coverage": 0.85,
+          "raw_final_mean_width": 32.94092567944304,
+          "adjusted_final_mean_width": 69.36801019503159
+        }
+      },
+      "nascar": {
+        "current_methods": {
+          "prerace_podium": "recent_form",
+          "prerace_points": "lightgbm_l1",
+          "season": {
+            "earned_points": "hybrid",
+            "championship_points": "hybrid",
+            "rank": "nascar_joint"
+          },
+          "grid_podium": "grid_logit",
+          "grid_points": "grid_rank"
+        },
+        "prerace_points_tuning": {
+          "previous_method": "random_forest",
+          "promoted": true,
+          "forward_2020_2025": {
+            "races": 216,
+            "previous": 8.780415415168017,
+            "current": 8.711878404808271,
+            "difference": -0.06853701035974602,
+            "ci95": [
+              -0.1090757726870555,
+              -0.02935956825018223
+            ]
+          },
+          "replay_2026": {
+            "races": 36,
+            "previous": 9.590907090049747,
+            "current": 9.438893279937771,
+            "difference": -0.1520138101119759,
+            "ci95": [
+              -0.24768388397585497,
+              -0.04801466761698492
+            ]
+          }
+        },
+        "prerace_podium_replay_against_recent_form": {
+          "top3_hit_rate": {
+            "races": 36,
+            "previous": 0.25,
+            "current": 0.25,
+            "difference": 0,
+            "ci95": [
+              0,
+              0
+            ]
+          },
+          "brier": {
+            "races": 36,
+            "previous": 0.07546794058692892,
+            "current": 0.07546794058692892,
+            "difference": 0,
+            "ci95": [
+              -7.709882115452476e-19,
+              1.5419764230904951e-18
+            ]
+          }
+        },
+        "grid_against_review_v2": {
+          "forward": {
+            "comparison_method": "prerace_selected",
+            "metrics": {
+              "top3_hit_rate": {
+                "races": 216,
+                "previous": 0.24074074074074073,
+                "current": 0.2762345679012346,
+                "difference": 0.035493827160493846,
+                "ci95": [
+                  0.003086419753086415,
+                  0.06944444444444445
+                ]
+              },
+              "brier": {
+                "races": 216,
+                "previous": 0.07526691834642335,
+                "current": 0.06589428889099008,
+                "difference": -0.009372629455433268,
+                "ci95": [
+                  -0.010939722767260619,
+                  -0.0077625452324657385
+                ]
+              }
+            }
+          },
+          "replay": {
+            "comparison_method": "prerace_selected",
+            "metrics": {
+              "top3_hit_rate": {
+                "races": 36,
+                "previous": 0.25,
+                "current": 0.2685185185185185,
+                "difference": 0.01851851851851849,
+                "ci95": [
+                  -0.07407407407407408,
+                  0.1111111111111111
+                ]
+              },
+              "brier": {
+                "races": 36,
+                "previous": 0.07546794058692892,
+                "current": 0.06443207735611606,
+                "difference": -0.011035863230812862,
+                "ci95": [
+                  -0.015339160747900833,
+                  -0.006718549438855548
+                ]
+              }
+            }
+          }
+        },
+        "season_selected_against_pre_review_policy": {
+          "final_points_mae": {
+            "comparison_method": "lightgbm",
+            "races": 1,
+            "previous": 47.28108704052542,
+            "current": 46.53865322764145,
+            "difference": -0.7424338128839736,
+            "ci95": [
+              null,
+              null
+            ]
+          },
+          "final_rank_mae": {
+            "comparison_method": "lightgbm",
+            "races": 1,
+            "previous": 3.1956521739130435,
+            "current": 2.8043478260869565,
+            "difference": -0.3913043478260869,
+            "ci95": [
+              null,
+              null
+            ]
+          },
+          "published_final_points_mae": {
+            "comparison_method": "lightgbm",
+            "races": 1,
+            "previous": 164.99294636947897,
+            "current": 171.71359954016756,
+            "difference": 6.720653170688593,
+            "ci95": [
+              null,
+              null
+            ]
+          }
+        },
+        "final_cumulative_earned_points_interval_2026": {
+          "nominal_coverage": 0.8,
+          "drivers": 57,
+          "raw_final_coverage": 0.6491228070175439,
+          "adjusted_final_coverage": 0.7543859649122807,
+          "raw_final_mean_width": 88.62396321242805,
+          "adjusted_final_mean_width": 105.03155940137816
+        }
+      }
+    },
+    "references": [
+      {
+        "path": "output/review_v2_tuned/selection.json"
+      },
+      {
+        "path": "output/review_v2_tuned/points_forward_comparison.csv"
+      },
+      {
+        "path": "output/review_v2_tuned/points_replay_comparison.csv"
+      },
+      {
+        "path": "output/review_v2_tuned/grid_forward_comparison.csv"
+      },
+      {
+        "path": "output/review_v2_tuned/grid_replay_comparison.csv"
+      },
+      {
+        "path": "output/review_v2/race_2026_comparison.csv"
+      },
+      {
+        "path": "output/review_v2/season_2026_comparison.csv"
+      }
+    ]
+  },
+  "improvement_plan": [
+    {
+      "order": 1,
+      "task": "単戦の現行採用方式を固定し、未使用大会で点予測と表彰台を採点する。公表済みの全出走者を確保し、調整モデルの成果物を保存する。",
+      "related_findings": [
+        "prospective_does_not_freeze_tuned_policy",
+        "limited_timed_grid_and_meeting_dependence"
+      ]
+    },
+    {
+      "order": 2,
+      "task": "WRCの開催前は直近6出走、路面別表彰台、得点ブレンドを同一大会で継続比較する。2026年は路面別表彰台が的中率38.5%対51.3%、現行得点ブレンドのMAEは6.39点対直近成績6.19点で、13戦の差の信頼区間には0が入る。"
+    },
+    {
+      "order": 3,
+      "task": "NASCARのシーズンは予測開始時点と残り戦数を変えて再検証する。最終順位MAE、公式得点MAE、累積獲得点80%区間の被覆率と幅を追い、公式得点の点予測では平均と中央値を比較する。",
+      "related_findings": [
+        "title_probability_is_round_lead_probability",
+        "fixed_points_limits_below_observed_scores"
+      ]
+    }
+  ],
+  "verification": {
+    "test_suite": "python -B -m unittest discover -s tests -v",
+    "root_tests_passed": 13,
+    "saved_artifact_verifier_passed": true,
+    "full_retraining_performed": false,
+    "model_code_modified": false,
+    "observed_evidence": [
+      "事前予測の元モデルと現行既定CLIを同一入力で実行",
+      "F1・フォーミュラEのデータから固定上限超過の実績を照合",
+      "フォーミュラEのグリッド指標を開催週末単位でも再集計",
+      "保存済みの選択方式、得点・的中率・区間の指標を照合"
+    ]
+  }
+}

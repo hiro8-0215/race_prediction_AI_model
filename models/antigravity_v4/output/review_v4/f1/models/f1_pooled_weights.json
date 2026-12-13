@@ -1,0 +1,37 @@
+{
+  "series": "f1",
+  "trained_before": 2026,
+  "shared_weights": {
+    "rel_elo_fast": 0.05299632084284163,
+    "rel_elo_slow": -0.04228562016999099,
+    "rel_elo_terrain": 0.04970602066774711,
+    "rel_recent_quality": 0.009951385459420379,
+    "rel_long_quality": 0.1393702932634353,
+    "rel_exp_quality": -0.019948647500831605,
+    "rel_recent_podium": -0.008882978134117512,
+    "rel_recent_points": 0.13301309756127977,
+    "rel_team_quality": 0.05914298973214766,
+    "rel_team_edge": -0.05049483385571623,
+    "rel_circuit_quality": 0.050308360556645636,
+    "rel_track_quality": 0.026449674206718628,
+    "rel_experience": 0.08234992555922088,
+    "rel_absence": -0.0020012660775472857
+  },
+  "series_scale_alpha": 1.4130094993504463,
+  "series_residuals": {
+    "rel_elo_fast": 0.11140206352900592,
+    "rel_elo_slow": 0.140773826608382,
+    "rel_elo_terrain": -0.0476342800110502,
+    "rel_recent_quality": -0.3031705960184262,
+    "rel_long_quality": 0.18656053683731805,
+    "rel_exp_quality": -0.068193763708335,
+    "rel_recent_podium": -0.1015117305539814,
+    "rel_recent_points": 0.20423796091905372,
+    "rel_team_quality": 0.07528719921862631,
+    "rel_team_edge": 0.054191146907523996,
+    "rel_circuit_quality": -0.0292966293324575,
+    "rel_track_quality": -0.14127017673071848,
+    "rel_experience": -0.06293799789434441,
+    "rel_absence": -0.01890043469511229
+  }
+}

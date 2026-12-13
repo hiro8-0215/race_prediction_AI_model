@@ -1,0 +1,6 @@
+series,reference,period,mass_kg,mass_basis,power_original,power_kw_reference,kw_per_t_reference,top_kmh_declared,source
+f1,F1,2025,800,minimum without fuel before heat adjustment,,,,,https://www.fia.com/sites/default/files/fia_2025_formula_1_technical_regulations_-_issue_01_-_2024-12-11_1.pdf
+wrc,Toyota GR Yaris Rally1,2025,1180,car minimum,over 370 PS,272.13,230.62,,https://toyotagazooracing.com/wrc/cars/2025/
+wrc,Hyundai i20 N Rally1,2025,1180,car minimum,approx 360 hp,268.45,227.50,,https://motorsport.hyundai.com/Corporate%20Site/Car%20Spec/i20%20N%20Rally1/2025/Hyundai%20Rally1%20Tech%20Spec.pdf
+formula_e,Gen3 Evo,2025,859,minimum including driver,350 kW in specific modes,350,407.45,322,https://www.fiaformulae.com/en/history
+nascar,Next Gen,2022,1496.85,approx 3300 lb unspecified driver,670 hp target on most tracks,499.62,333.78,,https://media.ndms.nascar.com/nascar/2021/NextGen/NextGen-SpecSheet.pdf

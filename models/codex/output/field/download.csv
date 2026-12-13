@@ -1,0 +1,211 @@
+file,source,sha256_or_error
+maps.zip,https://codeload.github.com/GameDev-Toolkit/global-motorsport-circuits-json/zip/refs/heads/main,f3370093e85b89bb2ca65994ad5b002891ba56d1c3aa0335e33f0769a0266c1f
+talladega.geojson,https://github.com/chendo/opentrackdata/releases/download/v0.1.0/talladega.geojson,a38fe4f267fbd04adfd11ddfb3ad8e7e711970ab8278609166f1dde9d7c6e16e
+2019_Monte_Carlo_Rally.html,https://en.wikipedia.org/wiki/2019_Monte_Carlo_Rally,75fbb5715131c673ccd63faee7cb82718fa7f45c6359bfbd54c89bf28bec3cc1
+2019_Rally_de_Portugal.html,https://en.wikipedia.org/wiki/2019_Rally_de_Portugal,1515a309ff72dc2a7f42b14adb7013ccf9a5ae6b32eb0c33f6afb904a58afb96
+2019_Rally_Finland.html,https://en.wikipedia.org/wiki/2019_Rally_Finland,b67089244a44c0c40622237ef4c0f390d72854d1b4b2e46706c821b5da8deebd
+2019_Wales_Rally_GB.html,https://en.wikipedia.org/wiki/2019_Wales_Rally_GB,fda1c9f130a6bf5e39d86fb47286e615db2525c65e8a125d0e0105e7958c20df
+2019_Rally_Australia.html,https://en.wikipedia.org/wiki/2019_Rally_Australia,3ed74c893a5b6c579da7ce3386c3356724665c9ac2e1188944cf95b967a2af53
+2019_Rally_Catalunya.html,https://en.wikipedia.org/wiki/2019_Rally_Catalunya,2839e0c6a30651aa61be2a0611a2c7d7ce353cdc6f4b5954617d585d641e38f5
+2019_Rally_Italia_Sardegna.html,https://en.wikipedia.org/wiki/2019_Rally_Italia_Sardegna,0ae5b006004f477a2d33e8940306bb9746289694f06237f3391102fda14b8dda
+2019_Rally_Sweden.html,https://en.wikipedia.org/wiki/2019_Rally_Sweden,de4c0a8c79a6948546fe6e425fcc7482ec2a8911dc7f3d9f298b610eaac996f1
+2019_Rally_Mexico.html,https://en.wikipedia.org/wiki/2019_Rally_Mexico,d52a6ca4e79998f28132d778da3719122282c637068c5443cf2f827086877088
+2019_Tour_de_Corse.html,https://en.wikipedia.org/wiki/2019_Tour_de_Corse,2d28770713a9a6207b35fb1cfe13069bb993752aa689cf74f1be0fed61a8a5a7
+2019_Rally_Argentina.html,https://en.wikipedia.org/wiki/2019_Rally_Argentina,30074b4bfd3a1f297f5e5b722e6a2a69b5a7b345d195d74630cdc4538e40b525
+2019_Rally_Chile.html,https://en.wikipedia.org/wiki/2019_Rally_Chile,e959a4ef855b8d8dda55bea0e75c27db8210af3ae76531bbd10da36d8336fcac
+2019_Rallye_Deutschland.html,https://en.wikipedia.org/wiki/2019_Rallye_Deutschland,79809b5ae1435e5810ab97bccbbd2384d990058de9754f93188ba0b3ae272f14
+2019_Rally_Turkey.html,https://en.wikipedia.org/wiki/2019_Rally_Turkey,668987aac3838a52a9168b81c86175e6b1442657f4be3367c4be695cdf663893
+2019-1.xml,https://webapps2.wrc.com/2020/web/live/kml/montecarlo_2019.xml,739a55b199e83fe225812f6d2220193e73ff2f5d16fd001d31a53d9139a545a1
+2019-2.xml,https://webapps2.wrc.com/2020/web/live/kml/sweden_2019.xml,73621ad16bdf474e1223e07ff1a7c6de38f440ac9d9b2df4c8e95250680f5847
+2019-3.xml,https://webapps2.wrc.com/2020/web/live/kml/mexico_2019.xml,e3e3e3923f89bcb158476390fc63488c46fc9d95d87cf176b8e7482e3797666a
+2019-4.xml,https://webapps2.wrc.com/2020/web/live/kml/corsica_2019.xml,HTTP Error 404: Not Found
+2019-5.xml,https://webapps2.wrc.com/2020/web/live/kml/argentina_2019.xml,08227604595468704eff68d91f53ec666702d8d7ebc1628db98bac491c2b4935
+2019-6.xml,https://webapps2.wrc.com/2020/web/live/kml/chile_2019.xml,0f01d226a4ee620257d3501947a96316a75a181f42d9bee91c884143bf1f034d
+2019-7.xml,https://webapps2.wrc.com/2020/web/live/kml/portugal_2019.xml,eb9c0bfdb2ae87b82d3c9d8141430f2a6923b59e20138c3ef57de325f7d6fcc7
+2019-8.xml,https://webapps2.wrc.com/2020/web/live/kml/sardinia_2019.xml,HTTP Error 404: Not Found
+2019-9.xml,https://webapps2.wrc.com/2020/web/live/kml/finland_2019.xml,754ed7553853d5c8c560c615cb713408c532e8da865943f85a3fd079d3731933
+2019-10.xml,https://webapps2.wrc.com/2020/web/live/kml/germany_2019.xml,0011c2f1332190e5edbe8f92afa0c0f7debb036ee41fa3ca7d49b1822533df41
+2019-11.xml,https://webapps2.wrc.com/2020/web/live/kml/turkey_2019.xml,4b128f4fe342cd63dd7791cca59f304724b74541744087261b803ff2b915a13a
+2019-12.xml,https://webapps2.wrc.com/2020/web/live/kml/wales_2019.xml,15c4092d794b732092cdb9ad3534a1cb4fe9484143160ce938dc3a09ee93e0f8
+2019-13.xml,https://webapps2.wrc.com/2020/web/live/kml/spain_2019.xml,e3260f5c091f50f3352158bf4e623c6fdd11c3efae269517d735f32b8d4ad8ca
+2020_Rally_Monza.html,https://en.wikipedia.org/wiki/2020_Rally_Monza,8c9b6d00b17f393fc953dedaaa88399a47480f726bfdcc600685ec14c8077b62
+2020_Rally_Italia_Sardegna.html,https://en.wikipedia.org/wiki/2020_Rally_Italia_Sardegna,9ed86ef0800774d94340ce7c3d28ed881d257e3005e39cb264e4427157efd1f6
+2020_Rally_Argentina.html,https://en.wikipedia.org/wiki/2020_Rally_Argentina,c4f883fc62e37b3947cac1719b382aa364a8bfc3c90da98b0999e3bde4f4e25e
+2020_Rally_de_Portugal.html,https://en.wikipedia.org/wiki/2020_Rally_de_Portugal,8c92d2ec656ec1aae458ee350178f4b4dfe38e493c3089d62f068e5bf8f66160
+2020_Safari_Rally.html,https://en.wikipedia.org/wiki/2020_Safari_Rally,e7663b5891e5c74dc3dfdee6abcd351bc2686795a99e9e68a9b2795f5a2b3964
+2020_Rally_Finland.html,https://en.wikipedia.org/wiki/2020_Rally_Finland,7a7cf314a5f5593853b2f9d2487cec0333a5cef3b77bc533756cbc66c4337bcb
+2020_Rally_New_Zealand.html,https://en.wikipedia.org/wiki/2020_Rally_New_Zealand,eb84b40c94b36a794e5efff0de0f06dba527e61fdcd48c577d94e88e3be318b3
+2020_Rallye_Deutschland.html,https://en.wikipedia.org/wiki/2020_Rallye_Deutschland,12982539f4fa174bb7cb0da2f95e03639e3211fb1f8ea2c82e598214b7c2fb5b
+2020_Wales_Rally_GB.html,https://en.wikipedia.org/wiki/2020_Wales_Rally_GB,6fa0e4e0070bd7273cf8f86e1f7c24e765416eded7d6a67d667f8e88bf6bc119
+2020_Rally_Japan.html,https://en.wikipedia.org/wiki/2020_Rally_Japan,a34d1db1cbc4f8b8801d4fd4fe03e7ee0673e99f40045c65c435eef9750b5be7
+2020_Rally_Sweden.html,https://en.wikipedia.org/wiki/2020_Rally_Sweden,9ad1da80f55e8e0129f3cb07d50802cc30f7c5502b907835be5aa27e29702569
+2020_Rally_Estonia.html,https://en.wikipedia.org/wiki/2020_Rally_Estonia,2f15c5ed26af0eea4e482d9fc283b9509b20b955b3ecc1f3f05527b5f504a7cc
+2020_Ypres_Rally.html,https://en.wikipedia.org/wiki/2020_Ypres_Rally,a485292408a8c8770c7900f057259474a6416312408bc673de9e8f677d6d1d20
+2020_Monte_Carlo_Rally.html,https://en.wikipedia.org/wiki/2020_Monte_Carlo_Rally,159ce665615bcfd61401be8d963be1f83106fa21fd7059e205a396525f6ccb28
+2020_Rally_Mexico.html,https://en.wikipedia.org/wiki/2020_Rally_Mexico,dc78cfacff7919613f8fa8fbcf6c6b2e9938c6e458484a1f7635df0df7013000
+2020_Rally_Turkey.html,https://en.wikipedia.org/wiki/2020_Rally_Turkey,fed181d28f93673d2e5ee7ea393f29a10653a4e3fb685d670e155b64c25aa09f
+2020-1.xml,https://webapps2.wrc.com/2020/web/live/kml/montecarlo_2020.xml,68aba48509d0c1b084e3d51375b8a190ddd49f65659ce784f617237655e4e96c
+2020-2.xml,https://webapps2.wrc.com/2020/web/live/kml/sweden_2020.xml,3d83a547e27ce2d9834e7c69ae639e1ab654015fa59f3fe41c30f94202c2c6c0
+2020-3.xml,https://webapps2.wrc.com/2020/web/live/kml/mexico_2020.xml,fe48b0feecfed197bfac7a233f0509aa8dbfbcfa4edfe1ae5ef4ab79baf52224
+2020-4.xml,https://webapps2.wrc.com/2020/web/live/kml/estonia_2020.xml,f4f738fbfe6254067300016764b432697150fe81fdc3c2488315250a083a6f2c
+2020-5.xml,https://webapps2.wrc.com/2020/web/live/kml/turkey_2020.xml,db2a2f9bb95bcdf06fb4ca9b58c4c5cec574bfb56fd7b0acab08fa192c0969d5
+2020-6.xml,https://webapps2.wrc.com/2020/web/live/kml/sardinia_2020.xml,HTTP Error 404: Not Found
+2020-7.xml,https://webapps2.wrc.com/2020/web/live/kml/monza_2020.xml,b7eaab0efc84204e21b5a34388a76b452760f6edd85cce5961dfbf7dcc2fd591
+2021_Rally_Monza.html,https://en.wikipedia.org/wiki/2021_Rally_Monza,66548286aa594ff85512cb9e00c9e976e3e120fbd04f3505d6fd90f14fe4abfe
+2021_Rally_Italia_Sardegna.html,https://en.wikipedia.org/wiki/2021_Rally_Italia_Sardegna,f8bbc94d0253fabde885bfe36e088a9ffa31c816609e45803085151c86b6710b
+2021_Rally_Catalunya.html,https://en.wikipedia.org/wiki/2021_Rally_Catalunya,9093eeff6dfd7decfb26d666bc215a7393a40e31119a46798845342450320f2c
+2021_Monte_Carlo_Rally.html,https://en.wikipedia.org/wiki/2021_Monte_Carlo_Rally,0cbfb5ae59f6c7799f6a56c0125086925f7d3209e8f78eaddb8b06824a48f697
+2021_Dakar_Rally.html,https://en.wikipedia.org/wiki/2021_Dakar_Rally,1ce9173f56806b3f4adddfb7f84b0b47be0c7e68d30d821a3a247f55115e8bb2
+2021_Arctic_Rally_Finland.html,https://en.wikipedia.org/wiki/2021_Arctic_Rally_Finland,338cbcb4e484c870ff0938aa7d2e205cd71977741c041a85717464309cbe6752
+2021_Rally_de_Portugal.html,https://en.wikipedia.org/wiki/2021_Rally_de_Portugal,8ab7d7e4e7eb003dd5477cb410f03f2df223a808915d9beb2ee1d10731f313dd
+2021_Arctic_Rally.html,https://en.wikipedia.org/wiki/2021_Arctic_Rally,f2cd81784b75b6b8bf3d57e52343e998d431423a6c5e80d6f8c037ce21876a46
+2021_Rally_Estonia.html,https://en.wikipedia.org/wiki/2021_Rally_Estonia,fa7dcb1d67b2f4e256e407fd05508de37977e36bb3a30caa9757d23a5a9a723c
+2021_Acropolis_Rally.html,https://en.wikipedia.org/wiki/2021_Acropolis_Rally,d8012bbc36a9f92c83299f541e281f1b69aa0797cbb7b0490922d6c16e73c198
+2021_Croatia_Rally.html,https://en.wikipedia.org/wiki/2021_Croatia_Rally,61c666c6d8b0d77392db83cfa739fd3fe1e2d1d8c88240e32bb2389e2d3b59b4
+2021_Safari_Rally.html,https://en.wikipedia.org/wiki/2021_Safari_Rally,dec1df9d643b2ce7806223c104f170e9395b983f074e033cdd30e106da0d6a9b
+2021_Rally_Finland.html,https://en.wikipedia.org/wiki/2021_Rally_Finland,ff0207c7d6c253755b171240b5b8dc262b3f3baced23a5b2483b22f209fe639e
+2021_Ypres_Rally.html,https://en.wikipedia.org/wiki/2021_Ypres_Rally,f083310cc770adfb5bb55d1b76b5f9cd7025c9f6aff55322f35d22627efa66ce
+2021-1.xml,https://webapps2.wrc.com/2020/web/live/kml/montecarlo_2021.xml,ccd16ca59cd2815acb2a2a68863320017035e2d6cfbbc6bdf49cce2a7208dd8a
+2021-2.xml,https://webapps2.wrc.com/2020/web/live/kml/arctic_2021.xml,HTTP Error 404: Not Found
+2021-3.xml,https://webapps2.wrc.com/2020/web/live/kml/croatia_2021.xml,30d14340d201148a5972496f7ec2aae6bf17317e6dddd4358ff83fa3fabc922d
+2021-4.xml,https://webapps2.wrc.com/2020/web/live/kml/portugal_2021.xml,e94c19d29c6abdfad75a0c3c46cdacaeb894516cee918a227df7cd237e1b7d94
+2021-5.xml,https://webapps2.wrc.com/2020/web/live/kml/sardinia_2021.xml,HTTP Error 404: Not Found
+2021-6.xml,https://webapps2.wrc.com/2020/web/live/kml/safari_2021.xml,HTTP Error 404: Not Found
+2021-7.xml,https://webapps2.wrc.com/2020/web/live/kml/estonia_2021.xml,571fbdd55d00ac597b1c8d7707b74ede8005c35f0499e9569a5cb7e7f86249e5
+2021-8.xml,https://webapps2.wrc.com/2020/web/live/kml/ypres_2021.xml,HTTP Error 404: Not Found
+2021-9.xml,https://webapps2.wrc.com/2020/web/live/kml/acropolis_2021.xml,HTTP Error 404: Not Found
+2021-10.xml,https://webapps2.wrc.com/2020/web/live/kml/finland_2021.xml,b921c772170dea13fb2bb7ce235b588b89d496a03737f3925a88250dc064289f
+2021-11.xml,https://webapps2.wrc.com/2020/web/live/kml/spain_2021.xml,c0b000626273592abf9ab282d6f1204640cb47e00563eb15124c34316de7ba73
+2021-12.xml,https://webapps2.wrc.com/2020/web/live/kml/monza_2021.xml,7593d0f60d71777717ed2066ad954c00c315567206787f3530a9ea59140554e9
+2022_Rally_New_Zealand.html,https://en.wikipedia.org/wiki/2022_Rally_New_Zealand,284df4e2079b4f887ed847c4267351e8877399c739f86a0dc1759d02ba13f39c
+2022_Rally_Japan.html,https://en.wikipedia.org/wiki/2022_Rally_Japan,5b0b5cfd835e34cb72da0c58e622097037ae5ac4ccb1380ae76fa377318f85bf
+2022_Croatia_Rally.html,https://en.wikipedia.org/wiki/2022_Croatia_Rally,1b7bf1dec661e83d15ea50339ab0bcd7e5c60160fd0e10a6d58ae8f21f0eab1a
+2022_Monte_Carlo_Rally.html,https://en.wikipedia.org/wiki/2022_Monte_Carlo_Rally,9459e5668d66ecf40323ed5419d87b948acc8d5a51dc7a1c2075439ecf91ea88
+2022_Rally_Sweden.html,https://en.wikipedia.org/wiki/2022_Rally_Sweden,463d28cfe592cdf05d0f15da3b8985c5909c6307e840897385591e5e23f0a20a
+2022_Rally_de_Portugal.html,https://en.wikipedia.org/wiki/2022_Rally_de_Portugal,e7929244c7dc019969d908851ade245e6c9d83c7d8320763e0413708b58c482c
+2022_Rally_Italia_Sardegna.html,https://en.wikipedia.org/wiki/2022_Rally_Italia_Sardegna,dd4c448dd55eb77df399435acc308b46027d3904c50694e29bcdd9f1b545e645
+2022_Safari_Rally.html,https://en.wikipedia.org/wiki/2022_Safari_Rally,85a44c8f9ff805a1a95f2f931c3fe4ab838102cb15670b87f1ec4d74aaf238fb
+2022_Rally_Estonia.html,https://en.wikipedia.org/wiki/2022_Rally_Estonia,1813c60279c6f9c474ac6b84cfc953650c175ebfb324b538553432e0db3542f2
+2022_Rally_Finland.html,https://en.wikipedia.org/wiki/2022_Rally_Finland,55946c87e1c28ab7db941f65850308817849ba72294a966a3e3be80a15e3164e
+2022_Acropolis_Rally.html,https://en.wikipedia.org/wiki/2022_Acropolis_Rally,2ea30862a6ffc55c1f1b1c4fae98e374bde1c25818e5003b6d3aa4dd118e5690
+2022_Ypres_Rally.html,https://en.wikipedia.org/wiki/2022_Ypres_Rally,3dd8a353f0d29fbe609f48aa69da99aef822608f7cf29d4eeb20747c8524aecd
+2022-1.xml,https://webapps2.wrc.com/2020/web/live/kml/montecarlo_2022.xml,18b37f5dd8c3408234052bd7d982112c5a3f654361d368111b6f36605a746c9e
+2022-2.xml,https://webapps2.wrc.com/2020/web/live/kml/sweden_2022.xml,a675636b68e35e445725282575965fa50d12d35afd96c7376a4a5e6f912b63ec
+2022-3.xml,https://webapps2.wrc.com/2020/web/live/kml/croatia_2022.xml,c97b1748a56ad61ba5a356bf53c3b4a77e8962b70f07469621c5ce4dd8c57ace
+2022-4.xml,https://webapps2.wrc.com/2020/web/live/kml/portugal_2022.xml,e7c4be495b5946858099ee68792907f017afe2a8391cefdf2ca3968a53a043b3
+2022-5.xml,https://webapps2.wrc.com/2020/web/live/kml/sardinia_2022.xml,HTTP Error 404: Not Found
+2022-6.xml,https://webapps2.wrc.com/2020/web/live/kml/safari_2022.xml,HTTP Error 404: Not Found
+2022-7.xml,https://webapps2.wrc.com/2020/web/live/kml/estonia_2022.xml,5232cb4f065e9703c8efafe9e61c626d111b57f0d34cfb218039b698aab11fd6
+2022-8.xml,https://webapps2.wrc.com/2020/web/live/kml/finland_2022.xml,a27762c32d21c6c67f00911a98b14eaf9a585d1877d52fe8197d751a7d3b78e8
+2022-9.xml,https://webapps2.wrc.com/2020/web/live/kml/ypres_2022.xml,HTTP Error 404: Not Found
+2022-10.xml,https://webapps2.wrc.com/2020/web/live/kml/acropolis_2022.xml,HTTP Error 404: Not Found
+2022-11.xml,https://webapps2.wrc.com/2020/web/live/kml/newzealand_2022.xml,HTTP Error 404: Not Found
+2022-12.xml,https://webapps2.wrc.com/2020/web/live/kml/spain_2022.xml,90aea0d3deeb282f8d4324682b3caa19a144295087c5fd1b0379a7063f7e62d2
+2022-13.xml,https://webapps2.wrc.com/2020/web/live/kml/japan_2022.xml,02a5845a027e58839e62ab97566a4ca8b123f194e0df400c7cb814b7137abe6a
+2023_Central_European_Rally.html,https://en.wikipedia.org/wiki/2023_Central_European_Rally,690d1843f4cdbf790f4daffec60b7c3b4d577e28231990721211fc570856b01d
+2023_Rally_Chile.html,https://en.wikipedia.org/wiki/2023_Rally_Chile,30451ecbbfe7912881849190c14cd4eeac31d540e1ea94c21f6de25938b3f3d8
+2023_Croatia_Rally.html,https://en.wikipedia.org/wiki/2023_Croatia_Rally,dab79d030663cff67a9dd8f758dfbda3628c13858db3bdd076722663cfb445c0
+2023_Safari_Rally.html,https://en.wikipedia.org/wiki/2023_Safari_Rally,6599d63d0c7d83c5b7c371510958096ec6cb06e68ff84c28f9f4bb90a4bac21f
+2023_Rally_Japan.html,https://en.wikipedia.org/wiki/2023_Rally_Japan,7c2203862b5ee8ba8fbb2ec99f2311f16e85d02935c23a3fe5b49a3dbf88828b
+2023_Rally_Sweden.html,https://en.wikipedia.org/wiki/2023_Rally_Sweden,c799a1457cceb8e83dd6f0469951f3cd5922a7df92aaf4013f1adfd766770190
+2023_Rally_Finland.html,https://en.wikipedia.org/wiki/2023_Rally_Finland,525ec877d0190380540b59ad56d7ce8e33d102b625a9e671c95c2de3599c7dad
+2023_Monte_Carlo_Rally.html,https://en.wikipedia.org/wiki/2023_Monte_Carlo_Rally,efb78bb84f7d089f6c3fa8fe8ea5e40cb9a5c0e78c9f9d4069a1dc1ba8478ed3
+2023_Rally_Mexico.html,https://en.wikipedia.org/wiki/2023_Rally_Mexico,bb3d62d14f11c54ff08798c9bd9a51054faede10be2193ecb998c46238097c2b
+2023_Rally_de_Portugal.html,https://en.wikipedia.org/wiki/2023_Rally_de_Portugal,3d8f415fa5d5aafde592b018dcc12b1bc52b8071c516bda3d953650bcb83f6e3
+2023_Rally_Italia_Sardegna.html,https://en.wikipedia.org/wiki/2023_Rally_Italia_Sardegna,bb5cad77f741d37166635d940e56f75230757cbeaad3e821af9650cd1279f0e7
+2023_Rally_Estonia.html,https://en.wikipedia.org/wiki/2023_Rally_Estonia,477e95fd453d9df1bcf7faf0501b54512e1d1c174fcff2e0082350e560b48dc1
+2023_Acropolis_Rally.html,https://en.wikipedia.org/wiki/2023_Acropolis_Rally,343e417362c9b4aa59aad377ccc640c63be0a3f7046c0eba8af57425ac01b876
+2023-1.xml,https://webapps2.wrc.com/2020/web/live/kml/montecarlo_2023.xml,e248f6a949c9429a08fc6375d0144e8785d1d771b76f497ace8196a12d5cfd27
+2023-2.xml,https://webapps2.wrc.com/2020/web/live/kml/sweden_2023.xml,d4cb13b3c4a4612638ca2923927911d9a228456fc7d7d4651d057d6b76fb2543
+2023-3.xml,https://webapps2.wrc.com/2020/web/live/kml/mexico_2023.xml,f5571ea577562e121079fdf76465b98cda98fbfea6a86c6e817217a87b08e1be
+2023-4.xml,https://webapps2.wrc.com/2020/web/live/kml/croatia_2023.xml,eb8ac801373c188f07f1c9bf69864e336b746542f871e6c74a4dcaa13998ae42
+2023-5.xml,https://webapps2.wrc.com/2020/web/live/kml/portugal_2023.xml,47061b0df3aa0022faa38b5d31da8eec34a275fa767795320913d45f9fee61b1
+2023-6.xml,https://webapps2.wrc.com/2020/web/live/kml/sardinia_2023.xml,HTTP Error 404: Not Found
+2023-7.xml,https://webapps2.wrc.com/2020/web/live/kml/safari_2023.xml,HTTP Error 404: Not Found
+2023-8.xml,https://webapps2.wrc.com/2020/web/live/kml/estonia_2023.xml,cc5705ce0f48f7d95b001e0cd50825c95d7c5d87ad647067304bb7af358ba989
+2023-9.xml,https://webapps2.wrc.com/2020/web/live/kml/finland_2023.xml,9354930f8a080f3d115f4d8df57986837f34dd678bc94de8cdcbc82634be628b
+2023-10.xml,https://webapps2.wrc.com/2020/web/live/kml/acropolis_2023.xml,HTTP Error 404: Not Found
+2023-11.xml,https://webapps2.wrc.com/2020/web/live/kml/chile_2023.xml,f440d9d6905bda26269a825fc9578d6d7f75d8cbe240a6aca2bae45931b79598
+2023-12.xml,https://webapps2.wrc.com/2020/web/live/kml/cer_2023.xml,474bdd4fe02e63c85233424c5ca7c6dae8f7665794b4624427ea602f361c7453
+2023-13.xml,https://webapps2.wrc.com/2020/web/live/kml/japan_2023.xml,6ef94388e2e80fde24f9e4b0d62e10e0f01f6f5a9827a0df311bc8e474b8c2d3
+2024_Rally_Japan.html,https://en.wikipedia.org/wiki/2024_Rally_Japan,730c6e0dae35bdf72d90bb687ce7076422d67ee357be132d46b473ce71804c6e
+2024_Central_European_Rally.html,https://en.wikipedia.org/wiki/2024_Central_European_Rally,9997e84784b70dd3400ceda5ce71157418adf49fef852fca5e815ac0c2d0493d
+2024_Rally_Poland.html,https://en.wikipedia.org/wiki/2024_Rally_Poland,85e6beb0b593b60ae8787f3e9471554ce41162b59e724570267aba160bf128af
+2024_Rally_Chile.html,https://en.wikipedia.org/wiki/2024_Rally_Chile,7e4fdbe07e4c20d806be66d4dec697092395a9be069dad1ca6bf902dc8fbe5f1
+2024_Rally_Finland.html,https://en.wikipedia.org/wiki/2024_Rally_Finland,77d3d9f7744a7a6772de528e851076f5d2428126ef7eb8001e7ee45ddc6eb5fa
+2024_Monte_Carlo_Rally.html,https://en.wikipedia.org/wiki/2024_Monte_Carlo_Rally,5cddcf930803c23de0ee932502c4ee52d92e93711ca5b8dae1312cd2276a608e
+2024_Safari_Rally.html,https://en.wikipedia.org/wiki/2024_Safari_Rally,614668fdc517dd3c4eb19fb3a49617cafaff1c219be99dec5d081bf4c999fe19
+2024_Croatia_Rally.html,https://en.wikipedia.org/wiki/2024_Croatia_Rally,c8db4e63f4a544c21240aa4fb2af8e4feacf91b3cab21e1026c718d66ec8ed3e
+2024_Rally_de_Portugal.html,https://en.wikipedia.org/wiki/2024_Rally_de_Portugal,70c92f7ec34f55bf8f2d1fea8a4eff2297229dc0ded01e4b9034099815800a83
+2024_Rally_Italia_Sardegna.html,https://en.wikipedia.org/wiki/2024_Rally_Italia_Sardegna,e11cd67eb1a275477c36a1beb57128028a4b920e4b316bfc7a1bf48538c0594c
+2024_Rally_Latvia.html,https://en.wikipedia.org/wiki/2024_Rally_Latvia,2a11443b7410f1b1cf1da5472614fe0847c0543865569d26327f71d6a3559ece
+2024_Acropolis_Rally.html,https://en.wikipedia.org/wiki/2024_Acropolis_Rally,7be541a53c3da60f3413ede4905f6a2d48cf502a333bba11239283194fc9484e
+2024_Rally_Sweden.html,https://en.wikipedia.org/wiki/2024_Rally_Sweden,9663585e40e50c3888a04eeb62f3e90584d47045e4521133b63f676fc39f73d9
+2024-1.xml,https://webapps2.wrc.com/2020/web/live/kml/montecarlo_2024.xml,4eaa26b7e3aace2cb1113fde814e94206ac9f8984de2a1c1d6304c93e82ee538
+2024-2.xml,https://webapps2.wrc.com/2020/web/live/kml/sweden_2024.xml,208d59e4843213909933f25ded1eb8663b7e507e2f7b9419c845053baf0376cc
+2024-3.xml,https://webapps2.wrc.com/2020/web/live/kml/safari_2024.xml,HTTP Error 404: Not Found
+2024-4.xml,https://webapps2.wrc.com/2020/web/live/kml/croatia_2024.xml,2725c429c73d48c6c94479faf2a7584ecc987b01f741c4f24f0edbb8028d943c
+2024-5.xml,https://webapps2.wrc.com/2020/web/live/kml/portugal_2024.xml,b2c58ec2328b9487bbde242959eea255711baeec182a0a1c80a4349c68398b56
+2024-6.xml,https://webapps2.wrc.com/2020/web/live/kml/sardinia_2024.xml,HTTP Error 404: Not Found
+2024-7.xml,https://webapps2.wrc.com/2020/web/live/kml/poland_2024.xml,0d99e6db405624271a84e6a69e78721430a55f6ad014093315333e7523ebe366
+2024-8.xml,https://webapps2.wrc.com/2020/web/live/kml/latvia_2024.xml,6dfc13ea65b1d25a5afa76731f316b148d4db90861af4ea64eaf67cb152cc119
+2024-9.xml,https://webapps2.wrc.com/2020/web/live/kml/finland_2024.xml,12a5883a8024903559253b0ea1fa5003a29048f2f66a0a71430a0f2ade827855
+2024-10.xml,https://webapps2.wrc.com/2020/web/live/kml/acropolis_2024.xml,HTTP Error 404: Not Found
+2024-11.xml,https://webapps2.wrc.com/2020/web/live/kml/chile_2024.xml,205bf05c164daab8c1e9f67098da8cccb88b833213b3b8a546bb80ebc8c77d29
+2024-12.xml,https://webapps2.wrc.com/2020/web/live/kml/cer_2024.xml,6fbed7e8d5dcadff30ab04a38d670bfcecfa6c0c34b05ed61884bd977f5d508e
+2024-13.xml,https://webapps2.wrc.com/2020/web/live/kml/japan_2024.xml,0dbbc5886141f34c3586a3527c35ae1c75db9429a45dd7f59f0218023b8b494a
+2025_Rally_Saudi_Arabia.html,https://en.wikipedia.org/wiki/2025_Rally_Saudi_Arabia,2bb2328a9e3149237506066d2a83708494549e68dbcbd8e885cda4360259e083
+2025_Rally_Sweden.html,https://en.wikipedia.org/wiki/2025_Rally_Sweden,6025f1a40c1bac084bc3acdc8b1fdcbbe6a18e0d3d2f83fb1b360bc61edf7d87
+2025_Monte_Carlo_Rally.html,https://en.wikipedia.org/wiki/2025_Monte_Carlo_Rally,c660f78729962d2fc4ae9be0fe67e3d9641492d99564e252978c6ba0b28d1d5c
+2025_Safari_Rally.html,https://en.wikipedia.org/wiki/2025_Safari_Rally,ffb879a47ead9c70cba1bd09d291d6453799890c69859ab46c739a22cbf02e8d
+2025_Rally_Islas_Canarias.html,https://en.wikipedia.org/wiki/2025_Rally_Islas_Canarias,7bbb2f2cf2213b0c71ff3fd7d86156f65a1d72c37b835a78211b8e203f2bac87
+2025_Rally_Finland.html,https://en.wikipedia.org/wiki/2025_Rally_Finland,8a51100f470687b6f7e0458dfb81ead451c843b22dde52f29b20161a223c1028
+2025_Rally_de_Portugal.html,https://en.wikipedia.org/wiki/2025_Rally_de_Portugal,c988680a4f3915bd590344591eb99f0a8cc0c8f766a44f4d6fa2a702df230f22
+2025_Rally_Italia_Sardegna.html,https://en.wikipedia.org/wiki/2025_Rally_Italia_Sardegna,338529224658b3a9f94409d8c0fc56433794e3f74c387e700173c45685749713
+2025_Acropolis_Rally.html,https://en.wikipedia.org/wiki/2025_Acropolis_Rally,3d38f2245960d2de7d4b4a736750d991ac7e6e01a3adf8061a1a0b15dff1f984
+2025_Rally_Estonia.html,https://en.wikipedia.org/wiki/2025_Rally_Estonia,f1e3592819e94eb41ce46005ffd18905632aeed1ddb47f995d1a41aa5b75ae9c
+2025_Rally_del_Paraguay.html,https://en.wikipedia.org/wiki/2025_Rally_del_Paraguay,df6c8d44290c5517312d3482b3fb32f65a1e7942af6d8bf229d3531e395c9410
+2025_Rally_Chile.html,https://en.wikipedia.org/wiki/2025_Rally_Chile,f443f99318cbb495d2db3ff8f4ce328a6e30b895b767949b7914c64f454050c6
+2025_Central_European_Rally.html,https://en.wikipedia.org/wiki/2025_Central_European_Rally,c59aa9b2cf85e9ba7e02513aa29674991a745cc5b83a0fb76b7ef206b0709047
+2025_Rally_Japan.html,https://en.wikipedia.org/wiki/2025_Rally_Japan,647bfa96c60d135cdcad6dde7210bac8382a8e1e62a4bb8b727a0bf4df0f4f79
+2025-1.xml,https://webapps2.wrc.com/2020/web/live/kml/montecarlo_2025.xml,d30f86f540d716cf3e271a448a218d0ce7018d4838122339b9606b4b42a1478b
+2025-2.xml,https://webapps2.wrc.com/2020/web/live/kml/sweden_2025.xml,bbe0922e649d7108e9a10480a57fc7add461db05370f8cc58c70f579cacf25d6
+2025-3.xml,https://webapps2.wrc.com/2020/web/live/kml/safari_2025.xml,HTTP Error 404: Not Found
+2025-4.xml,https://webapps2.wrc.com/2020/web/live/kml/canarias_2025.xml,f06219504e55b03a76bb5974e3a5d7778fb7bac9c416b0720873e07fe778e11e
+2025-5.xml,https://webapps2.wrc.com/2020/web/live/kml/portugal_2025.xml,3e8221a90b3a03a9fa873d1d0a667aaea5128a203b6c5154083dd2785cd63d14
+2025-6.xml,https://webapps2.wrc.com/2020/web/live/kml/sardinia_2025.xml,HTTP Error 404: Not Found
+2025-7.xml,https://webapps2.wrc.com/2020/web/live/kml/acropolis_2025.xml,HTTP Error 404: Not Found
+2025-8.xml,https://webapps2.wrc.com/2020/web/live/kml/estonia_2025.xml,b7ac3c5f3e4e9429231471701d88408795f76ca2ab60f8dc2d8a4ff8f91f8ca4
+2025-9.xml,https://webapps2.wrc.com/2020/web/live/kml/finland_2025.xml,a5356282f699fd855ddeca2fb7ecb26b309750ab4b3564fc4ab11b176a93488b
+2025-10.xml,https://webapps2.wrc.com/2020/web/live/kml/paraguay_2025.xml,7645453d518eafb90a04091a13e5fd23d34bcdfecd0084515362ef96bd742c83
+2025-11.xml,https://webapps2.wrc.com/2020/web/live/kml/chile_2025.xml,d2a463e25931626a2eaaf2d3ff63b7bb5d5d574877a8ee05b59bac87df3a6a6b
+2025-12.xml,https://webapps2.wrc.com/2020/web/live/kml/cer_2025.xml,0256275fb8fc3bcc1dfc37df5aae6068f69bfa3dfd3666bf26e1844a8d2b8b4a
+2025-13.xml,https://webapps2.wrc.com/2020/web/live/kml/japan_2025.xml,f6a85b1d8b2762109c9f78ef7ebb2b35822a49704d6da1dd417e33be5ac3dcee
+2025-14.xml,https://webapps2.wrc.com/2020/web/live/kml/saudiarabia_2025.xml,HTTP Error 404: Not Found
+2026_Rally_Italia_Sardegna.html,https://en.wikipedia.org/wiki/2026_Rally_Italia_Sardegna,7daf6f69bd441aa9f89f194107c87fd41af1071fcdbf99ed387a25db99019c5a
+2026_Rally_Saudi_Arabia.html,https://en.wikipedia.org/wiki/2026_Rally_Saudi_Arabia,83678ae99f39cce63d68d9ef3126fbd1988b3b2043a558a8a36f9f0f8ee4358b
+2026_Monte_Carlo_Rally.html,https://en.wikipedia.org/wiki/2026_Monte_Carlo_Rally,b587b63826c8ac2f20024d52060b59143367133b3e28429bc0f4b7d1e5b80e62
+2026_Rally_Chile.html,https://en.wikipedia.org/wiki/2026_Rally_Chile,3120385574a47035b62e2e034085bf597de49f3adb9a7bbac52f1a108a5ea414
+2026_Rally_del_Paraguay.html,https://en.wikipedia.org/wiki/2026_Rally_del_Paraguay,1b5bf7e2a382ea8793033f74466cea7f801739a58975668c7bdecc611e19e8a2
+2026_Rally_Finland.html,https://en.wikipedia.org/wiki/2026_Rally_Finland,8773fc36843273a9d740c8ce021732321a0cb2d4246a8965004a037722868744
+2026_Rally_Sweden.html,https://en.wikipedia.org/wiki/2026_Rally_Sweden,f1b4283915ea4d8f8c8b741f95bca3d31b463a39be60844d735f295373167626
+2026_Safari_Rally.html,https://en.wikipedia.org/wiki/2026_Safari_Rally,1d61f25ded7db9b391da3c63af47c184895a4d39fcc26a3acfa5a41e43b7dfe9
+2026_Croatia_Rally.html,https://en.wikipedia.org/wiki/2026_Croatia_Rally,73cba3e8d5523f5136695f79f80163321fedabaa871829bb65af48b36131b571
+2026_Acropolis_Rally.html,https://en.wikipedia.org/wiki/2026_Acropolis_Rally,637b4f207ff9e72d37c5c831682c6b567cdd83c9ef7fab3d17b1f75c5fa6a4b1
+2026_Rally_Islas_Canarias.html,https://en.wikipedia.org/wiki/2026_Rally_Islas_Canarias,3c10b77522e225059d1a03cad35297c675c8145df8d48e2ead4b0b0d17a14929
+2026_Rally_de_Portugal.html,https://en.wikipedia.org/wiki/2026_Rally_de_Portugal,c45654ca0d079d62e9e5f6d32937b18ad19db16a0e10cf810f3113ca50b4c9bf
+2026_Rally_Japan.html,https://en.wikipedia.org/wiki/2026_Rally_Japan,5a0e3335385400e34fba15d6a738b69181261a1fcdb86688305cb41b56904b2b
+2026_Rally_Estonia.html,https://en.wikipedia.org/wiki/2026_Rally_Estonia,1b1e649f8cf6b57d948c7aac56b488fda1de95b3610d78bb465d7bb243f67d38
+2026-1.xml,https://webapps2.wrc.com/2020/web/live/kml/montecarlo_2026.xml,f1141a33614f888fc2b61e0f5ebbb760ea563f662b513fd3ea30bbb46ff7edb1
+2026-2.xml,https://webapps2.wrc.com/2020/web/live/kml/sweden_2026.xml,c322f524df7f87123cd01e9fe74dd6f71cbe1ad0d22205d3f8faf1ea4531d5bb
+2026-3.xml,https://webapps2.wrc.com/2020/web/live/kml/safari_2026.xml,HTTP Error 404: Not Found
+2026-4.xml,https://webapps2.wrc.com/2020/web/live/kml/croatia_2026.xml,c30dbd442af6c5ae9b5880b69fbc265802b10922610fc5b0a997ae4f7936227c
+2026-5.xml,https://webapps2.wrc.com/2020/web/live/kml/canarias_2026.xml,b078f4e18b932b7e31cecef835a99087ac0ed5f7f96836878d75fe119eb3cd37
+2026-6.xml,https://webapps2.wrc.com/2020/web/live/kml/portugal_2026.xml,e006c45a2cc4bfbbc2e9c4bcc375ee3157373ac721556cb3741655c1494078be
+2026-7.xml,https://webapps2.wrc.com/2020/web/live/kml/japan_2026.xml,602bd4aee854779603a94bed2e25044db2d2ea5e0638b15a63c52a0dd2f96835
+2026-8.xml,https://webapps2.wrc.com/2020/web/live/kml/acropolis_2026.xml,HTTP Error 404: Not Found
+2026-9.xml,https://webapps2.wrc.com/2020/web/live/kml/estonia_2026.xml,e123499eb7ddd7eecbed748120896257d39a04d866ba86650289fb274cc58654
+2026-10.xml,https://webapps2.wrc.com/2020/web/live/kml/finland_2026.xml,2627ef893403ac312daa4304cda89b6bcf71a5eff013c672206a1362256df5f6
+2026-11.xml,https://webapps2.wrc.com/2020/web/live/kml/paraguay_2026.xml,e826a65b5fa819c028350b4d55f4e7987997200fe226705434d673ca9ed4fd05
+2026-12.xml,https://webapps2.wrc.com/2020/web/live/kml/chile_2026.xml,31509cdf73d0db62bf1e43383cb5c2bc4a2b6678c909c386d06c083600174db1
+2026-13.xml,https://webapps2.wrc.com/2020/web/live/kml/sardinia_2026.xml,HTTP Error 404: Not Found

@@ -1,0 +1,47 @@
+{
+  "scored_meetings": 413,
+  "checks": {
+    "full": {
+      "rows": 11507,
+      "season_path_rows": 8547,
+      "max_mass_error": 5.773159728050814e-15
+    },
+    "venue": {
+      "rows": 11507,
+      "season_path_rows": 8547,
+      "max_mass_error": 6.217248937900877e-15
+    },
+    "people": {
+      "rows": 11507,
+      "season_path_rows": 8547,
+      "max_mass_error": 3.1086244689504383e-15
+    },
+    "vehicle": {
+      "rows": 11507,
+      "season_path_rows": 8547,
+      "max_mass_error": 5.329070518200751e-15
+    },
+    "rules": {
+      "rows": 11507,
+      "season_path_rows": 8547,
+      "max_mass_error": 5.329070518200751e-15
+    },
+    "team": {
+      "rows": 11507,
+      "season_path_rows": 8547,
+      "max_mass_error": 5.329070518200751e-15
+    },
+    "driver": {
+      "rows": 11507,
+      "season_path_rows": 8547,
+      "max_mass_error": 3.552713678800501e-15
+    }
+  },
+  "versions": {
+    "python": "3.12.3",
+    "pandas": "2.2.2",
+    "numpy": "1.26.4",
+    "lightgbm": "4.6.0",
+    "scipy": "1.17.1"
+  }
+}

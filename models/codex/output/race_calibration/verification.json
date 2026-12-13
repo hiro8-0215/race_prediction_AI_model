@@ -1,0 +1,73 @@
+{
+  "cli": [
+    {
+      "series": "f1",
+      "races": 23,
+      "entries": 506,
+      "before": {
+        "top3_hit_rate": 0.4782608695652174,
+        "brier": 0.08903545367288658,
+        "points_mae": 3.0155942505771867
+      },
+      "after": {
+        "top3_hit_rate": 0.4782608695652174,
+        "brier": 0.08551066569673964,
+        "points_mae": 2.988547128375872
+      },
+      "release_points": "lightgbm_residual_l1_calibrated",
+      "release_podium": "recent_form_smoothed"
+    },
+    {
+      "series": "wrc",
+      "races": 13,
+      "entries": 137,
+      "before": {
+        "top3_hit_rate": 0.38461538461538464,
+        "brier": 0.18788460095053858,
+        "points_mae": 6.3907542088194855
+      },
+      "after": {
+        "top3_hit_rate": 0.38461538461538464,
+        "brier": 0.18788460095053858,
+        "points_mae": 6.298247259755827
+      },
+      "release_points": "form_blend_calibrated",
+      "release_podium": "wrc_surface_form"
+    },
+    {
+      "series": "formula_e",
+      "races": 17,
+      "entries": 340,
+      "before": {
+        "top3_hit_rate": 0.3137254901960784,
+        "brier": 0.13558427893308697,
+        "points_mae": 5.029110937593658
+      },
+      "after": {
+        "top3_hit_rate": 0.3137254901960784,
+        "brier": 0.1225427508871506,
+        "points_mae": 5.061475097269445
+      },
+      "release_points": "lightgbm_l1",
+      "release_podium": "recent_form_smoothed"
+    },
+    {
+      "series": "nascar",
+      "races": 36,
+      "entries": 1363,
+      "before": {
+        "top3_hit_rate": 0.25,
+        "brier": 0.07546794058692892,
+        "points_mae": 9.438893279937771
+      },
+      "after": {
+        "top3_hit_rate": 0.25,
+        "brier": 0.06962387738458387,
+        "points_mae": 9.4294041156505
+      },
+      "release_points": "lightgbm_l1_calibrated",
+      "release_podium": "recent_form_smoothed"
+    }
+  ],
+  "temporary_freeze_matched": 22
+}

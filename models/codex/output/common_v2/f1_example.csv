@@ -1,0 +1,23 @@
+﻿series,season,round,event,meeting,event_date,cutoff_date,driver_id,driver,probability,predicted_points,podium_model,points_model,predicted_top3
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,max-verstappen,Max Verstappen,0.6344612812290403,18.207325267495015,common_v2,common_v2,True
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,lando-norris,Lando Norris,0.5650849422774028,16.309253459536063,common_v2,common_v2,True
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,oscar-piastri,Oscar Piastri,0.4013844161915715,14.951018370634209,common_v2,common_v2,True
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,george-russell,George Russell,0.24790351837400898,13.381556593367739,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,charles-leclerc,Charles Leclerc,0.22783132567810094,10.704145795874245,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,kimi-antonelli,Kimi Antonelli,0.18804257128388843,7.869687156040848,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,lewis-hamilton,Lewis Hamilton,0.1005698614686238,5.033477768462139,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,carlos-sainz-jr,Carlos Sainz Jr.,0.08534554852737027,1.1745122733377251,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,sergio-perez,Sergio Pérez,0.07961577009669464,0.9275729802000426,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,isack-hadjar,Isack Hadjar,0.05184263230225799,1.270692385916881,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,arvid-lindblad,Arvid Lindblad,0.050421486975088026,0.004152993904385332,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,nico-hulkenberg,Nico Hülkenberg,0.049529995124359336,0.07298417582810358,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,fernando-alonso,Fernando Alonso,0.04340471621967115,0.051514445316937635,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,alexander-albon,Alexander Albon,0.0406798575964741,0.06437276411866924,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,oliver-bearman,Oliver Bearman,0.03424075335150798,0.07880032925033015,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,liam-lawson,Liam Lawson,0.03387532054514166,0.010746108078894758,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,lance-stroll,Lance Stroll,0.03372608759907275,0.010044087725442907,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,gabriel-bortoleto,Gabriel Bortoleto,0.03064977891137778,0.03447778344026341,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,esteban-ocon,Esteban Ocon,0.02927206234467239,0.01659027432193332,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,valtteri-bottas,Valtteri Bottas,0.028368227972386334,0.04235070375687876,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,pierre-gasly,Pierre Gasly,0.0238460006673121,0.017382729307852625,common_v2,common_v2,False
+f1,2026,1,Formula 1 Qatar Airways Australian Grand Prix 2026,f1-2026-1,2026-03-08,2026-03-08,franco-colapinto,Franco Colapinto,0.019903845263975206,0.03514953647910467,common_v2,common_v2,False

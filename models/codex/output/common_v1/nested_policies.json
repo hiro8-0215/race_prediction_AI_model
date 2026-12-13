@@ -1,0 +1,32 @@
+{
+  "2023": {
+    "ranking": "podium",
+    "temperature": 0.9,
+    "points": {
+      "direct": 0.5,
+      "residual": 0.5,
+      "smooth": 0.0
+    },
+    "limit": 4
+  },
+  "2024": {
+    "ranking": "podium",
+    "temperature": 0.9,
+    "points": {
+      "direct": 0.25,
+      "residual": 0.25,
+      "smooth": 0.5
+    },
+    "limit": 6
+  },
+  "2025": {
+    "ranking": "podium",
+    "temperature": 0.9,
+    "points": {
+      "direct": 0.5,
+      "residual": 0.25,
+      "smooth": 0.25
+    },
+    "limit": 6
+  }
+}

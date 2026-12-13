@@ -1,0 +1,21 @@
+{
+  "sha256": {
+    "races.csv": "c894c52a6bffd8c4459c32273281897995ce2c960274102571e0fe0f493b0f42",
+    "published_inputs.json": "8598069c978b10e2ae77fc6ddbb07dcb2ba8c67a09d1d7326ed46d7e1200b0e5",
+    "policy.json": "0d40e85c2b9464f5132dde81104f46922ff5b06592643e250b470560198e5bc6",
+    "validation.joblib": "1a7bfbdf2aa4e413cfb203c5c5219a9b3ac87d945b5106dee77c3f8a71510e11",
+    "release.joblib": "313da0198a8314e64a246c3d22b4bcafaaa46d174e8b61a902577a2673784d94"
+  },
+  "validation_last": "2025-11-30 00:00:00",
+  "release_last": "2026-12-06 00:00:00",
+  "validation_rows": [
+    15790,
+    13560,
+    11460
+  ],
+  "release_rows": [
+    18156,
+    15926,
+    16172
+  ]
+}

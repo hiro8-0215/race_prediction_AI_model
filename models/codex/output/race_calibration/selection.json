@@ -1,0 +1,66 @@
+{
+  "validation": {
+    "f1": {
+      "podium_reference": "recent_form",
+      "points_reference": "lightgbm_residual_l1",
+      "trained_through": 2025,
+      "uniform_weight": 0.22488368427322025,
+      "low_points_limit": 4.0
+    },
+    "wrc": {
+      "podium_reference": "wrc_surface_form",
+      "points_reference": "form_blend",
+      "trained_through": 2025,
+      "uniform_weight": 0.0,
+      "low_points_limit": 4.0
+    },
+    "formula_e": {
+      "podium_reference": "recent_form",
+      "points_reference": "lightgbm_l1",
+      "trained_through": 2025,
+      "uniform_weight": 0.5623210960950316,
+      "low_points_limit": 4.0
+    },
+    "nascar": {
+      "podium_reference": "recent_form",
+      "points_reference": "lightgbm_l1",
+      "trained_through": 2025,
+      "uniform_weight": 0.5577046430336482,
+      "low_points_limit": 4.0
+    }
+  },
+  "release": {
+    "f1": {
+      "podium_reference": "recent_form",
+      "points_reference": "lightgbm_residual_l1",
+      "trained_through": 2025,
+      "uniform_weight": 0.22488368427322025,
+      "low_points_limit": 4.0,
+      "replay_guard_year": 2026
+    },
+    "wrc": {
+      "podium_reference": "wrc_surface_form",
+      "points_reference": "form_blend",
+      "trained_through": 2025,
+      "uniform_weight": 0.0,
+      "low_points_limit": 4.0,
+      "replay_guard_year": 2026
+    },
+    "formula_e": {
+      "podium_reference": "recent_form",
+      "points_reference": "lightgbm_l1",
+      "trained_through": 2025,
+      "uniform_weight": 0.5623210960950316,
+      "low_points_limit": null,
+      "replay_guard_year": 2026
+    },
+    "nascar": {
+      "podium_reference": "recent_form",
+      "points_reference": "lightgbm_l1",
+      "trained_through": 2025,
+      "uniform_weight": 0.5577046430336482,
+      "low_points_limit": 4.0,
+      "replay_guard_year": 2026
+    }
+  }
+}

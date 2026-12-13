@@ -1,0 +1,10 @@
+{
+  "ranking": "podium",
+  "temperature": 0.9,
+  "points": {
+    "direct": 0.5,
+    "residual": 0.25,
+    "smooth": 0.25
+  },
+  "limit": 6
+}

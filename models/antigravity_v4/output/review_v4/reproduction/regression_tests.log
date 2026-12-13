@@ -1,0 +1,20 @@
+test_exact_analytical_gradient_with_dnf_censoring (test_plackett_luce.PlackettLuceTest.test_exact_analytical_gradient_with_dnf_censoring) ... ok
+test_p1_ranking_metrics_and_p5_preprocessor (test_plackett_luce.PlackettLuceTest.test_p1_ranking_metrics_and_p5_preprocessor) ... ok
+test_unified_probabilities_sum_to_three_and_pooled_fit_runs (test_plackett_luce.PlackettLuceTest.test_unified_probabilities_sum_to_three_and_pooled_fit_runs) ... ok
+test_both_cli_modes_reject_the_mixed_f1_field_and_conflicting_metadata (test_prediction_contract.PredictionContractTest.test_both_cli_modes_reject_the_mixed_f1_field_and_conflicting_metadata) ... ok
+test_both_cli_modes_serve_the_valid_f1_field (test_prediction_contract.PredictionContractTest.test_both_cli_modes_serve_the_valid_f1_field) ... ok
+test_official_grid_is_visible_only_at_its_publication (test_prediction_contract.PredictionContractTest.test_official_grid_is_visible_only_at_its_publication) ... ok
+test_reconcile_preserves_order_and_returns_one_for_three_entrants (test_prediction_contract.PredictionContractTest.test_reconcile_preserves_order_and_returns_one_for_three_entrants) ... ok
+test_scores_a_completed_event_and_rejects_a_modified_forecast (test_prospective.ProspectiveScoringTest.test_scores_a_completed_event_and_rejects_a_modified_forecast) ... ok
+test_penalty_transitions_once_across_publication_and_updated_snapshot (test_published_state.NascarPublishedStateTest.test_penalty_transitions_once_across_publication_and_updated_snapshot) ... ok
+test_round_26_official_reset_is_simulation_opening_state (test_published_state.NascarPublishedStateTest.test_round_26_official_reset_is_simulation_opening_state) ... ok
+test_as_of_rule_and_roster_are_hidden_before_publication (test_review_simulation.SimulationTest.test_as_of_rule_and_roster_are_hidden_before_publication) ... ok
+test_cup_finish_points_stage_points_fastest_lap_and_eligibility (test_review_simulation.SimulationTest.test_cup_finish_points_stage_points_fastest_lap_and_eligibility) ... ok
+test_sampled_cup_races_score_each_finishing_order (test_review_simulation.SimulationTest.test_sampled_cup_races_score_each_finishing_order) ... ok
+test_warmup_uses_no_fitted_residuals (test_review_simulation.SimulationTest.test_warmup_uses_no_fitted_residuals) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 26.947s
+
+OK
+scored_complete_field

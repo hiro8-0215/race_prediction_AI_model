@@ -1,0 +1,33 @@
+file,source,sha256_or_error
+opentrack.zip,https://github.com/chendo/opentrackdata/releases/download/v0.1.0/opentrackdata-geojson.zip,9379901e3594fee1de2650b24f484843f37e88a416a2a58232cd1f09ae559dc8
+2019-4-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/france_2019.xml,cffa706134f14dd394711cae62a21a493318ed462933e0118489235de2f5e315
+2019-8-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/italy_2019.xml,HTTP Error 404: Not Found
+2020-6-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/italy_2020.xml,HTTP Error 404: Not Found
+2021-2-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/arcticfinland_2021.xml,HTTP Error 404: Not Found
+2021-5-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/italy_2021.xml,HTTP Error 404: Not Found
+2021-6-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/kenya_2021.xml,e7c7915420a44f98a4e608e1a34f18b00d66c6ef5421dc3a2d949fcb6656b342
+2021-8-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/belgium_2021.xml,2d73a94d4b43b3bdf7d7c3f5dc575ec9843362c4ddf9480e539758bf200a0031
+2021-9-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/greece_2021.xml,ac79a945304fb65094151ad910027d2c45b7d1b37e1dda8c37b3e4ff6d3702b9
+2022-5-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/italy_2022.xml,HTTP Error 404: Not Found
+2022-6-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/kenya_2022.xml,a3b8ed1eb182604e402065793af0934bc983b5ee1f7b082c5c23982cbd430168
+2022-9-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/belgium_2022.xml,3fe3f5600f2d143f286d4b3e9894d15e07c7fc34dfbd663e05887d8e5f899b60
+2022-10-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/greece_2022.xml,0787858e8bde959e1b0c352f856ca20efdaa019ab6a106ba695c6937fdfa1c72
+2022-11-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/new_zealand_2022.xml,HTTP Error 404: Not Found
+2023-6-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/italy_2023.xml,HTTP Error 404: Not Found
+2023-7-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/kenya_2023.xml,eebec4c695b22f545f594429ee87ce700915c330083ab56d98f5a14d84f31686
+2023-10-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/greece_2023.xml,fe050265483d38ebf6db6740457c5180dbcc45023d0915fd6df7fbc610c8970c
+2024-3-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/kenya_2024.xml,d757f05f477a6fbc91cd4c339a3129d66a62ac95082f210116b828a981c4e536
+2024-6-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/italy_2024.xml,HTTP Error 404: Not Found
+2024-10-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/greece_2024.xml,75e1440aa98eca2fafebc8db72cf8ebd884b9d9e3de91f32f45da02ce2b0419e
+2024-12-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/centraleurope_2024.xml,HTTP Error 404: Not Found
+2025-3-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/kenya_2025.xml,f7266bb99b8b7357dc7fa3729b3117413d1acde5228a88f613f8f4027fd86e5b
+2025-4-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/spain_2025.xml,31e598cf2fbc3ec75f7d17a6e6eb4af08a19a5832928ea9f982058307857ce9b
+2025-6-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/italy_2025.xml,HTTP Error 404: Not Found
+2025-7-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/greece_2025.xml,9a531c5599c19bd16ff652a341f9da981b3816b1920b3d09d929f119d77cfafb
+2025-12-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/centraleurope_2025.xml,HTTP Error 404: Not Found
+2026-3-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/kenya_2026.xml,a94acff0012aaa54d211811e7924110bd841c39809d7b1577bc24aa0a4d7b24e
+2026-5-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/spain_2026.xml,068e1fb50b810f413ce92074a3f58bfbe2edbbc465e65d2227122d8535834b8c
+2026-8-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/greece_2026.xml,0af460b7dbbdfae2ddcc71d4b07b163b018f37b8836a259834c5cc2b659f43a7
+2026-13-alt.xml,https://webapps2.wrc.com/2020/web/live/kml/italy_2026.xml,HTTP Error 404: Not Found
+2021_Rally_Catalunya.html,https://en.wikipedia.org/wiki/2021_Rally_Catalunya,9093eeff6dfd7decfb26d666bc215a7393a40e31119a46798845342450320f2c
+2022_Rally_Catalunya.html,https://en.wikipedia.org/wiki/2022_Rally_Catalunya,e8f8677c1be82eea5bb8b54286217f82d318c09722428619a06b4dbf817dd937

@@ -1,0 +1,12 @@
+﻿series,season,round,event,meeting,event_date,cutoff_date,driver_id,driver,predicted_top3,probability,predicted_points,podium_model,points_model
+wrc,2026,1,Rallye Automobile Monte Carlo,wrc-2026-1,2026-01-25,2026-01-22,sebastien-ogier,Sébastien Ogier,True,0.8043501674308212,23.5886570961463,rating_logit,form_blend
+wrc,2026,1,Rallye Automobile Monte Carlo,wrc-2026-1,2026-01-25,2026-01-22,elfyn-evans,Elfyn Evans,True,0.6943901771181464,18.62687295350021,rating_logit,form_blend
+wrc,2026,1,Rallye Automobile Monte Carlo,wrc-2026-1,2026-01-25,2026-01-22,oliver-solberg,Oliver Solberg,True,0.49351140690724293,10.395011400584638,rating_logit,form_blend
+wrc,2026,1,Rallye Automobile Monte Carlo,wrc-2026-1,2026-01-25,2026-01-22,thierry-neuville,Thierry Neuville,False,0.36051507148424233,14.964544336171953,rating_logit,form_blend
+wrc,2026,1,Rallye Automobile Monte Carlo,wrc-2026-1,2026-01-25,2026-01-22,takamoto-katsuta,Takamoto Katsuta,False,0.2150055809756037,9.638618634520782,rating_logit,form_blend
+wrc,2026,1,Rallye Automobile Monte Carlo,wrc-2026-1,2026-01-25,2026-01-22,adrien-fourmaux,Adrien Fourmaux,False,0.1573784714382137,7.059688345927066,rating_logit,form_blend
+wrc,2026,1,Rallye Automobile Monte Carlo,wrc-2026-1,2026-01-25,2026-01-22,sami-pajari,Sami Pajari,False,0.1257586463434293,10.239541611728312,rating_logit,form_blend
+wrc,2026,1,Rallye Automobile Monte Carlo,wrc-2026-1,2026-01-25,2026-01-22,hayden-paddon,Hayden Paddon,False,0.08463516966011461,9.568353944696176,rating_logit,form_blend
+wrc,2026,1,Rallye Automobile Monte Carlo,wrc-2026-1,2026-01-25,2026-01-22,gregoire-munster,Grégoire Munster,False,0.037352545520453265,3.0831621987362077,rating_logit,form_blend
+wrc,2026,1,Rallye Automobile Monte Carlo,wrc-2026-1,2026-01-25,2026-01-22,jon-armstrong,Jon Armstrong,False,0.013661523597367848,1.7103541317695286,rating_logit,form_blend
+wrc,2026,1,Rallye Automobile Monte Carlo,wrc-2026-1,2026-01-25,2026-01-22,josh-mcerlean,Josh McErlean,False,0.0134401849713626,0.6923758034629541,rating_logit,form_blend

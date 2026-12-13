@@ -1,0 +1,9 @@
+{
+  "half_life": 0,
+  "temperature": 0.9,
+  "recent_weight": 0.2,
+  "correction_weight": 0.25,
+  "rank_key": "h0_t0.9_r0.2",
+  "selection_races": 352,
+  "cutoff": "2025-12-05T00:00:00"
+}

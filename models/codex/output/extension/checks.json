@@ -1,0 +1,23 @@
+{
+  "fields": 18156,
+  "plans": 7793,
+  "conditions": 12,
+  "settings": 2,
+  "prior_reproduced": true,
+  "n_boot": 9999,
+  "fingerprints": {
+    "annual.csv": "8accc57ec73db32d2a529b2c4c3c0aa05430167eb866f4758c5de5afdeddaa07",
+    "comparison.csv": "30617ce097d002b767f21660ae07936716b02dc0d47fba0a59a511e14d0c5624",
+    "coverage.csv": "3608c2177f909e90b4119036495c024dbb5e765555caa6b0ce22cf1b4191e1a8",
+    "cutoffs.csv": "e5f9e3cf43e9b5c272725629c9d201406cef244b6cb6cb459102c30f85213e8e",
+    "effects.csv": "bebd6a239148435a4ceee91a4694f994d96745441e86617b6e6798586cfa58dc",
+    "heterogeneity.csv": "90bdd866ae8b8df138c3eb6dce68a54fa008d083ed056f839895893c91bbf30a",
+    "pairwise.csv": "8896dee1032f8261909ed4b9791c01eafc10f043e49f147c905d38ab5c84c778",
+    "policy.csv": "6604f0af3758a7b6060e5e2b2ddfec0bb52d714a4afc46d7884b3c93f7508529",
+    "race_metrics.csv": "b84b142964bd4626417d5c519eccacf21ab860651f9039c73a22fef4e32e06ab",
+    "season_effects.csv": "be70761f43706b682a2fbee62e6525cb75694b24ff12239370d3acfdd2e81a26",
+    "season_metrics.csv": "c628a3065f4078f81c71d3754c1b754ed4112a1d11774a957b9cff13260fd081",
+    "sources.csv": "1b6a1c02d4220edfd60aeddafe4a2117aafe203eb4129f25a5ac83c54b10f1b8",
+    "stability.csv": "1ffb6f52e308b059ac62cd4296f44eb91442269fe8d6d9442123cae77e2f0c88"
+  }
+}

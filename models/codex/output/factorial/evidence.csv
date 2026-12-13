@@ -1,0 +1,8 @@
+series,season,entity,quantity,value,unit,category,exclusion,source
+f1,2024,Belgium car 63,post-race mass after draining,796.5,kg,measured,post-event noncompliance sample,https://www.fia.com/news/f1-russell-disqualified-belgian-gp-hamilton-inherits-victory
+f1,2025,Monza Albon,race speed trap,364.1,km/h,measured,post-event and track specific,https://www.fia.com/sites/default/files/2025_16_ita_f1_r0_timing_racemaximumspeeds_v01.pdf
+f1,2025,Monza Hamilton,race speed trap,363.3,km/h,measured,post-event and track specific,https://www.fia.com/sites/default/files/2025_16_ita_f1_r0_timing_racemaximumspeeds_v01.pdf
+formula_e,2026,Gen3 Evo,attack mode RESS power,350,kW,regulatory,mode-specific limit,https://www.fia.com/system/files/documents/2025-2026_fia_formula_e_world_championship_-_sporting_regulations_27.02.2026_-_marked_up.pdf
+f1,2025,championship,unadjusted cost cap,135000000,USD,regulatory,not team expenditure,https://api.fia.com/system/files/documents/2025_fia_formula_1_financial_regulations_-_issue_25_-_2025-07-31.pdf#page=3
+nascar,2024,anonymous,revenue per car range lower,8200000,USD,reported,no team ID,https://www.foxsports.com/stories/nascar/nascar-financials-revealed-profits-losses
+nascar,2024,anonymous,revenue per car range upper,43000000,USD,reported,no team ID,https://www.foxsports.com/stories/nascar/nascar-financials-revealed-profits-losses

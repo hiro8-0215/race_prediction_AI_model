@@ -1,0 +1,111 @@
+series,season,round,driver_id,meeting,probability,predicted_points,condition,driver,team
+formula_e,2027,1,jake-dennis,formula-e-2027-mexico-city,0.28481484961047016,5.2626139921716275,full,Jake Dennis,andretti-formula-e
+formula_e,2027,1,antonio-felix-da-costa,formula-e-2027-mexico-city,0.2687562043580223,2.227761627990044,full,António Félix da Costa,jaguar-tcs-racing
+formula_e,2027,1,pascal-wehrlein,formula-e-2027-mexico-city,0.2505723151564998,7.577258287513094,full,Pascal Wehrlein,porsche-formula-e-team
+formula_e,2027,1,nick-cassidy,formula-e-2027-mexico-city,0.2199043521044381,6.051642396968069,full,Nick Cassidy,citroen-racing
+formula_e,2027,1,nyck-de-vries,formula-e-2027-mexico-city,0.17024619174390548,3.3606372701489597,full,Nyck de Vries,mahindra-racing
+formula_e,2027,1,jean-eric-vergne,formula-e-2027-mexico-city,0.16656297613389148,3.0039441615415896,full,Jean-Éric Vergne,citroen-racing
+formula_e,2027,1,edoardo-mortara,formula-e-2027-mexico-city,0.15602972885758354,2.9623992699183304,full,Edoardo Mortara,mahindra-racing
+formula_e,2027,1,mitch-evans,formula-e-2027-mexico-city,0.14791348119073378,1.8969226247287991,full,Mitch Evans,opel-gse-formula-e-team
+formula_e,2027,1,oliver-rowland,formula-e-2027-mexico-city,0.12672271007342675,4.229139660226263,full,Oliver Rowland,nissan-formula-e-team
+formula_e,2027,1,nico-muller,formula-e-2027-mexico-city,0.12469483188710276,0.7578370341875108,full,Nico Müller,porsche-formula-e-team
+formula_e,2027,1,maximilian-gunther,formula-e-2027-mexico-city,0.11860728483479814,0.010335849043352503,full,Maximilian Günther,envision-racing
+formula_e,2027,1,dan-ticktum,formula-e-2027-mexico-city,0.11455531080472084,0.6929703016309916,full,Dan Ticktum,fortescue-zero-racing
+formula_e,2027,1,stoffel-vandoorne,formula-e-2027-mexico-city,0.11050979910375866,0.24025551803095543,full,Stoffel Vandoorne,jaguar-tcs-racing
+formula_e,2027,1,jake-hughes,formula-e-2027-mexico-city,0.09304435211380806,0.0031190137464065775,full,Jake Hughes,cupra-kiro
+formula_e,2027,1,felipe-drugovich,formula-e-2027-mexico-city,0.09223129165298387,0.8312506891560935,full,Felipe Drugovich,andretti-formula-e
+formula_e,2027,1,josep-maria-marti,formula-e-2027-mexico-city,0.08951565248513219,0.2803109347749932,full,Josep Maria Martí,cupra-kiro
+formula_e,2027,1,zak-osullivan,formula-e-2027-mexico-city,0.08508210279767926,0.06842702849605029,full,Zak O’Sullivan,envision-racing
+formula_e,2027,1,ayhancan-guven,formula-e-2027-mexico-city,0.07967441967173558,0.053637991965328355,full,Ayhancan Güven,fusion-formula-e-team
+formula_e,2027,1,robert-shwartzman,formula-e-2027-mexico-city,0.07967441967173557,0.053637991965328355,full,Robert Shwartzman,lola-formula-e-team
+formula_e,2027,1,enzo-fittipaldi,formula-e-2027-mexico-city,0.07967441967173557,0.053637991965328355,full,Enzo Fittipaldi,lola-formula-e-team
+formula_e,2027,1,theo-pourchaire,formula-e-2027-mexico-city,0.07967441967173557,0.053637991965328355,full,Théo Pourchaire,opel-gse-formula-e-team
+formula_e,2027,1,zane-maloney,formula-e-2027-mexico-city,0.06153888640410016,0.11806210679038467,full,Zane Maloney,nissan-formula-e-team
+formula_e,2027,1,antonio-felix-da-costa,formula-e-2027-mexico-city,0.2845117503329801,1.974314853107824,length,António Félix da Costa,jaguar-tcs-racing
+formula_e,2027,1,jake-dennis,formula-e-2027-mexico-city,0.2713726633388714,4.774917171738318,length,Jake Dennis,andretti-formula-e
+formula_e,2027,1,pascal-wehrlein,formula-e-2027-mexico-city,0.26995756986581654,7.107979652313939,length,Pascal Wehrlein,porsche-formula-e-team
+formula_e,2027,1,nick-cassidy,formula-e-2027-mexico-city,0.2137402396447492,4.803578253408705,length,Nick Cassidy,citroen-racing
+formula_e,2027,1,nyck-de-vries,formula-e-2027-mexico-city,0.17162490561800114,3.2090293247840678,length,Nyck de Vries,mahindra-racing
+formula_e,2027,1,jean-eric-vergne,formula-e-2027-mexico-city,0.16526308648636273,2.712999682426542,length,Jean-Éric Vergne,citroen-racing
+formula_e,2027,1,edoardo-mortara,formula-e-2027-mexico-city,0.15531039732572272,3.0235917711397966,length,Edoardo Mortara,mahindra-racing
+formula_e,2027,1,mitch-evans,formula-e-2027-mexico-city,0.15363722907018548,1.7051251409280086,length,Mitch Evans,opel-gse-formula-e-team
+formula_e,2027,1,nico-muller,formula-e-2027-mexico-city,0.12534140094065507,0.8968438237733343,length,Nico Müller,porsche-formula-e-team
+formula_e,2027,1,maximilian-gunther,formula-e-2027-mexico-city,0.11904216181268108,0.019792893943461922,length,Maximilian Günther,envision-racing
+formula_e,2027,1,oliver-rowland,formula-e-2027-mexico-city,0.11707053124928501,3.452775559067025,length,Oliver Rowland,nissan-formula-e-team
+formula_e,2027,1,dan-ticktum,formula-e-2027-mexico-city,0.10791079434966053,0.6554859608132338,length,Dan Ticktum,fortescue-zero-racing
+formula_e,2027,1,stoffel-vandoorne,formula-e-2027-mexico-city,0.10470445528367253,0.22378165155885732,length,Stoffel Vandoorne,jaguar-tcs-racing
+formula_e,2027,1,felipe-drugovich,formula-e-2027-mexico-city,0.09562861100227249,0.6138092660713886,length,Felipe Drugovich,andretti-formula-e
+formula_e,2027,1,jake-hughes,formula-e-2027-mexico-city,0.09350778618711512,0.004267274550135184,length,Jake Hughes,cupra-kiro
+formula_e,2027,1,josep-maria-marti,formula-e-2027-mexico-city,0.08800293329550776,0.2416015403353728,length,Josep Maria Martí,cupra-kiro
+formula_e,2027,1,zak-osullivan,formula-e-2027-mexico-city,0.08468400668796598,0.05720850487650615,length,Zak O’Sullivan,envision-racing
+formula_e,2027,1,robert-shwartzman,formula-e-2027-mexico-city,0.07949875229416398,0.043370637806630974,length,Robert Shwartzman,lola-formula-e-team
+formula_e,2027,1,enzo-fittipaldi,formula-e-2027-mexico-city,0.07949875229416398,0.043370637806630974,length,Enzo Fittipaldi,lola-formula-e-team
+formula_e,2027,1,theo-pourchaire,formula-e-2027-mexico-city,0.07949875229416398,0.043370637806630974,length,Théo Pourchaire,opel-gse-formula-e-team
+formula_e,2027,1,ayhancan-guven,formula-e-2027-mexico-city,0.07949875229416398,0.043370637806630974,length,Ayhancan Güven,fusion-formula-e-team
+formula_e,2027,1,zane-maloney,formula-e-2027-mexico-city,0.060694468331837094,0.05335756503644548,length,Zane Maloney,nissan-formula-e-team
+formula_e,2027,1,antonio-felix-da-costa,formula-e-2027-mexico-city,0.2921148210595398,3.5064610873319038,previous,António Félix da Costa,jaguar-tcs-racing
+formula_e,2027,1,pascal-wehrlein,formula-e-2027-mexico-city,0.2772059380654369,8.396765455836483,previous,Pascal Wehrlein,porsche-formula-e-team
+formula_e,2027,1,jake-dennis,formula-e-2027-mexico-city,0.27049038607697995,6.633390654512088,previous,Jake Dennis,andretti-formula-e
+formula_e,2027,1,nick-cassidy,formula-e-2027-mexico-city,0.2081049843166861,6.817988189924732,previous,Nick Cassidy,citroen-racing
+formula_e,2027,1,nyck-de-vries,formula-e-2027-mexico-city,0.17224012842609826,5.618559292952483,previous,Nyck de Vries,mahindra-racing
+formula_e,2027,1,jean-eric-vergne,formula-e-2027-mexico-city,0.16800379076495875,4.110994633645826,previous,Jean-Éric Vergne,citroen-racing
+formula_e,2027,1,edoardo-mortara,formula-e-2027-mexico-city,0.15948017524167934,4.695107016839625,previous,Edoardo Mortara,mahindra-racing
+formula_e,2027,1,mitch-evans,formula-e-2027-mexico-city,0.14645331687631696,3.279978006460423,previous,Mitch Evans,opel-gse-formula-e-team
+formula_e,2027,1,nico-muller,formula-e-2027-mexico-city,0.13003996382095667,1.7347715199611018,previous,Nico Müller,porsche-formula-e-team
+formula_e,2027,1,maximilian-gunther,formula-e-2027-mexico-city,0.11558454684864686,0.024449226912863935,previous,Maximilian Günther,envision-racing
+formula_e,2027,1,oliver-rowland,formula-e-2027-mexico-city,0.11494279500661131,5.954310751153099,previous,Oliver Rowland,nissan-formula-e-team
+formula_e,2027,1,dan-ticktum,formula-e-2027-mexico-city,0.1054486748493535,1.1500272238262774,previous,Dan Ticktum,fortescue-zero-racing
+formula_e,2027,1,stoffel-vandoorne,formula-e-2027-mexico-city,0.10394035010759033,0.19238928211498035,previous,Stoffel Vandoorne,jaguar-tcs-racing
+formula_e,2027,1,felipe-drugovich,formula-e-2027-mexico-city,0.09820256111930284,0.8345335064805361,previous,Felipe Drugovich,andretti-formula-e
+formula_e,2027,1,jake-hughes,formula-e-2027-mexico-city,0.09128407300935022,0.013235431288175087,previous,Jake Hughes,cupra-kiro
+formula_e,2027,1,josep-maria-marti,formula-e-2027-mexico-city,0.08652461496019864,0.3513530564168243,previous,Josep Maria Martí,cupra-kiro
+formula_e,2027,1,zak-osullivan,formula-e-2027-mexico-city,0.08431318648232956,0.08573564278777082,previous,Zak O’Sullivan,envision-racing
+formula_e,2027,1,robert-shwartzman,formula-e-2027-mexico-city,0.07887427717175546,0.0914338660783718,previous,Robert Shwartzman,lola-formula-e-team
+formula_e,2027,1,enzo-fittipaldi,formula-e-2027-mexico-city,0.07887427717175546,0.0914338660783718,previous,Enzo Fittipaldi,lola-formula-e-team
+formula_e,2027,1,theo-pourchaire,formula-e-2027-mexico-city,0.07887427717175546,0.0914338660783718,previous,Théo Pourchaire,opel-gse-formula-e-team
+formula_e,2027,1,ayhancan-guven,formula-e-2027-mexico-city,0.07887427717175546,0.0914338660783718,previous,Ayhancan Güven,fusion-formula-e-team
+formula_e,2027,1,zane-maloney,formula-e-2027-mexico-city,0.060128584280940416,0.27084350958068926,previous,Zane Maloney,nissan-formula-e-team
+formula_e,2027,1,jake-dennis,formula-e-2027-mexico-city,0.28296078610812647,5.716866241431621,scale,Jake Dennis,andretti-formula-e
+formula_e,2027,1,antonio-felix-da-costa,formula-e-2027-mexico-city,0.274131012126868,2.583197910040295,scale,António Félix da Costa,jaguar-tcs-racing
+formula_e,2027,1,pascal-wehrlein,formula-e-2027-mexico-city,0.2538098008307029,7.649677369497486,scale,Pascal Wehrlein,porsche-formula-e-team
+formula_e,2027,1,nick-cassidy,formula-e-2027-mexico-city,0.2139466979509123,6.249774406178957,scale,Nick Cassidy,citroen-racing
+formula_e,2027,1,nyck-de-vries,formula-e-2027-mexico-city,0.17008776685730023,3.4497056695644965,scale,Nyck de Vries,mahindra-racing
+formula_e,2027,1,jean-eric-vergne,formula-e-2027-mexico-city,0.16932100242960493,2.968567142816606,scale,Jean-Éric Vergne,citroen-racing
+formula_e,2027,1,edoardo-mortara,formula-e-2027-mexico-city,0.16062368315328496,3.3059045864104166,scale,Edoardo Mortara,mahindra-racing
+formula_e,2027,1,mitch-evans,formula-e-2027-mexico-city,0.14422543926823275,2.284277320157504,scale,Mitch Evans,opel-gse-formula-e-team
+formula_e,2027,1,nico-muller,formula-e-2027-mexico-city,0.1288781999438861,0.8980988451586606,scale,Nico Müller,porsche-formula-e-team
+formula_e,2027,1,oliver-rowland,formula-e-2027-mexico-city,0.12526412851034205,4.509652444400499,scale,Oliver Rowland,nissan-formula-e-team
+formula_e,2027,1,maximilian-gunther,formula-e-2027-mexico-city,0.1166965821575271,0.012840070700988294,scale,Maximilian Günther,envision-racing
+formula_e,2027,1,dan-ticktum,formula-e-2027-mexico-city,0.1127014449660636,0.6311896006870498,scale,Dan Ticktum,fortescue-zero-racing
+formula_e,2027,1,stoffel-vandoorne,formula-e-2027-mexico-city,0.11033918223656194,0.20406442536387845,scale,Stoffel Vandoorne,jaguar-tcs-racing
+formula_e,2027,1,jake-hughes,formula-e-2027-mexico-city,0.094044755538827,0.003049746784056326,scale,Jake Hughes,cupra-kiro
+formula_e,2027,1,felipe-drugovich,formula-e-2027-mexico-city,0.09401390512865677,0.7152572776461262,scale,Felipe Drugovich,andretti-formula-e
+formula_e,2027,1,josep-maria-marti,formula-e-2027-mexico-city,0.08896794568197827,0.3251573583162732,scale,Josep Maria Martí,cupra-kiro
+formula_e,2027,1,zak-osullivan,formula-e-2027-mexico-city,0.08396433383042556,0.07374893423384535,scale,Zak O’Sullivan,envision-racing
+formula_e,2027,1,robert-shwartzman,formula-e-2027-mexico-city,0.07856002830707015,0.07991040594335047,scale,Robert Shwartzman,lola-formula-e-team
+formula_e,2027,1,enzo-fittipaldi,formula-e-2027-mexico-city,0.07856002830707015,0.07991040594335047,scale,Enzo Fittipaldi,lola-formula-e-team
+formula_e,2027,1,theo-pourchaire,formula-e-2027-mexico-city,0.07856002830707015,0.07991040594335047,scale,Théo Pourchaire,opel-gse-formula-e-team
+formula_e,2027,1,ayhancan-guven,formula-e-2027-mexico-city,0.07856002830707015,0.07991040594335047,scale,Ayhancan Güven,fusion-formula-e-team
+formula_e,2027,1,zane-maloney,formula-e-2027-mexico-city,0.06178322005241623,0.32328922855491704,scale,Zane Maloney,nissan-formula-e-team
+formula_e,2027,1,jake-dennis,formula-e-2027-mexico-city,0.286272967025068,5.586998227242312,spec,Jake Dennis,andretti-formula-e
+formula_e,2027,1,antonio-felix-da-costa,formula-e-2027-mexico-city,0.2699506017346318,2.2155631952231376,spec,António Félix da Costa,jaguar-tcs-racing
+formula_e,2027,1,pascal-wehrlein,formula-e-2027-mexico-city,0.25362364925443004,7.178114989829669,spec,Pascal Wehrlein,porsche-formula-e-team
+formula_e,2027,1,nick-cassidy,formula-e-2027-mexico-city,0.22023170068316208,4.733608831775989,spec,Nick Cassidy,citroen-racing
+formula_e,2027,1,nyck-de-vries,formula-e-2027-mexico-city,0.17119737604159424,2.9767425320924907,spec,Nyck de Vries,mahindra-racing
+formula_e,2027,1,jean-eric-vergne,formula-e-2027-mexico-city,0.16667592984953464,3.1024388736062645,spec,Jean-Éric Vergne,citroen-racing
+formula_e,2027,1,edoardo-mortara,formula-e-2027-mexico-city,0.15582396180592673,2.7046901063643105,spec,Edoardo Mortara,mahindra-racing
+formula_e,2027,1,mitch-evans,formula-e-2027-mexico-city,0.14475188744633377,1.627302896308065,spec,Mitch Evans,opel-gse-formula-e-team
+formula_e,2027,1,oliver-rowland,formula-e-2027-mexico-city,0.12628915032084564,3.344381565740357,spec,Oliver Rowland,nissan-formula-e-team
+formula_e,2027,1,nico-muller,formula-e-2027-mexico-city,0.12517885100444862,0.7865417670298719,spec,Nico Müller,porsche-formula-e-team
+formula_e,2027,1,maximilian-gunther,formula-e-2027-mexico-city,0.11719472835265166,0.014029569729105715,spec,Maximilian Günther,envision-racing
+formula_e,2027,1,dan-ticktum,formula-e-2027-mexico-city,0.11401014334482656,0.5902856178178999,spec,Dan Ticktum,fortescue-zero-racing
+formula_e,2027,1,stoffel-vandoorne,formula-e-2027-mexico-city,0.10996440551680138,0.20361307539253554,spec,Stoffel Vandoorne,jaguar-tcs-racing
+formula_e,2027,1,felipe-drugovich,formula-e-2027-mexico-city,0.0929637488734319,0.7422885507212391,spec,Felipe Drugovich,andretti-formula-e
+formula_e,2027,1,jake-hughes,formula-e-2027-mexico-city,0.08990836109591359,0.0020835839484527165,spec,Jake Hughes,cupra-kiro
+formula_e,2027,1,josep-maria-marti,formula-e-2027-mexico-city,0.08857944408521475,0.23489999645118514,spec,Josep Maria Martí,cupra-kiro
+formula_e,2027,1,zak-osullivan,formula-e-2027-mexico-city,0.08582930210672941,0.05008766622517224,spec,Zak O’Sullivan,envision-racing
+formula_e,2027,1,robert-shwartzman,formula-e-2027-mexico-city,0.08018999371045282,0.04153249383097961,spec,Robert Shwartzman,lola-formula-e-team
+formula_e,2027,1,enzo-fittipaldi,formula-e-2027-mexico-city,0.08018999371045282,0.04153249383097961,spec,Enzo Fittipaldi,lola-formula-e-team
+formula_e,2027,1,theo-pourchaire,formula-e-2027-mexico-city,0.08018999371045282,0.04153249383097961,spec,Théo Pourchaire,opel-gse-formula-e-team
+formula_e,2027,1,ayhancan-guven,formula-e-2027-mexico-city,0.08018999371045282,0.04153249383097961,spec,Ayhancan Güven,fusion-formula-e-team
+formula_e,2027,1,zane-maloney,formula-e-2027-mexico-city,0.06079381661664042,0.20270110298177257,spec,Zane Maloney,nissan-formula-e-team

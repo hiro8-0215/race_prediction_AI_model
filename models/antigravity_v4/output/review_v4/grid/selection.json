@@ -1,0 +1,47 @@
+[
+  {
+    "series": "f1",
+    "trained_before": 2026,
+    "method": "grid_logit",
+    "podium_method": "grid_logit",
+    "points_method": "grid_rank",
+    "enabled": true,
+    "use_grid_podium": true,
+    "use_grid_points": true,
+    "use_addons": false,
+    "podium_use_addons": false,
+    "points_use_addons": false,
+    "selection_races": 131,
+    "selection_through": 2025
+  },
+  {
+    "series": "formula_e",
+    "trained_before": 2026,
+    "method": "grid_logit",
+    "podium_method": "grid_logit",
+    "points_method": "grid_pl",
+    "enabled": true,
+    "use_grid_podium": true,
+    "use_grid_points": true,
+    "use_addons": false,
+    "podium_use_addons": false,
+    "points_use_addons": false,
+    "selection_races": 90,
+    "selection_through": 2025
+  },
+  {
+    "series": "nascar",
+    "trained_before": 2026,
+    "method": "grid_logit",
+    "podium_method": "grid_logit",
+    "points_method": "grid_rank",
+    "enabled": true,
+    "use_grid_podium": true,
+    "use_grid_points": true,
+    "use_addons": true,
+    "podium_use_addons": true,
+    "points_use_addons": false,
+    "selection_races": 216,
+    "selection_through": 2025
+  }
+]
